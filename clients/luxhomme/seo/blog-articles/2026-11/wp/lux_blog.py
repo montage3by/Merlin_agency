@@ -129,12 +129,14 @@ class Doc:
                  f'<a href="{S}/products/{slug}" style="display:inline-block;background:{OLIVE};color:{WHITE};text-decoration:none;border-radius:999px;'
                  f'padding:12px 22px;font-size:15px;font-weight:600;line-height:1.2;">Смотреть в магазине →</a></div></div>')
 
-    def table(self, head, rows, note=""):
+    def table(self, head, rows, note="", min_width=520):
+        """min_width: ширина, с которой на телефоне включается прокрутка вбок; 0 для узких таблиц из двух столбцов."""
         td = f"padding:14px 18px;border-top:1px solid {LINE};font-size:15px;line-height:1.45;vertical-align:top;"
         th = f"padding:14px 18px;text-align:left;font-size:13px;letter-spacing:1px;text-transform:uppercase;color:{MUTED};font-weight:600;"
         trs = "".join("<tr>" + "".join(f'<td style="{td}{st}">{v}</td>' for v, st in r) + "</tr>" for r in rows)
+        mw = f"min-width:{min_width}px;" if min_width else ""
         self.raw(f'<div style="background:{WHITE};border-radius:24px;overflow:hidden;overflow-x:auto;margin:8px 0 12px;">'
-                 f'<table style="width:100%;border-collapse:collapse;min-width:520px;"><thead><tr style="background:{SAND};">'
+                 f'<table style="width:100%;border-collapse:collapse;{mw}"><thead><tr style="background:{SAND};">'
                  + "".join(f'<th style="{th}">{h}</th>' for h in head) + f'</tr></thead><tbody>{trs}</tbody></table></div>')
         if note:
             self.para(note, f"font-size:14px;color:{MUTED};")

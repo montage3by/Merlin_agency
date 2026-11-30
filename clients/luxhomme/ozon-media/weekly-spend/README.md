@@ -27,3 +27,4 @@ PYLIB=<путь к openpyxl> python3 -I scripts/build_week.py days.csv Luxhomme_
 |---|---|---|---|
 | 19–25.10.2026 | `raw/2026-10-19_25/` (скрины по дням: `kab1_screens.py`, `kab2_screens.py`, `days.csv`) | 58 972,58 ₽ по скринам (каб 1 — 23 307,06; каб 2 — 35 665,52) | `Luxhomme_Ozon-media_2026-10-19_25.xlsx` |
 | 19.10–15.11.2026 | `raw/2026-10-19_11-15/` (скрины по дням: `kabA_screens.py` — каб 1, `kabB_screens.py` — каб 2, `days.csv`) | 290 665,40 ₽ по скринам (каб 1 — 171 041,94; каб 2 — 119 623,46) | `Luxhomme_Ozon-media_2026-10-19_11-15.xlsx` |
+| 16–29.11.2026 | `raw/2026-11-16_30/` (скрины по дням: `kab1_screens.py`, `kab2_screens.py`, `days.csv`; Директ: `direct_daily.json`) | 137 185,87 ₽ по скринам (каб 1 — 80 364,57; каб 2 — 56 821,30) + Директ 63 137,84 ₽ | `Luxhomme_Ozon-media_2026-11-16_29.xlsx` (листы «Медийка» и «Директ»), задача для виджета: `raw/2026-11-16_30/widget-prompt-spend-2026-11-16_29.txt` |

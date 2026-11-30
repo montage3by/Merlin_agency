@@ -243,3 +243,17 @@ def check(title, excerpt, content):
     assert len(title) <= 59, (len(title), title)
     assert 120 <= len(excerpt) <= 160, (len(excerpt), excerpt)
     assert "—" not in content and "—" not in excerpt and "—" not in title, "длинное тире"
+
+
+def update_published(pid, slug, title, content, excerpt, featured_media=None):
+    """Обновляет опубликованную запись (заголовок, текст, отрывок, обложку). Статус, дату и адрес не меняет.
+    Только по команде пользователя: правка видна на сайте через несколько минут."""
+    cur = json.load(urllib.request.urlopen(f"{API}/wp/v2/posts/{pid}?context=edit&_fields=status,slug", timeout=60))
+    assert cur["status"] == "publish" and cur["slug"] == slug, cur
+    body = {"title": title, "content": content, "excerpt": excerpt}
+    if featured_media:
+        body["featured_media"] = featured_media
+    req = urllib.request.Request(f"{API}/wp/v2/posts/{pid}", method="POST", data=json.dumps(body).encode(), headers={"Content-Type": "application/json"})
+    r = json.load(urllib.request.urlopen(req, timeout=120))
+    assert r["status"] == "publish" and r["slug"] == slug, (r["status"], r["slug"])
+    return r

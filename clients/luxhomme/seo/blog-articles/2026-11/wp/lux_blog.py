@@ -78,9 +78,29 @@ def rub(n):
     return f"{n:,}".replace(",", "\u00a0") + "\u00a0₽"  # неразрывные пробелы: число и ₽ не переносятся
 
 
+# Тема оформления: по умолчанию фирменная (как статья ко Дню матери). NY: новогодняя для подарочных статей декабря.
+BASE = {"ink": INK, "muted": MUTED, "num": OLIVE, "btn": OLIVE, "btn_fg": WHITE, "pill_bg": SAND, "pill_fg": MUTED, "thead": SAND,
+        "note": SAND, "summary": DIES, "summary_fg": INK, "summary_card": WHITE, "summary_price": OLIVE, "toc_line": SAND, "img_bg": DIES,
+        "dark": INK, "dark_kicker": LIME, "dark_cta": LIME, "resume": OLIVE, "deco": False}
+PINE, BERRY, GOLD, CREAM = "#2E4A36", "#A63D2F", "#C8A15A", "#F1E9D8"
+NY = {**BASE, "num": BERRY, "btn": PINE, "pill_bg": CREAM, "pill_fg": BERRY, "thead": CREAM, "note": CREAM, "summary": PINE,
+      "summary_fg": WHITE, "summary_price": BERRY, "toc_line": CREAM, "img_bg": CREAM, "dark": PINE, "dark_kicker": GOLD,
+      "dark_cta": GOLD, "resume": BERRY, "deco": True}
+
+
+def garland(n=17):
+    """Гирлянда: ряд светящихся огоньков на проводе (только inline-стили)."""
+    cols = [GOLD, BERRY, "#FFF6DA", "#6E9E62"]
+    dots = "".join(f'<span style="display:inline-block;width:10px;height:14px;border-radius:50% 50% 45% 45%;background:{cols[i % 4]};'
+                   f'box-shadow:0 0 10px 2px {cols[i % 4]}99;margin-top:{(6 if i % 2 else 0)}px;"></span>' for i in range(n))
+    return (f'<div aria-hidden="true" style="display:flex;justify-content:space-between;align-items:flex-start;'
+            f'border-top:1.5px solid rgba(120,110,90,.45);border-radius:50% 50% 0 0/14px 14px 0 0;padding:4px 6px 0;margin:0 0 18px;">{dots}</div>')
+
+
 class Doc:
-    def __init__(self):
+    def __init__(self, theme=None):
         self.B = []
+        self.t = {**BASE, **(theme or {})}
 
     def raw(self, h):
         self.B.append(f"<!-- wp:html -->\n{h}\n<!-- /wp:html -->")
@@ -89,44 +109,53 @@ class Doc:
         self.raw(f'<p style="font-size:17px;line-height:1.6;margin:0 0 18px;{extra}">{t}</p>')
 
     def h2(self, num, text, anchor):
+        star = f'<span style="color:{GOLD};font-size:22px;margin-left:10px;vertical-align:6px;">✦</span>' if self.t["deco"] else ""
         self.raw(f'<h2 id="{anchor}" style="font-size:30px;line-height:1.15;font-weight:500;margin:72px 0 22px;letter-spacing:-0.3px;">'
-                 f'<span style="display:block;font-family:{GOGOL};font-weight:400;font-size:40px;line-height:1;color:{OLIVE};margin-bottom:8px;">{num}</span>{text}</h2>')
+                 f'<span style="display:block;font-family:{GOGOL};font-weight:400;font-size:40px;line-height:1;color:{self.t["num"]};margin-bottom:8px;">{num}{star}</span>{text}</h2>')
 
-    def note(self, label, text, bg=SAND):
+    def note(self, label, text, bg=None):
+        bg = bg or self.t["note"]
         self.raw(f'<div style="background:{bg};border-radius:20px;padding:20px 24px;margin:24px 0;font-size:16px;line-height:1.55;">'
-                 f'<strong style="display:block;font-size:13px;letter-spacing:1.5px;text-transform:uppercase;color:{MUTED};margin-bottom:6px;">{label}</strong>{text}</div>')
+                 f'<strong style="display:block;font-size:13px;letter-spacing:1.5px;text-transform:uppercase;color:{self.t["muted"]};margin-bottom:6px;">{label}</strong>{text}</div>')
 
     def summary(self, label, title, cards):
         """cards: (подпись, название, цена-строка, якорь)"""
-        cs = "".join(f'<a href="#{a}" style="flex:1 1 150px;display:block;background:{WHITE};border-radius:18px;padding:16px 18px;text-decoration:none;color:{INK};">'
-                     f'<span style="display:block;font-size:13px;color:{MUTED};margin-bottom:6px;">{t}</span>'
+        t = self.t
+        cs = "".join(f'<a href="#{a}" style="flex:1 1 150px;display:block;background:{t["summary_card"]};border-radius:18px;padding:16px 18px;text-decoration:none;color:{INK};">'
+                     f'<span style="display:block;font-size:13px;color:{MUTED};margin-bottom:6px;">{x}</span>'
                      f'<span style="display:block;font-size:17px;font-weight:600;line-height:1.25;">{n}</span>'
-                     f'<span style="display:block;font-size:15px;color:{OLIVE};font-weight:600;margin-top:6px;">{p}</span></a>' for t, n, p, a in cards)
-        self.raw(f'<div style="background:{DIES};border-radius:28px;padding:26px;margin:0 0 28px;">'
-                 f'<p style="font-size:13px;letter-spacing:1.5px;text-transform:uppercase;color:{MUTED};margin:0 0 6px;">{label}</p>'
+                     f'<span style="display:block;font-size:15px;color:{t["summary_price"]};font-weight:600;margin-top:6px;">{p}</span></a>' for x, n, p, a in cards)
+        deco = garland() if t["deco"] else ""
+        lab_col = GOLD if t["deco"] else MUTED
+        self.raw(f'<div style="background:{t["summary"]};color:{t["summary_fg"]};border-radius:28px;padding:{"18px 26px 26px" if t["deco"] else "26px"};margin:0 0 28px;">{deco}'
+                 f'<p style="font-size:13px;letter-spacing:1.5px;text-transform:uppercase;color:{lab_col};margin:0 0 6px;">{label}</p>'
                  f'<p style="font-size:22px;line-height:1.3;font-weight:500;margin:0 0 18px;">{title}</p>'
                  f'<div style="display:flex;flex-wrap:wrap;gap:10px;">{cs}</div></div>')
 
     def toc(self, items):
-        t = "".join(f'<a href="#{a}" style="flex:1 1 260px;display:flex;align-items:baseline;gap:12px;padding:10px 0;border-bottom:1px solid {SAND};text-decoration:none;color:{INK};font-size:15px;line-height:1.35;">'
-                    f'<span style="font-family:{GOGOL};color:{OLIVE};font-size:22px;min-width:30px;">{i:02d}</span>{x}</a>' for i, (a, x) in enumerate(items, 1))
-        self.raw(f'<div style="border:1.5px solid {SAND};border-radius:24px;padding:22px 26px;margin:0 0 12px;">'
+        t = self.t
+        x = "".join(f'<a href="#{a}" style="flex:1 1 260px;display:flex;align-items:baseline;gap:12px;padding:10px 0;border-bottom:1px solid {t["toc_line"]};text-decoration:none;color:{INK};font-size:15px;line-height:1.35;">'
+                    f'<span style="font-family:{GOGOL};color:{t["num"]};font-size:22px;min-width:30px;">{i:02d}</span>{y}</a>' for i, (a, y) in enumerate(items, 1))
+        self.raw(f'<div style="border:1.5px solid {t["toc_line"]};border-radius:24px;padding:22px 26px;margin:0 0 12px;">'
                  f'<p style="font-size:13px;letter-spacing:1.5px;text-transform:uppercase;color:{MUTED};margin:0 0 6px;">Содержание</p>'
-                 f'<div style="display:flex;flex-wrap:wrap;column-gap:32px;">{t}</div></div>')
+                 f'<div style="display:flex;flex-wrap:wrap;column-gap:32px;">{x}</div></div>')
 
     def card(self, slug, price, who_prefix, extra=""):
-        """Карточка товара: фото, кому подходит, название, цена, факты, кнопка."""
+        """Карточка товара: фото, кому подходит, название, цена, факты, кнопка.
+        Фото товаров вертикальные: на ПК колонка фото узкая (около 300 px, текст забирает свободное место),
+        на телефоне фото во всю ширину высотой 360 px. Так техника не обрезается."""
+        t = self.t
         name, text, who, img = P[slug]
         alt = f"{name} Luxhommè"
         self.raw(f'<div style="display:flex;flex-wrap:wrap;background:{WHITE};border-radius:24px;overflow:hidden;margin:0 0 12px;">'
-                 f'<div style="flex:1 1 200px;position:relative;min-height:220px;background:{DIES};">'
-                 f'<img src="{U}{img}" alt="{H.escape(alt)}" loading="lazy" style="position:absolute;top:0;left:0;width:100%;height:100%;object-fit:cover;"></div>'
-                 f'<div style="flex:2 1 300px;padding:22px 24px 24px;">'
-                 f'<span style="display:inline-block;background:{SAND};color:{MUTED};border-radius:999px;padding:6px 14px;font-size:13px;line-height:1.3;">{who_prefix} {who}</span>'
+                 f'<div style="flex:1 1 280px;position:relative;min-height:360px;background:{t["img_bg"]};">'
+                 f'<img src="{U}{img}" alt="{H.escape(alt)}" loading="lazy" style="position:absolute;top:0;left:0;width:100%;height:100%;object-fit:cover;object-position:center 45%;"></div>'
+                 f'<div style="flex:999 1 320px;padding:22px 24px 24px;">'
+                 f'<span style="display:inline-block;background:{t["pill_bg"]};color:{t["pill_fg"]};border-radius:999px;padding:6px 14px;font-size:13px;line-height:1.3;">{who_prefix} {who}</span>'
                  f'<h3 style="font-size:21px;line-height:1.25;font-weight:500;margin:14px 0 4px;">{name}</h3>'
                  f'<p style="font-size:22px;font-weight:700;margin:0 0 10px;">{rub(price)}</p>'
                  f'<p style="font-size:15px;line-height:1.55;margin:0 0 12px;">{text}{(" " + extra) if extra else ""}</p>'
-                 f'<a href="{S}/products/{slug}" style="display:inline-block;background:{OLIVE};color:{WHITE};text-decoration:none;border-radius:999px;'
+                 f'<a href="{S}/products/{slug}" style="display:inline-block;background:{t["btn"]};color:{t["btn_fg"]};text-decoration:none;border-radius:999px;'
                  f'padding:12px 22px;font-size:15px;font-weight:600;line-height:1.2;">Смотреть в магазине →</a></div></div>')
 
     def table(self, head, rows, note="", min_width=520):
@@ -136,30 +165,33 @@ class Doc:
         trs = "".join("<tr>" + "".join(f'<td style="{td}{st}">{v}</td>' for v, st in r) + "</tr>" for r in rows)
         mw = f"min-width:{min_width}px;" if min_width else ""
         self.raw(f'<div style="background:{WHITE};border-radius:24px;overflow:hidden;overflow-x:auto;margin:8px 0 12px;">'
-                 f'<table style="width:100%;border-collapse:collapse;{mw}"><thead><tr style="background:{SAND};">'
+                 f'<table style="width:100%;border-collapse:collapse;{mw}"><thead><tr style="background:{self.t["thead"]};">'
                  + "".join(f'<th style="{th}">{h}</th>' for h in head) + f'</tr></thead><tbody>{trs}</tbody></table></div>')
         if note:
             self.para(note, f"font-size:14px;color:{MUTED};")
 
     def steps(self, items):
+        t = self.t
         self.raw('<div style="display:flex;flex-wrap:wrap;gap:12px;margin:0 0 8px;">' + "".join(
-            f'<div style="flex:1 1 240px;background:{WHITE};border-radius:22px;padding:22px;">'
-            f'<span style="font-family:{GOGOL};color:{OLIVE};font-size:30px;line-height:1;">{i}</span>'
-            f'<p style="font-size:17px;font-weight:600;line-height:1.3;margin:10px 0 8px;">{t}</p>'
-            f'<p style="font-size:14px;line-height:1.55;margin:0;color:{MUTED};">{d}</p></div>' for i, (t, d) in enumerate(items, 1)) + '</div>')
+            f'<div style="flex:1 1 240px;background:{WHITE};border-radius:22px;padding:22px;{"border-top:4px solid " + GOLD + ";" if t["deco"] else ""}">'
+            f'<span style="font-family:{GOGOL};color:{t["num"]};font-size:30px;line-height:1;">{i}</span>'
+            f'<p style="font-size:17px;font-weight:600;line-height:1.3;margin:10px 0 8px;">{x}</p>'
+            f'<p style="font-size:14px;line-height:1.55;margin:0;color:{MUTED};">{d}</p></div>' for i, (x, d) in enumerate(items, 1)) + '</div>')
 
     def dark(self, kicker, big, sub, text, cta, href, code=None):
+        t = self.t
         code_html = (f'<div style="display:inline-block;background:#EFEEEB;color:{INK};border-radius:16px;padding:12px 20px;margin:0 0 18px;">'
                      f'<span style="display:block;font-size:12px;">Промокод</span><strong style="font-size:26px;letter-spacing:2px;">{code}</strong></div>') if code else ""
-        big_html = f'<p style="font-size:56px;line-height:1;font-weight:700;color:{LIME};margin:0 0 6px;letter-spacing:-2px;">{big}</p>' if big else ""
-        self.raw(f'<div style="background:{INK};color:{WHITE};border-radius:28px;padding:32px 30px;margin:8px 0 12px;">'
-                 f'<p style="font-size:13px;letter-spacing:1.5px;text-transform:uppercase;color:{LIME};margin:0 0 8px;">{kicker}</p>'
+        big_html = f'<p style="font-size:56px;line-height:1;font-weight:700;color:{t["dark_kicker"]};margin:0 0 6px;letter-spacing:-2px;">{big}</p>' if big else ""
+        deco = garland() if t["deco"] else ""
+        self.raw(f'<div style="background:{t["dark"]};color:{WHITE};border-radius:28px;padding:{"18px 30px 32px" if t["deco"] else "32px 30px"};margin:8px 0 12px;">{deco}'
+                 f'<p style="font-size:13px;letter-spacing:1.5px;text-transform:uppercase;color:{t["dark_kicker"]};margin:0 0 8px;">{kicker}</p>'
                  f'{big_html}<p style="font-size:20px;font-weight:600;margin:0 0 20px;">{sub}</p>{code_html}'
                  f'<p style="font-size:15px;line-height:1.55;color:#EFEEEB;margin:0 0 18px;">{text}</p>'
-                 f'<a href="{href}" style="display:inline-block;background:{LIME};color:{INK};text-decoration:none;border-radius:999px;padding:14px 26px;font-size:16px;font-weight:700;">{cta}</a></div>')
+                 f'<a href="{href}" style="display:inline-block;background:{t["dark_cta"]};color:{INK};text-decoration:none;border-radius:999px;padding:14px 26px;font-size:16px;font-weight:700;">{cta}</a></div>')
 
     def resume(self, text):
-        self.raw(f'<div style="border-left:4px solid {OLIVE};padding:6px 0 6px 22px;margin:48px 0 0;">'
+        self.raw(f'<div style="border-left:4px solid {self.t["resume"]};padding:6px 0 6px 22px;margin:48px 0 0;">'
                  f'<p style="font-size:13px;letter-spacing:1.5px;text-transform:uppercase;color:{MUTED};margin:0 0 8px;">Резюмируя</p>'
                  f'<p style="font-size:18px;line-height:1.6;margin:0;">{text}</p></div>')
 

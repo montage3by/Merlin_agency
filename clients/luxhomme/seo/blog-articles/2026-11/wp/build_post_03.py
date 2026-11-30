@@ -8,7 +8,7 @@ from lux_blog import Doc, NY, CREAM, P, S, MUTED, catalog, rub, link, save_draft
 HERE = os.path.dirname(os.path.abspath(__file__))
 TITLE = "Что подарить на Новый год 2027: техника по бюджету"
 SLUG = "chto-podarit-na-novyj-god-tehnika-dlya-doma"
-COVER = 5683619  # luxhomme-blog-novyj-god-2027-cover.jpg: собрана 30.11 из вырезанных фото техники (cover-ny/make_cover.py)
+COVER = 5683624  # luxhomme-blog-novyj-god-2027-cover-v2.jpg: иллюстрация по промпту cover-ny/PROMPT.md (30.11)
 
 cat = catalog()
 ok = lambda s: s in cat and cat[s][1]

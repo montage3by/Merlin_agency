@@ -1,0 +1,1545 @@
+[
+ {
+  "Id": 1928016207213280073,
+  "CampaignId": 716703431,
+  "AdGroupId": 5831926111,
+  "Status": "ACCEPTED",
+  "State": "OFF",
+  "StatusClarification": "Принято на модерации.",
+  "Type": "SHOPPING_AD",
+  "ShoppingAd": {
+   "FeedId": 4127969,
+   "DefaultTexts": [
+    "Новый год: −20% на весь заказ по промокоду NEWYEAR20."
+   ]
+  }
+ },
+ {
+  "Id": 1928018705810119467,
+  "CampaignId": 716705252,
+  "AdGroupId": 5831945188,
+  "Status": "MODERATION",
+  "State": "ON",
+  "StatusClarification": "Идут показы предыдущей версии объявления.",
+  "Type": "RESPONSIVE_AD",
+  "ResponsiveAd": {
+   "Texts": [
+    {
+     "Text": "Вы смотрели технику Luxhommè. Промокод NEWYEAR20: −20% на весь заказ.",
+     "Status": "ACCEPTED"
+    }
+   ],
+   "Titles": [
+    {
+     "Title": "Новый год в Luxhommè: −20% на всё",
+     "Status": "ACCEPTED"
+    }
+   ],
+   "AdImages": {
+    "Items": [
+     {
+      "ImageHash": "P8n1iAMHiK1cGcLGmJoQVA",
+      "ImageUrl": "https://direct.yandex.ru/images/direct/5331951/P8n1iAMHiK1cGcLGmJoQVA",
+      "Status": "ACCEPTED"
+     }
+    ]
+   },
+   "Href": "https://luxhomme.store/catalog",
+   "SitelinkSetId": 1530058421,
+   "AdExtensions": [
+    {
+     "AdExtensionId": 45316992,
+     "Type": "CALLOUT"
+    },
+    {
+     "AdExtensionId": 45316999,
+     "Type": "CALLOUT"
+    },
+    {
+     "AdExtensionId": 45539988,
+     "Type": "CALLOUT"
+    }
+   ]
+  }
+ },
+ {
+  "Id": 1928018705810119468,
+  "CampaignId": 716705252,
+  "AdGroupId": 5831945188,
+  "Status": "MODERATION",
+  "State": "ON",
+  "StatusClarification": "Идут показы предыдущей версии объявления.",
+  "Type": "RESPONSIVE_AD",
+  "ResponsiveAd": {
+   "Texts": [
+    {
+     "Text": "Две чаши на 7 и 5 литров, 18 программ. NEWYEAR20: −20% на весь заказ.",
+     "Status": "ACCEPTED"
+    }
+   ],
+   "Titles": [
+    {
+     "Title": "Аэрогриль AirChef Dual Pro: −20% по NEWYEAR20",
+     "Status": "ACCEPTED"
+    }
+   ],
+   "AdImages": {
+    "Items": [
+     {
+      "ImageHash": "pp81g-DyS2MvpB09nqB2LQ",
+      "ImageUrl": "https://direct.yandex.ru/images/direct/4011619/pp81g-DyS2MvpB09nqB2LQ",
+      "Status": "ACCEPTED"
+     }
+    ]
+   },
+   "Href": "https://luxhomme.store/products/airgrill-dual-pro",
+   "SitelinkSetId": 1530058421,
+   "AdExtensions": [
+    {
+     "AdExtensionId": 45316992,
+     "Type": "CALLOUT"
+    },
+    {
+     "AdExtensionId": 45316999,
+     "Type": "CALLOUT"
+    },
+    {
+     "AdExtensionId": 45539988,
+     "Type": "CALLOUT"
+    }
+   ]
+  }
+ },
+ {
+  "Id": 1928018705810119469,
+  "CampaignId": 716705252,
+  "AdGroupId": 5831945188,
+  "Status": "MODERATION",
+  "State": "ON",
+  "StatusClarification": "Идут показы предыдущей версии объявления.",
+  "Type": "RESPONSIVE_AD",
+  "ResponsiveAd": {
+   "Texts": [
+    {
+     "Text": "CoffeeMaker Classic, Caffio Professional и CremaX. Промокод NEWYEAR20: −20%.",
+     "Status": "ACCEPTED"
+    }
+   ],
+   "Titles": [
+    {
+     "Title": "Кофемашины Luxhommè: −20% по NEWYEAR20",
+     "Status": "ACCEPTED"
+    }
+   ],
+   "AdImages": {
+    "Items": [
+     {
+      "ImageHash": "k-RU4mbuevo5WGuoDsAVhA",
+      "ImageUrl": "https://direct.yandex.ru/images/direct/5220139/k-RU4mbuevo5WGuoDsAVhA",
+      "Status": "ACCEPTED"
+     }
+    ]
+   },
+   "Href": "https://luxhomme.store/catalog/kofemashiny",
+   "SitelinkSetId": 1530058421,
+   "AdExtensions": [
+    {
+     "AdExtensionId": 45316992,
+     "Type": "CALLOUT"
+    },
+    {
+     "AdExtensionId": 45316999,
+     "Type": "CALLOUT"
+    },
+    {
+     "AdExtensionId": 45539988,
+     "Type": "CALLOUT"
+    }
+   ]
+  }
+ },
+ {
+  "Id": 1928018745539221672,
+  "CampaignId": 716705252,
+  "AdGroupId": 5831946103,
+  "Status": "MODERATION",
+  "State": "ON",
+  "StatusClarification": "Идут показы предыдущей версии объявления.",
+  "Type": "RESPONSIVE_AD",
+  "ResponsiveAd": {
+   "Texts": [
+    {
+     "Text": "Вы смотрели технику Luxhommè. Промокод NEWYEAR20: −20% на весь заказ.",
+     "Status": "ACCEPTED"
+    }
+   ],
+   "Titles": [
+    {
+     "Title": "Новый год в Luxhommè: −20% на всё",
+     "Status": "ACCEPTED"
+    }
+   ],
+   "AdImages": {
+    "Items": [
+     {
+      "ImageHash": "P8n1iAMHiK1cGcLGmJoQVA",
+      "ImageUrl": "https://direct.yandex.ru/images/direct/5331951/P8n1iAMHiK1cGcLGmJoQVA",
+      "Status": "ACCEPTED"
+     }
+    ]
+   },
+   "Href": "https://luxhomme.store/catalog",
+   "SitelinkSetId": 1530058421,
+   "AdExtensions": [
+    {
+     "AdExtensionId": 45316992,
+     "Type": "CALLOUT"
+    },
+    {
+     "AdExtensionId": 45316999,
+     "Type": "CALLOUT"
+    },
+    {
+     "AdExtensionId": 45539988,
+     "Type": "CALLOUT"
+    }
+   ]
+  }
+ },
+ {
+  "Id": 1928018745539221673,
+  "CampaignId": 716705252,
+  "AdGroupId": 5831946103,
+  "Status": "ACCEPTED",
+  "State": "ON",
+  "StatusClarification": "Идут показы.",
+  "Type": "RESPONSIVE_AD",
+  "ResponsiveAd": {
+   "Texts": [
+    {
+     "Text": "Беспроводной, до 60 минут работы. NEWYEAR20: −20% на весь заказ.",
+     "Status": "ACCEPTED"
+    }
+   ],
+   "Titles": [
+    {
+     "Title": "Пылесос Aerlyn: −20% по промокоду NEWYEAR20",
+     "Status": "ACCEPTED"
+    }
+   ],
+   "AdImages": {
+    "Items": [
+     {
+      "ImageHash": "BD-mL8vY1TjdkDIAW1f56g",
+      "ImageUrl": "https://direct.yandex.ru/images/direct/4488415/BD-mL8vY1TjdkDIAW1f56g",
+      "Status": "ACCEPTED"
+     }
+    ]
+   },
+   "Href": "https://luxhomme.store/products/vertikalnyj-suhoj-pylesos-aerlyn",
+   "SitelinkSetId": 1530058421,
+   "AdExtensions": [
+    {
+     "AdExtensionId": 45316992,
+     "Type": "CALLOUT"
+    },
+    {
+     "AdExtensionId": 45316999,
+     "Type": "CALLOUT"
+    },
+    {
+     "AdExtensionId": 45539988,
+     "Type": "CALLOUT"
+    }
+   ]
+  }
+ },
+ {
+  "Id": 1928018745539221674,
+  "CampaignId": 716705252,
+  "AdGroupId": 5831946103,
+  "Status": "MODERATION",
+  "State": "ON",
+  "StatusClarification": "Идут показы предыдущей версии объявления.",
+  "Type": "RESPONSIVE_AD",
+  "ResponsiveAd": {
+   "Texts": [
+    {
+     "Text": "Две чаши на 7 и 5 литров, 18 программ. NEWYEAR20: −20% на весь заказ.",
+     "Status": "ACCEPTED"
+    }
+   ],
+   "Titles": [
+    {
+     "Title": "Аэрогриль AirChef Dual Pro: −20% по NEWYEAR20",
+     "Status": "ACCEPTED"
+    }
+   ],
+   "AdImages": {
+    "Items": [
+     {
+      "ImageHash": "pp81g-DyS2MvpB09nqB2LQ",
+      "ImageUrl": "https://direct.yandex.ru/images/direct/4011619/pp81g-DyS2MvpB09nqB2LQ",
+      "Status": "ACCEPTED"
+     }
+    ]
+   },
+   "Href": "https://luxhomme.store/products/airgrill-dual-pro",
+   "SitelinkSetId": 1530058421,
+   "AdExtensions": [
+    {
+     "AdExtensionId": 45316992,
+     "Type": "CALLOUT"
+    },
+    {
+     "AdExtensionId": 45316999,
+     "Type": "CALLOUT"
+    },
+    {
+     "AdExtensionId": 45539988,
+     "Type": "CALLOUT"
+    }
+   ]
+  }
+ },
+ {
+  "Id": 1928018754128355801,
+  "CampaignId": 716705252,
+  "AdGroupId": 5831946627,
+  "Status": "MODERATION",
+  "State": "ON",
+  "StatusClarification": "Идут показы предыдущей версии объявления.",
+  "Type": "RESPONSIVE_AD",
+  "ResponsiveAd": {
+   "Texts": [
+    {
+     "Text": "Вы смотрели технику Luxhommè. Промокод NEWYEAR20: −20% на весь заказ.",
+     "Status": "ACCEPTED"
+    }
+   ],
+   "Titles": [
+    {
+     "Title": "Новый год в Luxhommè: −20% на всё",
+     "Status": "ACCEPTED"
+    }
+   ],
+   "AdImages": {
+    "Items": [
+     {
+      "ImageHash": "P8n1iAMHiK1cGcLGmJoQVA",
+      "ImageUrl": "https://direct.yandex.ru/images/direct/5331951/P8n1iAMHiK1cGcLGmJoQVA",
+      "Status": "ACCEPTED"
+     }
+    ]
+   },
+   "Href": "https://luxhomme.store/catalog",
+   "SitelinkSetId": 1530058421,
+   "AdExtensions": [
+    {
+     "AdExtensionId": 45316992,
+     "Type": "CALLOUT"
+    },
+    {
+     "AdExtensionId": 45316999,
+     "Type": "CALLOUT"
+    },
+    {
+     "AdExtensionId": 45539988,
+     "Type": "CALLOUT"
+    }
+   ]
+  }
+ },
+ {
+  "Id": 1928018754128355802,
+  "CampaignId": 716705252,
+  "AdGroupId": 5831946627,
+  "Status": "MODERATION",
+  "State": "ON",
+  "StatusClarification": "Идут показы предыдущей версии объявления.",
+  "Type": "RESPONSIVE_AD",
+  "ResponsiveAd": {
+   "Texts": [
+    {
+     "Text": "CoffeeMaker Classic, Caffio Professional и CremaX. Промокод NEWYEAR20: −20%.",
+     "Status": "ACCEPTED"
+    }
+   ],
+   "Titles": [
+    {
+     "Title": "Кофемашины Luxhommè: −20% по NEWYEAR20",
+     "Status": "ACCEPTED"
+    }
+   ],
+   "AdImages": {
+    "Items": [
+     {
+      "ImageHash": "k-RU4mbuevo5WGuoDsAVhA",
+      "ImageUrl": "https://direct.yandex.ru/images/direct/5220139/k-RU4mbuevo5WGuoDsAVhA",
+      "Status": "ACCEPTED"
+     }
+    ]
+   },
+   "Href": "https://luxhomme.store/catalog/kofemashiny",
+   "SitelinkSetId": 1530058421,
+   "AdExtensions": [
+    {
+     "AdExtensionId": 45316992,
+     "Type": "CALLOUT"
+    },
+    {
+     "AdExtensionId": 45316999,
+     "Type": "CALLOUT"
+    },
+    {
+     "AdExtensionId": 45539988,
+     "Type": "CALLOUT"
+    }
+   ]
+  }
+ },
+ {
+  "Id": 1928018754128355803,
+  "CampaignId": 716705252,
+  "AdGroupId": 5831946627,
+  "Status": "MODERATION",
+  "State": "ON",
+  "StatusClarification": "Идут показы предыдущей версии объявления.",
+  "Type": "RESPONSIVE_AD",
+  "ResponsiveAd": {
+   "Texts": [
+    {
+     "Text": "Пол, мебель и одежда паром без химии. NEWYEAR20: −20% на весь заказ.",
+     "Status": "ACCEPTED"
+    }
+   ],
+   "Titles": [
+    {
+     "Title": "Паровые швабры Luxhommè: −20% по NEWYEAR20",
+     "Status": "ACCEPTED"
+    }
+   ],
+   "AdImages": {
+    "Items": [
+     {
+      "ImageHash": "_qg-X0FlVcKVbBbf2FDZdg",
+      "ImageUrl": "https://direct.yandex.ru/images/direct/5232614/_qg-X0FlVcKVbBbf2FDZdg",
+      "Status": "ACCEPTED"
+     }
+    ]
+   },
+   "Href": "https://luxhomme.store/catalog/parovye-shvabry",
+   "SitelinkSetId": 1530058421,
+   "AdExtensions": [
+    {
+     "AdExtensionId": 45316992,
+     "Type": "CALLOUT"
+    },
+    {
+     "AdExtensionId": 45316999,
+     "Type": "CALLOUT"
+    },
+    {
+     "AdExtensionId": 45539988,
+     "Type": "CALLOUT"
+    }
+   ]
+  }
+ },
+ {
+  "Id": 1928556229557611990,
+  "CampaignId": 716705252,
+  "AdGroupId": 5834647351,
+  "Status": "MODERATION",
+  "State": "OFF",
+  "StatusClarification": "Ожидает модерации.",
+  "Type": "RESPONSIVE_AD",
+  "ResponsiveAd": {
+   "Texts": [
+    {
+     "Text": "Подарки близким к Новому году. Промокод NEWYEAR20: −20% на весь заказ.",
+     "Status": "ACCEPTED"
+    }
+   ],
+   "Titles": [
+    {
+     "Title": "Подарки к Новому году: −20% в Luxhommè",
+     "Status": "ACCEPTED"
+    }
+   ],
+   "AdImages": {
+    "Items": [
+     {
+      "ImageHash": "P8n1iAMHiK1cGcLGmJoQVA",
+      "ImageUrl": "https://direct.yandex.ru/images/direct/5331951/P8n1iAMHiK1cGcLGmJoQVA",
+      "Status": "ACCEPTED"
+     }
+    ]
+   },
+   "Href": "https://luxhomme.store/catalog",
+   "SitelinkSetId": 1530058421,
+   "AdExtensions": [
+    {
+     "AdExtensionId": 45316992,
+     "Type": "CALLOUT"
+    },
+    {
+     "AdExtensionId": 45316999,
+     "Type": "CALLOUT"
+    },
+    {
+     "AdExtensionId": 45539988,
+     "Type": "CALLOUT"
+    }
+   ]
+  }
+ },
+ {
+  "Id": 1928556229557611991,
+  "CampaignId": 716705252,
+  "AdGroupId": 5834647351,
+  "Status": "MODERATION",
+  "State": "OFF",
+  "StatusClarification": "Ожидает модерации.",
+  "Type": "RESPONSIVE_AD",
+  "ResponsiveAd": {
+   "Texts": [
+    {
+     "Text": "Две чаши на 7 и 5 литров, 18 программ. NEWYEAR20: −20% на весь заказ.",
+     "Status": "ACCEPTED"
+    }
+   ],
+   "Titles": [
+    {
+     "Title": "Аэрогриль AirChef Dual Pro: −20% по NEWYEAR20",
+     "Status": "ACCEPTED"
+    }
+   ],
+   "AdImages": {
+    "Items": [
+     {
+      "ImageHash": "pp81g-DyS2MvpB09nqB2LQ",
+      "ImageUrl": "https://direct.yandex.ru/images/direct/4011619/pp81g-DyS2MvpB09nqB2LQ",
+      "Status": "ACCEPTED"
+     }
+    ]
+   },
+   "Href": "https://luxhomme.store/products/airgrill-dual-pro",
+   "SitelinkSetId": 1530058421,
+   "AdExtensions": [
+    {
+     "AdExtensionId": 45316992,
+     "Type": "CALLOUT"
+    },
+    {
+     "AdExtensionId": 45316999,
+     "Type": "CALLOUT"
+    },
+    {
+     "AdExtensionId": 45539988,
+     "Type": "CALLOUT"
+    }
+   ]
+  }
+ },
+ {
+  "Id": 1928556229557611992,
+  "CampaignId": 716705252,
+  "AdGroupId": 5834647351,
+  "Status": "MODERATION",
+  "State": "OFF",
+  "StatusClarification": "Ожидает модерации.",
+  "Type": "RESPONSIVE_AD",
+  "ResponsiveAd": {
+   "Texts": [
+    {
+     "Text": "CoffeeMaker Classic, Caffio Professional и CremaX. Промокод NEWYEAR20: −20%.",
+     "Status": "ACCEPTED"
+    }
+   ],
+   "Titles": [
+    {
+     "Title": "Кофемашины Luxhommè: −20% по NEWYEAR20",
+     "Status": "ACCEPTED"
+    }
+   ],
+   "AdImages": {
+    "Items": [
+     {
+      "ImageHash": "k-RU4mbuevo5WGuoDsAVhA",
+      "ImageUrl": "https://direct.yandex.ru/images/direct/5220139/k-RU4mbuevo5WGuoDsAVhA",
+      "Status": "ACCEPTED"
+     }
+    ]
+   },
+   "Href": "https://luxhomme.store/catalog/kofemashiny",
+   "SitelinkSetId": 1530058421,
+   "AdExtensions": [
+    {
+     "AdExtensionId": 45316992,
+     "Type": "CALLOUT"
+    },
+    {
+     "AdExtensionId": 45316999,
+     "Type": "CALLOUT"
+    },
+    {
+     "AdExtensionId": 45539988,
+     "Type": "CALLOUT"
+    }
+   ]
+  }
+ },
+ {
+  "Id": 1928492171193026020,
+  "CampaignId": 716887296,
+  "AdGroupId": 5834468757,
+  "Status": "ACCEPTED",
+  "State": "ON",
+  "StatusClarification": "Идут показы.",
+  "Type": "RESPONSIVE_AD",
+  "ResponsiveAd": {
+   "Texts": [
+    {
+     "Text": "Вы смотрели технику Luxhommè. Промокод NEWYEAR20: −20% на весь заказ.",
+     "Status": "ACCEPTED"
+    }
+   ],
+   "Titles": [
+    {
+     "Title": "Новогодние подарки Luxhommè: −20% Промокод NEWYEAR20",
+     "Status": "ACCEPTED"
+    }
+   ],
+   "AdImages": {
+    "Items": [
+     {
+      "ImageHash": "P8n1iAMHiK1cGcLGmJoQVA",
+      "ImageUrl": "https://direct.yandex.ru/images/direct/5331951/P8n1iAMHiK1cGcLGmJoQVA",
+      "Status": "ACCEPTED"
+     }
+    ]
+   },
+   "Href": "https://luxhomme.store/catalog",
+   "SitelinkSetId": 1530058421,
+   "AdExtensions": [
+    {
+     "AdExtensionId": 45316992,
+     "Type": "CALLOUT"
+    },
+    {
+     "AdExtensionId": 45316999,
+     "Type": "CALLOUT"
+    },
+    {
+     "AdExtensionId": 45539988,
+     "Type": "CALLOUT"
+    }
+   ]
+  }
+ },
+ {
+  "Id": 1928492171193026021,
+  "CampaignId": 716887296,
+  "AdGroupId": 5834468757,
+  "Status": "ACCEPTED",
+  "State": "ON",
+  "StatusClarification": "Идут показы.",
+  "Type": "RESPONSIVE_AD",
+  "ResponsiveAd": {
+   "Texts": [
+    {
+     "Text": "Вы смотрели AirChef Dual Pro. Промокод NEWYEAR20: −20% на весь заказ.",
+     "Status": "ACCEPTED"
+    }
+   ],
+   "Titles": [
+    {
+     "Title": "Аэрогриль AirChef Dual Pro: −20% Промокод NEWYEAR20",
+     "Status": "ACCEPTED"
+    }
+   ],
+   "AdImages": {
+    "Items": [
+     {
+      "ImageHash": "pp81g-DyS2MvpB09nqB2LQ",
+      "ImageUrl": "https://direct.yandex.ru/images/direct/4011619/pp81g-DyS2MvpB09nqB2LQ",
+      "Status": "ACCEPTED"
+     }
+    ]
+   },
+   "Href": "https://luxhomme.store/products/airgrill-dual-pro",
+   "SitelinkSetId": 1530058421,
+   "AdExtensions": [
+    {
+     "AdExtensionId": 45316992,
+     "Type": "CALLOUT"
+    },
+    {
+     "AdExtensionId": 45316999,
+     "Type": "CALLOUT"
+    },
+    {
+     "AdExtensionId": 45539988,
+     "Type": "CALLOUT"
+    }
+   ]
+  }
+ },
+ {
+  "Id": 1928492171193026022,
+  "CampaignId": 716887296,
+  "AdGroupId": 5834468757,
+  "Status": "ACCEPTED",
+  "State": "ON",
+  "StatusClarification": "Идут показы.",
+  "Type": "RESPONSIVE_AD",
+  "ResponsiveAd": {
+   "Texts": [
+    {
+     "Text": "Кофемашина CremaX с кофемолкой. Промокод NEWYEAR20: −20% на весь заказ.",
+     "Status": "ACCEPTED"
+    }
+   ],
+   "Titles": [
+    {
+     "Title": "Кофемашина CremaX: −20% Промокод NEWYEAR20",
+     "Status": "ACCEPTED"
+    }
+   ],
+   "AdImages": {
+    "Items": [
+     {
+      "ImageHash": "k-RU4mbuevo5WGuoDsAVhA",
+      "ImageUrl": "https://direct.yandex.ru/images/direct/5220139/k-RU4mbuevo5WGuoDsAVhA",
+      "Status": "ACCEPTED"
+     }
+    ]
+   },
+   "Href": "https://luxhomme.store/products/cremax",
+   "SitelinkSetId": 1530058421,
+   "AdExtensions": [
+    {
+     "AdExtensionId": 45316992,
+     "Type": "CALLOUT"
+    },
+    {
+     "AdExtensionId": 45316999,
+     "Type": "CALLOUT"
+    },
+    {
+     "AdExtensionId": 45539988,
+     "Type": "CALLOUT"
+    }
+   ]
+  }
+ },
+ {
+  "Id": 1928492171193026025,
+  "CampaignId": 716887296,
+  "AdGroupId": 5834468758,
+  "Status": "ACCEPTED",
+  "State": "ON",
+  "StatusClarification": "Идут показы.",
+  "Type": "RESPONSIVE_AD",
+  "ResponsiveAd": {
+   "Texts": [
+    {
+     "Text": "Аэрогрили, кофемашины, пылесосы и швабры. Скидка 20% на весь заказ.",
+     "Status": "ACCEPTED"
+    }
+   ],
+   "Titles": [
+    {
+     "Title": "Новогодние подарки Luxhommè: −20% Промокод NEWYEAR20",
+     "Status": "ACCEPTED"
+    }
+   ],
+   "AdImages": {
+    "Items": [
+     {
+      "ImageHash": "P8n1iAMHiK1cGcLGmJoQVA",
+      "ImageUrl": "https://direct.yandex.ru/images/direct/5331951/P8n1iAMHiK1cGcLGmJoQVA",
+      "Status": "ACCEPTED"
+     }
+    ]
+   },
+   "Href": "https://luxhomme.store/catalog",
+   "SitelinkSetId": 1530058421,
+   "AdExtensions": [
+    {
+     "AdExtensionId": 45316992,
+     "Type": "CALLOUT"
+    },
+    {
+     "AdExtensionId": 45316999,
+     "Type": "CALLOUT"
+    },
+    {
+     "AdExtensionId": 45539988,
+     "Type": "CALLOUT"
+    }
+   ]
+  }
+ },
+ {
+  "Id": 1928492171193026026,
+  "CampaignId": 716887296,
+  "AdGroupId": 5834468758,
+  "Status": "ACCEPTED",
+  "State": "ON",
+  "StatusClarification": "Идут показы.",
+  "Type": "RESPONSIVE_AD",
+  "ResponsiveAd": {
+   "Texts": [
+    {
+     "Text": "Две чаши на 7 и 5 литров, 18 программ. NEWYEAR20: −20% на весь заказ.",
+     "Status": "ACCEPTED"
+    }
+   ],
+   "Titles": [
+    {
+     "Title": "Аэрогриль AirChef Dual Pro: −20% Промокод NEWYEAR20",
+     "Status": "ACCEPTED"
+    }
+   ],
+   "AdImages": {
+    "Items": [
+     {
+      "ImageHash": "pp81g-DyS2MvpB09nqB2LQ",
+      "ImageUrl": "https://direct.yandex.ru/images/direct/4011619/pp81g-DyS2MvpB09nqB2LQ",
+      "Status": "ACCEPTED"
+     }
+    ]
+   },
+   "Href": "https://luxhomme.store/products/airgrill-dual-pro",
+   "SitelinkSetId": 1530058421,
+   "AdExtensions": [
+    {
+     "AdExtensionId": 45316992,
+     "Type": "CALLOUT"
+    },
+    {
+     "AdExtensionId": 45316999,
+     "Type": "CALLOUT"
+    },
+    {
+     "AdExtensionId": 45539988,
+     "Type": "CALLOUT"
+    }
+   ]
+  }
+ },
+ {
+  "Id": 1928492171193026027,
+  "CampaignId": 716887296,
+  "AdGroupId": 5834468758,
+  "Status": "ACCEPTED",
+  "State": "ON",
+  "StatusClarification": "Идут показы.",
+  "Type": "RESPONSIVE_AD",
+  "ResponsiveAd": {
+   "Texts": [
+    {
+     "Text": "Встроенная кофемолка, два капучинатора. NEWYEAR20: −20% на весь заказ.",
+     "Status": "ACCEPTED"
+    }
+   ],
+   "Titles": [
+    {
+     "Title": "Кофемашина CremaX: −20% Промокод NEWYEAR20",
+     "Status": "ACCEPTED"
+    }
+   ],
+   "AdImages": {
+    "Items": [
+     {
+      "ImageHash": "k-RU4mbuevo5WGuoDsAVhA",
+      "ImageUrl": "https://direct.yandex.ru/images/direct/5220139/k-RU4mbuevo5WGuoDsAVhA",
+      "Status": "ACCEPTED"
+     }
+    ]
+   },
+   "Href": "https://luxhomme.store/products/cremax",
+   "SitelinkSetId": 1530058421,
+   "AdExtensions": [
+    {
+     "AdExtensionId": 45316992,
+     "Type": "CALLOUT"
+    },
+    {
+     "AdExtensionId": 45316999,
+     "Type": "CALLOUT"
+    },
+    {
+     "AdExtensionId": 45539988,
+     "Type": "CALLOUT"
+    }
+   ]
+  }
+ },
+ {
+  "Id": 1928492171193026023,
+  "CampaignId": 716887296,
+  "AdGroupId": 5834469060,
+  "Status": "ACCEPTED",
+  "State": "ON",
+  "StatusClarification": "Идут показы.",
+  "Type": "RESPONSIVE_AD",
+  "ResponsiveAd": {
+   "Texts": [
+    {
+     "Text": "Паровая швабра SC-100 Max. Промокод NEWYEAR20: −20% на весь заказ.",
+     "Status": "ACCEPTED"
+    }
+   ],
+   "Titles": [
+    {
+     "Title": "Паровая швабра SC-100 Max: −20% Промокод NEWYEAR20",
+     "Status": "ACCEPTED"
+    }
+   ],
+   "AdImages": {
+    "Items": [
+     {
+      "ImageHash": "_qg-X0FlVcKVbBbf2FDZdg",
+      "ImageUrl": "https://direct.yandex.ru/images/direct/5232614/_qg-X0FlVcKVbBbf2FDZdg",
+      "Status": "ACCEPTED"
+     }
+    ]
+   },
+   "Href": "https://luxhomme.store/products/sc-100",
+   "SitelinkSetId": 1530058421,
+   "AdExtensions": [
+    {
+     "AdExtensionId": 45316992,
+     "Type": "CALLOUT"
+    },
+    {
+     "AdExtensionId": 45316999,
+     "Type": "CALLOUT"
+    },
+    {
+     "AdExtensionId": 45539988,
+     "Type": "CALLOUT"
+    }
+   ]
+  }
+ },
+ {
+  "Id": 1928492171193026024,
+  "CampaignId": 716887296,
+  "AdGroupId": 5834469060,
+  "Status": "ACCEPTED",
+  "State": "ON",
+  "StatusClarification": "Идут показы.",
+  "Type": "RESPONSIVE_AD",
+  "ResponsiveAd": {
+   "Texts": [
+    {
+     "Text": "Беспроводной пылесос Aerlyn. Промокод NEWYEAR20: −20% на весь заказ.",
+     "Status": "ACCEPTED"
+    }
+   ],
+   "Titles": [
+    {
+     "Title": "Пылесос Aerlyn: −20% Промокод NEWYEAR20",
+     "Status": "ACCEPTED"
+    }
+   ],
+   "AdImages": {
+    "Items": [
+     {
+      "ImageHash": "BD-mL8vY1TjdkDIAW1f56g",
+      "ImageUrl": "https://direct.yandex.ru/images/direct/4488415/BD-mL8vY1TjdkDIAW1f56g",
+      "Status": "ACCEPTED"
+     }
+    ]
+   },
+   "Href": "https://luxhomme.store/products/vertikalnyj-suhoj-pylesos-aerlyn",
+   "SitelinkSetId": 1530058421,
+   "AdExtensions": [
+    {
+     "AdExtensionId": 45316992,
+     "Type": "CALLOUT"
+    },
+    {
+     "AdExtensionId": 45316999,
+     "Type": "CALLOUT"
+    },
+    {
+     "AdExtensionId": 45539988,
+     "Type": "CALLOUT"
+    }
+   ]
+  }
+ },
+ {
+  "Id": 1928492171193026028,
+  "CampaignId": 716887296,
+  "AdGroupId": 5834469061,
+  "Status": "ACCEPTED",
+  "State": "ON",
+  "StatusClarification": "Идут показы.",
+  "Type": "RESPONSIVE_AD",
+  "ResponsiveAd": {
+   "Texts": [
+    {
+     "Text": "Пол, мебель и одежда паром без химии. NEWYEAR20: −20% на весь заказ.",
+     "Status": "ACCEPTED"
+    }
+   ],
+   "Titles": [
+    {
+     "Title": "Паровая швабра SC-100 Max: −20% Промокод NEWYEAR20",
+     "Status": "ACCEPTED"
+    }
+   ],
+   "AdImages": {
+    "Items": [
+     {
+      "ImageHash": "_qg-X0FlVcKVbBbf2FDZdg",
+      "ImageUrl": "https://direct.yandex.ru/images/direct/5232614/_qg-X0FlVcKVbBbf2FDZdg",
+      "Status": "ACCEPTED"
+     }
+    ]
+   },
+   "Href": "https://luxhomme.store/products/sc-100",
+   "SitelinkSetId": 1530058421,
+   "AdExtensions": [
+    {
+     "AdExtensionId": 45316992,
+     "Type": "CALLOUT"
+    },
+    {
+     "AdExtensionId": 45316999,
+     "Type": "CALLOUT"
+    },
+    {
+     "AdExtensionId": 45539988,
+     "Type": "CALLOUT"
+    }
+   ]
+  }
+ },
+ {
+  "Id": 1928492171193026029,
+  "CampaignId": 716887296,
+  "AdGroupId": 5834469061,
+  "Status": "ACCEPTED",
+  "State": "ON",
+  "StatusClarification": "Идут показы.",
+  "Type": "RESPONSIVE_AD",
+  "ResponsiveAd": {
+   "Texts": [
+    {
+     "Text": "Беспроводной, до 60 минут работы. NEWYEAR20: −20% на весь заказ.",
+     "Status": "ACCEPTED"
+    }
+   ],
+   "Titles": [
+    {
+     "Title": "Пылесос Aerlyn: −20% Промокод NEWYEAR20",
+     "Status": "ACCEPTED"
+    }
+   ],
+   "AdImages": {
+    "Items": [
+     {
+      "ImageHash": "BD-mL8vY1TjdkDIAW1f56g",
+      "ImageUrl": "https://direct.yandex.ru/images/direct/4488415/BD-mL8vY1TjdkDIAW1f56g",
+      "Status": "ACCEPTED"
+     }
+    ]
+   },
+   "Href": "https://luxhomme.store/products/vertikalnyj-suhoj-pylesos-aerlyn",
+   "SitelinkSetId": 1530058421,
+   "AdExtensions": [
+    {
+     "AdExtensionId": 45316992,
+     "Type": "CALLOUT"
+    },
+    {
+     "AdExtensionId": 45316999,
+     "Type": "CALLOUT"
+    },
+    {
+     "AdExtensionId": 45539988,
+     "Type": "CALLOUT"
+    }
+   ]
+  }
+ },
+ {
+  "Id": 1928492171193026030,
+  "CampaignId": 716887296,
+  "AdGroupId": 5834469061,
+  "Status": "ACCEPTED",
+  "State": "ON",
+  "StatusClarification": "Идут показы.",
+  "Type": "RESPONSIVE_AD",
+  "ResponsiveAd": {
+   "Texts": [
+    {
+     "Text": "Аэрогрили, кофемашины, пылесосы и швабры. Скидка 20% на весь заказ.",
+     "Status": "ACCEPTED"
+    }
+   ],
+   "Titles": [
+    {
+     "Title": "Новогодние подарки Luxhommè: −20% Промокод NEWYEAR20",
+     "Status": "ACCEPTED"
+    }
+   ],
+   "AdImages": {
+    "Items": [
+     {
+      "ImageHash": "P8n1iAMHiK1cGcLGmJoQVA",
+      "ImageUrl": "https://direct.yandex.ru/images/direct/5331951/P8n1iAMHiK1cGcLGmJoQVA",
+      "Status": "ACCEPTED"
+     }
+    ]
+   },
+   "Href": "https://luxhomme.store/catalog",
+   "SitelinkSetId": 1530058421,
+   "AdExtensions": [
+    {
+     "AdExtensionId": 45316992,
+     "Type": "CALLOUT"
+    },
+    {
+     "AdExtensionId": 45316999,
+     "Type": "CALLOUT"
+    },
+    {
+     "AdExtensionId": 45539988,
+     "Type": "CALLOUT"
+    }
+   ]
+  }
+ },
+ {
+  "Id": 1928016065478602143,
+  "CampaignId": 716703308,
+  "AdGroupId": 5831919498,
+  "Status": "ACCEPTED",
+  "State": "ON",
+  "StatusClarification": "Идут показы.",
+  "Type": "RESPONSIVE_AD",
+  "ResponsiveAd": {
+   "Texts": [
+    {
+     "Text": "Новый год в Luxhommè: −20% на всю технику по промокоду NEWYEAR20.",
+     "Status": "ACCEPTED"
+    }
+   ],
+   "Titles": [
+    {
+     "Title": "Luxhommè: официальный магазин техники",
+     "Status": "ACCEPTED"
+    }
+   ],
+   "AdImages": {
+    "Items": [
+     {
+      "ImageHash": "P8n1iAMHiK1cGcLGmJoQVA",
+      "ImageUrl": "https://direct.yandex.ru/images/direct/5331951/P8n1iAMHiK1cGcLGmJoQVA",
+      "Status": "ACCEPTED"
+     }
+    ]
+   },
+   "Href": "https://luxhomme.store/catalog",
+   "SitelinkSetId": 1530058421,
+   "AdExtensions": [
+    {
+     "AdExtensionId": 45316992,
+     "Type": "CALLOUT"
+    },
+    {
+     "AdExtensionId": 45316999,
+     "Type": "CALLOUT"
+    },
+    {
+     "AdExtensionId": 45539988,
+     "Type": "CALLOUT"
+    }
+   ]
+  }
+ },
+ {
+  "Id": 1928016065478602144,
+  "CampaignId": 716703308,
+  "AdGroupId": 5831919498,
+  "Status": "ACCEPTED",
+  "State": "ON",
+  "StatusClarification": "Идут показы.",
+  "Type": "RESPONSIVE_AD",
+  "ResponsiveAd": {
+   "Texts": [
+    {
+     "Text": "Кофемашины, аэрогрили, пылесосы и паровые швабры. Промокод NEWYEAR20: −20%.",
+     "Status": "ACCEPTED"
+    }
+   ],
+   "Titles": [
+    {
+     "Title": "Техника Luxhommè со скидкой 20%",
+     "Status": "ACCEPTED"
+    }
+   ],
+   "AdImages": {
+    "Items": [
+     {
+      "ImageHash": "P8n1iAMHiK1cGcLGmJoQVA",
+      "ImageUrl": "https://direct.yandex.ru/images/direct/5331951/P8n1iAMHiK1cGcLGmJoQVA",
+      "Status": "ACCEPTED"
+     }
+    ]
+   },
+   "Href": "https://luxhomme.store/catalog",
+   "SitelinkSetId": 1530058421,
+   "AdExtensions": [
+    {
+     "AdExtensionId": 45316992,
+     "Type": "CALLOUT"
+    },
+    {
+     "AdExtensionId": 45316999,
+     "Type": "CALLOUT"
+    },
+    {
+     "AdExtensionId": 45539988,
+     "Type": "CALLOUT"
+    }
+   ]
+  }
+ },
+ {
+  "Id": 1928016072996139264,
+  "CampaignId": 716703308,
+  "AdGroupId": 5831919562,
+  "Status": "ACCEPTED",
+  "State": "ON",
+  "StatusClarification": "Идут показы.",
+  "Type": "RESPONSIVE_AD",
+  "ResponsiveAd": {
+   "Texts": [
+    {
+     "Text": "EcoSteam Pro и SC-100 Max моют пол паром без химии. −20% по NEWYEAR20.",
+     "Status": "ACCEPTED"
+    }
+   ],
+   "Titles": [
+    {
+     "Title": "Паровые швабры Luxhommè со скидкой 20%",
+     "Status": "ACCEPTED"
+    }
+   ],
+   "AdImages": {
+    "Items": [
+     {
+      "ImageHash": "_qg-X0FlVcKVbBbf2FDZdg",
+      "ImageUrl": "https://direct.yandex.ru/images/direct/5232614/_qg-X0FlVcKVbBbf2FDZdg",
+      "Status": "ACCEPTED"
+     }
+    ]
+   },
+   "Href": "https://luxhomme.store/catalog/parovye-shvabry",
+   "SitelinkSetId": 1530058421,
+   "AdExtensions": [
+    {
+     "AdExtensionId": 45316992,
+     "Type": "CALLOUT"
+    },
+    {
+     "AdExtensionId": 45316999,
+     "Type": "CALLOUT"
+    },
+    {
+     "AdExtensionId": 45539988,
+     "Type": "CALLOUT"
+    }
+   ]
+  }
+ },
+ {
+  "Id": 1928016080510895331,
+  "CampaignId": 716703308,
+  "AdGroupId": 5831919569,
+  "Status": "ACCEPTED",
+  "State": "ON",
+  "StatusClarification": "Идут показы.",
+  "Type": "RESPONSIVE_AD",
+  "ResponsiveAd": {
+   "Texts": [
+    {
+     "Text": "Cleneo Pro и Aqvion Pro для пола, ковров и мебели. −20% по NEWYEAR20.",
+     "Status": "ACCEPTED"
+    }
+   ],
+   "Titles": [
+    {
+     "Title": "Моющие пылесосы Luxhommè: скидка 20%",
+     "Status": "ACCEPTED"
+    }
+   ],
+   "AdImages": {
+    "Items": [
+     {
+      "ImageHash": "P8n1iAMHiK1cGcLGmJoQVA",
+      "ImageUrl": "https://direct.yandex.ru/images/direct/5331951/P8n1iAMHiK1cGcLGmJoQVA",
+      "Status": "ACCEPTED"
+     }
+    ]
+   },
+   "Href": "https://luxhomme.store/catalog/moyushchie-pylesosy",
+   "SitelinkSetId": 1530058421,
+   "AdExtensions": [
+    {
+     "AdExtensionId": 45316992,
+     "Type": "CALLOUT"
+    },
+    {
+     "AdExtensionId": 45316999,
+     "Type": "CALLOUT"
+    },
+    {
+     "AdExtensionId": 45539988,
+     "Type": "CALLOUT"
+    }
+   ]
+  }
+ },
+ {
+  "Id": 1928016086954545788,
+  "CampaignId": 716703308,
+  "AdGroupId": 5831919590,
+  "Status": "ACCEPTED",
+  "State": "ON",
+  "StatusClarification": "Идут показы.",
+  "Type": "RESPONSIVE_AD",
+  "ResponsiveAd": {
+   "Texts": [
+    {
+     "Text": "Беспроводной вертикальный, сухая и влажная уборка. −20% по NEWYEAR20.",
+     "Status": "ACCEPTED"
+    }
+   ],
+   "Titles": [
+    {
+     "Title": "Пылесос Luxhommè Aerlyn со скидкой 20%",
+     "Status": "ACCEPTED"
+    }
+   ],
+   "AdImages": {
+    "Items": [
+     {
+      "ImageHash": "BD-mL8vY1TjdkDIAW1f56g",
+      "ImageUrl": "https://direct.yandex.ru/images/direct/4488415/BD-mL8vY1TjdkDIAW1f56g",
+      "Status": "ACCEPTED"
+     }
+    ]
+   },
+   "Href": "https://luxhomme.store/products/vertikalnyj-suhoj-pylesos-aerlyn",
+   "SitelinkSetId": 1530058421,
+   "AdExtensions": [
+    {
+     "AdExtensionId": 45316992,
+     "Type": "CALLOUT"
+    },
+    {
+     "AdExtensionId": 45316999,
+     "Type": "CALLOUT"
+    },
+    {
+     "AdExtensionId": 45539988,
+     "Type": "CALLOUT"
+    }
+   ]
+  }
+ },
+ {
+  "Id": 1928016095542164084,
+  "CampaignId": 716703308,
+  "AdGroupId": 5831920582,
+  "Status": "ACCEPTED",
+  "State": "ON",
+  "StatusClarification": "Идут показы.",
+  "Type": "RESPONSIVE_AD",
+  "ResponsiveAd": {
+   "Texts": [
+    {
+     "Text": "CoffeeMaker Classic, Caffio Professional и CremaX. −20% по NEWYEAR20.",
+     "Status": "ACCEPTED"
+    }
+   ],
+   "Titles": [
+    {
+     "Title": "Кофемашины Luxhommè со скидкой 20%",
+     "Status": "ACCEPTED"
+    }
+   ],
+   "AdImages": {
+    "Items": [
+     {
+      "ImageHash": "k-RU4mbuevo5WGuoDsAVhA",
+      "ImageUrl": "https://direct.yandex.ru/images/direct/5220139/k-RU4mbuevo5WGuoDsAVhA",
+      "Status": "ACCEPTED"
+     }
+    ]
+   },
+   "Href": "https://luxhomme.store/catalog/kofemashiny",
+   "SitelinkSetId": 1530058421,
+   "AdExtensions": [
+    {
+     "AdExtensionId": 45316992,
+     "Type": "CALLOUT"
+    },
+    {
+     "AdExtensionId": 45316999,
+     "Type": "CALLOUT"
+    },
+    {
+     "AdExtensionId": 45539988,
+     "Type": "CALLOUT"
+    }
+   ]
+  }
+ },
+ {
+  "Id": 1928016141713380632,
+  "CampaignId": 716703308,
+  "AdGroupId": 5831922563,
+  "Status": "ACCEPTED",
+  "State": "ON",
+  "StatusClarification": "Идут показы.",
+  "Type": "RESPONSIVE_AD",
+  "ResponsiveAd": {
+   "Texts": [
+    {
+     "Text": "AirChef 5,5 л и Dual Pro с двумя чашами. −20% по промокоду NEWYEAR20.",
+     "Status": "ACCEPTED"
+    }
+   ],
+   "Titles": [
+    {
+     "Title": "Аэрогрили Luxhommè AirChef: скидка 20%",
+     "Status": "ACCEPTED"
+    }
+   ],
+   "AdImages": {
+    "Items": [
+     {
+      "ImageHash": "pp81g-DyS2MvpB09nqB2LQ",
+      "ImageUrl": "https://direct.yandex.ru/images/direct/4011619/pp81g-DyS2MvpB09nqB2LQ",
+      "Status": "ACCEPTED"
+     }
+    ]
+   },
+   "Href": "https://luxhomme.store/catalog/aerogrili",
+   "SitelinkSetId": 1530058421,
+   "AdExtensions": [
+    {
+     "AdExtensionId": 45316992,
+     "Type": "CALLOUT"
+    },
+    {
+     "AdExtensionId": 45316999,
+     "Type": "CALLOUT"
+    },
+    {
+     "AdExtensionId": 45539988,
+     "Type": "CALLOUT"
+    }
+   ]
+  }
+ },
+ {
+  "Id": 1928016114870427315,
+  "CampaignId": 716703308,
+  "AdGroupId": 5831923548,
+  "Status": "ACCEPTED",
+  "State": "ON",
+  "StatusClarification": "Идут показы.",
+  "Type": "RESPONSIVE_AD",
+  "ResponsiveAd": {
+   "Texts": [
+    {
+     "Text": "uFit 2D и 3D Max для тренировок дома. −20% по промокоду NEWYEAR20.",
+     "Status": "ACCEPTED"
+    }
+   ],
+   "Titles": [
+    {
+     "Title": "Виброплатформы Luxhommè uFit: скидка 20%",
+     "Status": "ACCEPTED"
+    }
+   ],
+   "AdImages": {
+    "Items": [
+     {
+      "ImageHash": "P8n1iAMHiK1cGcLGmJoQVA",
+      "ImageUrl": "https://direct.yandex.ru/images/direct/5331951/P8n1iAMHiK1cGcLGmJoQVA",
+      "Status": "ACCEPTED"
+     }
+    ]
+   },
+   "Href": "https://luxhomme.store/catalog",
+   "SitelinkSetId": 1530058421,
+   "AdExtensions": [
+    {
+     "AdExtensionId": 45316992,
+     "Type": "CALLOUT"
+    },
+    {
+     "AdExtensionId": 45316999,
+     "Type": "CALLOUT"
+    },
+    {
+     "AdExtensionId": 45539988,
+     "Type": "CALLOUT"
+    }
+   ]
+  }
+ },
+ {
+  "Id": 1928016122385396097,
+  "CampaignId": 716703308,
+  "AdGroupId": 5831923559,
+  "Status": "ACCEPTED",
+  "State": "ON",
+  "StatusClarification": "Идут показы.",
+  "Type": "RESPONSIVE_AD",
+  "ResponsiveAd": {
+   "Texts": [
+    {
+     "Text": "Моет окна сам, по командам с пульта или из приложения. −20% по NEWYEAR20.",
+     "Status": "ACCEPTED"
+    }
+   ],
+   "Titles": [
+    {
+     "Title": "Робот-мойщик окон Luxhommè uClean Max",
+     "Status": "ACCEPTED"
+    }
+   ],
+   "AdImages": null,
+   "Href": "https://luxhomme.store/products/window",
+   "SitelinkSetId": 1530058421,
+   "AdExtensions": [
+    {
+     "AdExtensionId": 45316992,
+     "Type": "CALLOUT"
+    },
+    {
+     "AdExtensionId": 45316999,
+     "Type": "CALLOUT"
+    },
+    {
+     "AdExtensionId": 45539988,
+     "Type": "CALLOUT"
+    }
+   ]
+  }
+ }
+]

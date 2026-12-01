@@ -1,0 +1,875 @@
+[
+ {
+  "Id": 1928016207213280073,
+  "CampaignId": 716703431,
+  "AdGroupId": 5831926111,
+  "Status": "ACCEPTED",
+  "State": "ON",
+  "Type": "SHOPPING_AD",
+  "Subtype": "NONE",
+  "ShoppingAd": {
+   "FeedId": 4127969,
+   "TitleSources": {
+    "Items": [
+     "name"
+    ]
+   },
+   "TextSources": {
+    "Items": [
+     "sales_notes"
+    ]
+   },
+   "DefaultTexts": [
+    "Чёрная пятница: −20% на всю технику по промокоду BLACK20 до 30.11."
+   ]
+  }
+ },
+ {
+  "Id": 1928018705810119467,
+  "CampaignId": 716705252,
+  "AdGroupId": 5831945188,
+  "Status": "ACCEPTED",
+  "State": "ON",
+  "Type": "RESPONSIVE_AD",
+  "Subtype": "NONE",
+  "ResponsiveAd": {
+   "Texts": [
+    {
+     "Text": "Вы смотрели технику Luxhommè. Промокод BLACK20: −20% на весь заказ до 30.11.",
+     "Status": "ACCEPTED"
+    }
+   ],
+   "Titles": [
+    {
+     "Title": "Чёрная пятница в Luxhommè: −20% на всё",
+     "Status": "ACCEPTED"
+    }
+   ],
+   "AdImages": {
+    "Items": [
+     {
+      "ImageHash": "4Sl-Wr63K81JDTDheuhTow",
+      "ImageUrl": "https://direct.yandex.ru/images/direct/4341021/4Sl-Wr63K81JDTDheuhTow",
+      "Status": "ACCEPTED"
+     }
+    ]
+   },
+   "Href": "https://luxhomme.store/catalog",
+   "SitelinkSetId": 1526275583,
+   "AdExtensions": [
+    {
+     "AdExtensionId": 45316992,
+     "Type": "CALLOUT"
+    },
+    {
+     "AdExtensionId": 45316999,
+     "Type": "CALLOUT"
+    },
+    {
+     "AdExtensionId": 45317001,
+     "Type": "CALLOUT"
+    }
+   ]
+  }
+ },
+ {
+  "Id": 1928018705810119468,
+  "CampaignId": 716705252,
+  "AdGroupId": 5831945188,
+  "Status": "ACCEPTED",
+  "State": "ON",
+  "Type": "RESPONSIVE_AD",
+  "Subtype": "NONE",
+  "ResponsiveAd": {
+   "Texts": [
+    {
+     "Text": "Вы смотрели технику Luxhommè. Промокод BLACK20: −20% на весь заказ до 30.11.",
+     "Status": "ACCEPTED"
+    }
+   ],
+   "Titles": [
+    {
+     "Title": "Кофемашины Luxhommè: −20% по BLACK20",
+     "Status": "ACCEPTED"
+    }
+   ],
+   "AdImages": {
+    "Items": [
+     {
+      "ImageHash": "syYlnSdU5FvmXdf16cE-gg",
+      "ImageUrl": "https://direct.yandex.ru/images/direct/4576471/syYlnSdU5FvmXdf16cE-gg",
+      "Status": "ACCEPTED"
+     }
+    ]
+   },
+   "Href": "https://luxhomme.store/catalog/kofemashiny",
+   "SitelinkSetId": 1526275583,
+   "AdExtensions": [
+    {
+     "AdExtensionId": 45316992,
+     "Type": "CALLOUT"
+    },
+    {
+     "AdExtensionId": 45316999,
+     "Type": "CALLOUT"
+    },
+    {
+     "AdExtensionId": 45317001,
+     "Type": "CALLOUT"
+    }
+   ]
+  }
+ },
+ {
+  "Id": 1928018705810119469,
+  "CampaignId": 716705252,
+  "AdGroupId": 5831945188,
+  "Status": "ACCEPTED",
+  "State": "ON",
+  "Type": "RESPONSIVE_AD",
+  "Subtype": "NONE",
+  "ResponsiveAd": {
+   "Texts": [
+    {
+     "Text": "Вы смотрели технику Luxhommè. Промокод BLACK20: −20% на весь заказ до 30.11.",
+     "Status": "ACCEPTED"
+    }
+   ],
+   "Titles": [
+    {
+     "Title": "Паровые швабры Luxhommè: −20% по BLACK20",
+     "Status": "ACCEPTED"
+    }
+   ],
+   "AdImages": {
+    "Items": [
+     {
+      "ImageHash": "NZIw0mWNzVbIAt2w3iFltg",
+      "ImageUrl": "https://direct.yandex.ru/images/direct/5234436/NZIw0mWNzVbIAt2w3iFltg",
+      "Status": "ACCEPTED"
+     }
+    ]
+   },
+   "Href": "https://luxhomme.store/catalog/parovye-shvabry",
+   "SitelinkSetId": 1526275583,
+   "AdExtensions": [
+    {
+     "AdExtensionId": 45316992,
+     "Type": "CALLOUT"
+    },
+    {
+     "AdExtensionId": 45316999,
+     "Type": "CALLOUT"
+    },
+    {
+     "AdExtensionId": 45317001,
+     "Type": "CALLOUT"
+    }
+   ]
+  }
+ },
+ {
+  "Id": 1928018745539221672,
+  "CampaignId": 716705252,
+  "AdGroupId": 5831946103,
+  "Status": "ACCEPTED",
+  "State": "ON",
+  "Type": "RESPONSIVE_AD",
+  "Subtype": "NONE",
+  "ResponsiveAd": {
+   "Texts": [
+    {
+     "Text": "Вы смотрели технику Luxhommè. Промокод BLACK20: −20% на весь заказ до 30.11.",
+     "Status": "ACCEPTED"
+    }
+   ],
+   "Titles": [
+    {
+     "Title": "Чёрная пятница в Luxhommè: −20% на всё",
+     "Status": "ACCEPTED"
+    }
+   ],
+   "AdImages": {
+    "Items": [
+     {
+      "ImageHash": "4Sl-Wr63K81JDTDheuhTow",
+      "ImageUrl": "https://direct.yandex.ru/images/direct/4341021/4Sl-Wr63K81JDTDheuhTow",
+      "Status": "ACCEPTED"
+     }
+    ]
+   },
+   "Href": "https://luxhomme.store/catalog",
+   "SitelinkSetId": 1526275583,
+   "AdExtensions": [
+    {
+     "AdExtensionId": 45316992,
+     "Type": "CALLOUT"
+    },
+    {
+     "AdExtensionId": 45316999,
+     "Type": "CALLOUT"
+    },
+    {
+     "AdExtensionId": 45317001,
+     "Type": "CALLOUT"
+    }
+   ]
+  }
+ },
+ {
+  "Id": 1928018745539221673,
+  "CampaignId": 716705252,
+  "AdGroupId": 5831946103,
+  "Status": "ACCEPTED",
+  "State": "ON",
+  "Type": "RESPONSIVE_AD",
+  "Subtype": "NONE",
+  "ResponsiveAd": {
+   "Texts": [
+    {
+     "Text": "Вы смотрели технику Luxhommè. Промокод BLACK20: −20% на весь заказ до 30.11.",
+     "Status": "ACCEPTED"
+    }
+   ],
+   "Titles": [
+    {
+     "Title": "Пылесосы Luxhommè: −20% по промокоду",
+     "Status": "ACCEPTED"
+    }
+   ],
+   "AdImages": {
+    "Items": [
+     {
+      "ImageHash": "CJeqlOqjuLgkAluROsa0cw",
+      "ImageUrl": "https://direct.yandex.ru/images/direct/5287762/CJeqlOqjuLgkAluROsa0cw",
+      "Status": "ACCEPTED"
+     }
+    ]
+   },
+   "Href": "https://luxhomme.store/catalog/moyushchie-pylesosy",
+   "SitelinkSetId": 1526275583,
+   "AdExtensions": [
+    {
+     "AdExtensionId": 45316992,
+     "Type": "CALLOUT"
+    },
+    {
+     "AdExtensionId": 45316999,
+     "Type": "CALLOUT"
+    },
+    {
+     "AdExtensionId": 45317001,
+     "Type": "CALLOUT"
+    }
+   ]
+  }
+ },
+ {
+  "Id": 1928018745539221674,
+  "CampaignId": 716705252,
+  "AdGroupId": 5831946103,
+  "Status": "ACCEPTED",
+  "State": "ON",
+  "Type": "RESPONSIVE_AD",
+  "Subtype": "NONE",
+  "ResponsiveAd": {
+   "Texts": [
+    {
+     "Text": "Вы смотрели технику Luxhommè. Промокод BLACK20: −20% на весь заказ до 30.11.",
+     "Status": "ACCEPTED"
+    }
+   ],
+   "Titles": [
+    {
+     "Title": "Паровые швабры Luxhommè: −20% по BLACK20",
+     "Status": "ACCEPTED"
+    }
+   ],
+   "AdImages": {
+    "Items": [
+     {
+      "ImageHash": "NZIw0mWNzVbIAt2w3iFltg",
+      "ImageUrl": "https://direct.yandex.ru/images/direct/5234436/NZIw0mWNzVbIAt2w3iFltg",
+      "Status": "ACCEPTED"
+     }
+    ]
+   },
+   "Href": "https://luxhomme.store/catalog/parovye-shvabry",
+   "SitelinkSetId": 1526275583,
+   "AdExtensions": [
+    {
+     "AdExtensionId": 45316992,
+     "Type": "CALLOUT"
+    },
+    {
+     "AdExtensionId": 45316999,
+     "Type": "CALLOUT"
+    },
+    {
+     "AdExtensionId": 45317001,
+     "Type": "CALLOUT"
+    }
+   ]
+  }
+ },
+ {
+  "Id": 1928018754128355801,
+  "CampaignId": 716705252,
+  "AdGroupId": 5831946627,
+  "Status": "ACCEPTED",
+  "State": "ON",
+  "Type": "RESPONSIVE_AD",
+  "Subtype": "NONE",
+  "ResponsiveAd": {
+   "Texts": [
+    {
+     "Text": "Вы смотрели технику Luxhommè. Промокод BLACK20: −20% на весь заказ до 30.11.",
+     "Status": "ACCEPTED"
+    }
+   ],
+   "Titles": [
+    {
+     "Title": "Чёрная пятница в Luxhommè: −20% на всё",
+     "Status": "ACCEPTED"
+    }
+   ],
+   "AdImages": {
+    "Items": [
+     {
+      "ImageHash": "4Sl-Wr63K81JDTDheuhTow",
+      "ImageUrl": "https://direct.yandex.ru/images/direct/4341021/4Sl-Wr63K81JDTDheuhTow",
+      "Status": "ACCEPTED"
+     }
+    ]
+   },
+   "Href": "https://luxhomme.store/catalog",
+   "SitelinkSetId": 1526275583,
+   "AdExtensions": [
+    {
+     "AdExtensionId": 45316992,
+     "Type": "CALLOUT"
+    },
+    {
+     "AdExtensionId": 45316999,
+     "Type": "CALLOUT"
+    },
+    {
+     "AdExtensionId": 45317001,
+     "Type": "CALLOUT"
+    }
+   ]
+  }
+ },
+ {
+  "Id": 1928018754128355802,
+  "CampaignId": 716705252,
+  "AdGroupId": 5831946627,
+  "Status": "ACCEPTED",
+  "State": "ON",
+  "Type": "RESPONSIVE_AD",
+  "Subtype": "NONE",
+  "ResponsiveAd": {
+   "Texts": [
+    {
+     "Text": "Вы смотрели технику Luxhommè. Промокод BLACK20: −20% на весь заказ до 30.11.",
+     "Status": "ACCEPTED"
+    }
+   ],
+   "Titles": [
+    {
+     "Title": "Кофемашины Luxhommè: −20% по BLACK20",
+     "Status": "ACCEPTED"
+    }
+   ],
+   "AdImages": {
+    "Items": [
+     {
+      "ImageHash": "syYlnSdU5FvmXdf16cE-gg",
+      "ImageUrl": "https://direct.yandex.ru/images/direct/4576471/syYlnSdU5FvmXdf16cE-gg",
+      "Status": "ACCEPTED"
+     }
+    ]
+   },
+   "Href": "https://luxhomme.store/catalog/kofemashiny",
+   "SitelinkSetId": 1526275583,
+   "AdExtensions": [
+    {
+     "AdExtensionId": 45316992,
+     "Type": "CALLOUT"
+    },
+    {
+     "AdExtensionId": 45316999,
+     "Type": "CALLOUT"
+    },
+    {
+     "AdExtensionId": 45317001,
+     "Type": "CALLOUT"
+    }
+   ]
+  }
+ },
+ {
+  "Id": 1928018754128355803,
+  "CampaignId": 716705252,
+  "AdGroupId": 5831946627,
+  "Status": "ACCEPTED",
+  "State": "ON",
+  "Type": "RESPONSIVE_AD",
+  "Subtype": "NONE",
+  "ResponsiveAd": {
+   "Texts": [
+    {
+     "Text": "Вы смотрели технику Luxhommè. Промокод BLACK20: −20% на весь заказ до 30.11.",
+     "Status": "ACCEPTED"
+    }
+   ],
+   "Titles": [
+    {
+     "Title": "Пылесосы Luxhommè: −20% по промокоду",
+     "Status": "ACCEPTED"
+    }
+   ],
+   "AdImages": {
+    "Items": [
+     {
+      "ImageHash": "CJeqlOqjuLgkAluROsa0cw",
+      "ImageUrl": "https://direct.yandex.ru/images/direct/5287762/CJeqlOqjuLgkAluROsa0cw",
+      "Status": "ACCEPTED"
+     }
+    ]
+   },
+   "Href": "https://luxhomme.store/catalog/moyushchie-pylesosy",
+   "SitelinkSetId": 1526275583,
+   "AdExtensions": [
+    {
+     "AdExtensionId": 45316992,
+     "Type": "CALLOUT"
+    },
+    {
+     "AdExtensionId": 45316999,
+     "Type": "CALLOUT"
+    },
+    {
+     "AdExtensionId": 45317001,
+     "Type": "CALLOUT"
+    }
+   ]
+  }
+ },
+ {
+  "Id": 1928016065478602143,
+  "CampaignId": 716703308,
+  "AdGroupId": 5831919498,
+  "Status": "ACCEPTED",
+  "State": "ON",
+  "Type": "RESPONSIVE_AD",
+  "Subtype": "NONE",
+  "ResponsiveAd": {
+   "Texts": [
+    {
+     "Text": "Чёрная пятница: −20% на всю технику по промокоду BLACK20 до 30.11.",
+     "Status": "ACCEPTED"
+    }
+   ],
+   "Titles": [
+    {
+     "Title": "Luxhommè: официальный магазин техники",
+     "Status": "ACCEPTED"
+    }
+   ],
+   "AdImages": {
+    "Items": [
+     {
+      "ImageHash": "4Sl-Wr63K81JDTDheuhTow",
+      "ImageUrl": "https://direct.yandex.ru/images/direct/4341021/4Sl-Wr63K81JDTDheuhTow",
+      "Status": "ACCEPTED"
+     }
+    ]
+   },
+   "Href": "https://luxhomme.store/catalog",
+   "SitelinkSetId": 1526275583,
+   "AdExtensions": [
+    {
+     "AdExtensionId": 45316992,
+     "Type": "CALLOUT"
+    },
+    {
+     "AdExtensionId": 45316999,
+     "Type": "CALLOUT"
+    },
+    {
+     "AdExtensionId": 45317001,
+     "Type": "CALLOUT"
+    }
+   ]
+  }
+ },
+ {
+  "Id": 1928016065478602144,
+  "CampaignId": 716703308,
+  "AdGroupId": 5831919498,
+  "Status": "ACCEPTED",
+  "State": "ON",
+  "Type": "RESPONSIVE_AD",
+  "Subtype": "NONE",
+  "ResponsiveAd": {
+   "Texts": [
+    {
+     "Text": "Кофемашины, аэрогрили, пылесосы и паровые швабры. Промокод BLACK20 до 30.11.",
+     "Status": "ACCEPTED"
+    }
+   ],
+   "Titles": [
+    {
+     "Title": "Техника Luxhommè со скидкой 20%",
+     "Status": "ACCEPTED"
+    }
+   ],
+   "AdImages": {
+    "Items": [
+     {
+      "ImageHash": "syYlnSdU5FvmXdf16cE-gg",
+      "ImageUrl": "https://direct.yandex.ru/images/direct/4576471/syYlnSdU5FvmXdf16cE-gg",
+      "Status": "ACCEPTED"
+     }
+    ]
+   },
+   "Href": "https://luxhomme.store/catalog",
+   "SitelinkSetId": 1526275583,
+   "AdExtensions": [
+    {
+     "AdExtensionId": 45316992,
+     "Type": "CALLOUT"
+    },
+    {
+     "AdExtensionId": 45316999,
+     "Type": "CALLOUT"
+    },
+    {
+     "AdExtensionId": 45317001,
+     "Type": "CALLOUT"
+    }
+   ]
+  }
+ },
+ {
+  "Id": 1928016072996139264,
+  "CampaignId": 716703308,
+  "AdGroupId": 5831919562,
+  "Status": "ACCEPTED",
+  "State": "ON",
+  "Type": "RESPONSIVE_AD",
+  "Subtype": "NONE",
+  "ResponsiveAd": {
+   "Texts": [
+    {
+     "Text": "EcoSteam Pro и SC-100 Max моют пол паром без химии. −20% по BLACK20 до 30.11.",
+     "Status": "ACCEPTED"
+    }
+   ],
+   "Titles": [
+    {
+     "Title": "Паровые швабры Luxhommè со скидкой 20%",
+     "Status": "ACCEPTED"
+    }
+   ],
+   "AdImages": {
+    "Items": [
+     {
+      "ImageHash": "NZIw0mWNzVbIAt2w3iFltg",
+      "ImageUrl": "https://direct.yandex.ru/images/direct/5234436/NZIw0mWNzVbIAt2w3iFltg",
+      "Status": "ACCEPTED"
+     }
+    ]
+   },
+   "Href": "https://luxhomme.store/catalog/parovye-shvabry",
+   "SitelinkSetId": 1526275583,
+   "AdExtensions": [
+    {
+     "AdExtensionId": 45316992,
+     "Type": "CALLOUT"
+    },
+    {
+     "AdExtensionId": 45316999,
+     "Type": "CALLOUT"
+    },
+    {
+     "AdExtensionId": 45317001,
+     "Type": "CALLOUT"
+    }
+   ]
+  }
+ },
+ {
+  "Id": 1928016080510895331,
+  "CampaignId": 716703308,
+  "AdGroupId": 5831919569,
+  "Status": "ACCEPTED",
+  "State": "ON",
+  "Type": "RESPONSIVE_AD",
+  "Subtype": "NONE",
+  "ResponsiveAd": {
+   "Texts": [
+    {
+     "Text": "Cleneo Pro и Aqvion Pro для пола, ковров и мебели. −20% по BLACK20 до 30.11.",
+     "Status": "ACCEPTED"
+    }
+   ],
+   "Titles": [
+    {
+     "Title": "Моющие пылесосы Luxhommè: скидка 20%",
+     "Status": "ACCEPTED"
+    }
+   ],
+   "AdImages": {
+    "Items": [
+     {
+      "ImageHash": "CJeqlOqjuLgkAluROsa0cw",
+      "ImageUrl": "https://direct.yandex.ru/images/direct/5287762/CJeqlOqjuLgkAluROsa0cw",
+      "Status": "ACCEPTED"
+     }
+    ]
+   },
+   "Href": "https://luxhomme.store/catalog/moyushchie-pylesosy",
+   "SitelinkSetId": 1526275583,
+   "AdExtensions": [
+    {
+     "AdExtensionId": 45316992,
+     "Type": "CALLOUT"
+    },
+    {
+     "AdExtensionId": 45316999,
+     "Type": "CALLOUT"
+    },
+    {
+     "AdExtensionId": 45317001,
+     "Type": "CALLOUT"
+    }
+   ]
+  }
+ },
+ {
+  "Id": 1928016086954545788,
+  "CampaignId": 716703308,
+  "AdGroupId": 5831919590,
+  "Status": "ACCEPTED",
+  "State": "ON",
+  "Type": "RESPONSIVE_AD",
+  "Subtype": "NONE",
+  "ResponsiveAd": {
+   "Texts": [
+    {
+     "Text": "Беспроводной вертикальный, сухая и влажная уборка. −20% по BLACK20 до 30.11.",
+     "Status": "ACCEPTED"
+    }
+   ],
+   "Titles": [
+    {
+     "Title": "Пылесос Luxhommè Aerlyn со скидкой 20%",
+     "Status": "ACCEPTED"
+    }
+   ],
+   "AdImages": {
+    "Items": [
+     {
+      "ImageHash": "CJeqlOqjuLgkAluROsa0cw",
+      "ImageUrl": "https://direct.yandex.ru/images/direct/5287762/CJeqlOqjuLgkAluROsa0cw",
+      "Status": "ACCEPTED"
+     }
+    ]
+   },
+   "Href": "https://luxhomme.store/products/vertikalnyj-suhoj-pylesos-aerlyn",
+   "SitelinkSetId": 1526275583,
+   "AdExtensions": [
+    {
+     "AdExtensionId": 45316992,
+     "Type": "CALLOUT"
+    },
+    {
+     "AdExtensionId": 45316999,
+     "Type": "CALLOUT"
+    },
+    {
+     "AdExtensionId": 45317001,
+     "Type": "CALLOUT"
+    }
+   ]
+  }
+ },
+ {
+  "Id": 1928016095542164084,
+  "CampaignId": 716703308,
+  "AdGroupId": 5831920582,
+  "Status": "ACCEPTED",
+  "State": "ON",
+  "Type": "RESPONSIVE_AD",
+  "Subtype": "NONE",
+  "ResponsiveAd": {
+   "Texts": [
+    {
+     "Text": "CoffeeMaker Classic, Caffio Professional и CremaX. −20% по BLACK20 до 30.11.",
+     "Status": "ACCEPTED"
+    }
+   ],
+   "Titles": [
+    {
+     "Title": "Кофемашины Luxhommè со скидкой 20%",
+     "Status": "ACCEPTED"
+    }
+   ],
+   "AdImages": {
+    "Items": [
+     {
+      "ImageHash": "syYlnSdU5FvmXdf16cE-gg",
+      "ImageUrl": "https://direct.yandex.ru/images/direct/4576471/syYlnSdU5FvmXdf16cE-gg",
+      "Status": "ACCEPTED"
+     }
+    ]
+   },
+   "Href": "https://luxhomme.store/catalog/kofemashiny",
+   "SitelinkSetId": 1526275583,
+   "AdExtensions": [
+    {
+     "AdExtensionId": 45316992,
+     "Type": "CALLOUT"
+    },
+    {
+     "AdExtensionId": 45316999,
+     "Type": "CALLOUT"
+    },
+    {
+     "AdExtensionId": 45317001,
+     "Type": "CALLOUT"
+    }
+   ]
+  }
+ },
+ {
+  "Id": 1928016141713380632,
+  "CampaignId": 716703308,
+  "AdGroupId": 5831922563,
+  "Status": "ACCEPTED",
+  "State": "ON",
+  "Type": "RESPONSIVE_AD",
+  "Subtype": "NONE",
+  "ResponsiveAd": {
+   "Texts": [
+    {
+     "Text": "AirChef 5,5 л и Dual Pro с двумя чашами. −20% по промокоду BLACK20 до 30.11.",
+     "Status": "ACCEPTED"
+    }
+   ],
+   "Titles": [
+    {
+     "Title": "Аэрогрили Luxhommè AirChef: скидка 20%",
+     "Status": "ACCEPTED"
+    }
+   ],
+   "AdImages": {
+    "Items": [
+     {
+      "ImageHash": "4Sl-Wr63K81JDTDheuhTow",
+      "ImageUrl": "https://direct.yandex.ru/images/direct/4341021/4Sl-Wr63K81JDTDheuhTow",
+      "Status": "ACCEPTED"
+     }
+    ]
+   },
+   "Href": "https://luxhomme.store/catalog/aerogrili",
+   "SitelinkSetId": 1526275583,
+   "AdExtensions": [
+    {
+     "AdExtensionId": 45316992,
+     "Type": "CALLOUT"
+    },
+    {
+     "AdExtensionId": 45316999,
+     "Type": "CALLOUT"
+    },
+    {
+     "AdExtensionId": 45317001,
+     "Type": "CALLOUT"
+    }
+   ]
+  }
+ },
+ {
+  "Id": 1928016114870427315,
+  "CampaignId": 716703308,
+  "AdGroupId": 5831923548,
+  "Status": "ACCEPTED",
+  "State": "ON",
+  "Type": "RESPONSIVE_AD",
+  "Subtype": "NONE",
+  "ResponsiveAd": {
+   "Texts": [
+    {
+     "Text": "uFit 2D и 3D Max для тренировок дома. −20% по промокоду BLACK20 до 30.11.",
+     "Status": "ACCEPTED"
+    }
+   ],
+   "Titles": [
+    {
+     "Title": "Виброплатформы Luxhommè uFit: скидка 20%",
+     "Status": "ACCEPTED"
+    }
+   ],
+   "AdImages": null,
+   "Href": "https://luxhomme.store/catalog",
+   "SitelinkSetId": 1526275583,
+   "AdExtensions": [
+    {
+     "AdExtensionId": 45316992,
+     "Type": "CALLOUT"
+    },
+    {
+     "AdExtensionId": 45316999,
+     "Type": "CALLOUT"
+    },
+    {
+     "AdExtensionId": 45317001,
+     "Type": "CALLOUT"
+    }
+   ]
+  }
+ },
+ {
+  "Id": 1928016122385396097,
+  "CampaignId": 716703308,
+  "AdGroupId": 5831923559,
+  "Status": "ACCEPTED",
+  "State": "ON",
+  "Type": "RESPONSIVE_AD",
+  "Subtype": "NONE",
+  "ResponsiveAd": {
+   "Texts": [
+    {
+     "Text": "Моет окна сам, по командам с пульта или из приложения. −20% по BLACK20 до 30.11.",
+     "Status": "ACCEPTED"
+    }
+   ],
+   "Titles": [
+    {
+     "Title": "Робот-мойщик окон Luxhommè uClean Max",
+     "Status": "ACCEPTED"
+    }
+   ],
+   "AdImages": null,
+   "Href": "https://luxhomme.store/products/window",
+   "SitelinkSetId": 1526275583,
+   "AdExtensions": [
+    {
+     "AdExtensionId": 45316992,
+     "Type": "CALLOUT"
+    },
+    {
+     "AdExtensionId": 45316999,
+     "Type": "CALLOUT"
+    },
+    {
+     "AdExtensionId": 45317001,
+     "Type": "CALLOUT"
+    }
+   ]
+  }
+ }
+]

@@ -1,7 +1,10 @@
 """YML-фид для товарной кампании Директа из открытого каталога сайта (WooCommerce Store API, только чтение).
 Цены и наличие берутся с сайта на момент запуска, описания — из direct/luxhomme-direct-feed.yml.
-usage: python3 -I build_feed_from_store.py out.yml [store.json] [--upload FEED_ID|--create]
+usage: python3 -I build_feed_from_store.py out.yml [store.json] [--only SKU,SKU,...] [--notes "текст"] [--name "имя фида"] [--upload FEED_ID|--create]
   store.json — сохранённый ответ /wp-json/wc/store/v1/products?per_page=100 (без него скачивается)
+  --only        — оставить в фиде только эти SKU (по умолчанию все товары из PRODUCTS и BY_SLUG)
+  --notes       — sales_notes, до 50 символов
+  --name        — с --upload: переименовать фид в Директе
   --create      — загрузить фид в Директ файлом (Feeds.add), напечатать Id
   --upload ID   — обновить файл существующего фида (Feeds.update)
 Токен Директа подставляет прокси окружения, в скрипте его нет."""
@@ -11,9 +14,12 @@ from xml.sax.saxutils import escape
 OUT = sys.argv[1]
 args = sys.argv[2:]
 SRC = args[0] if args and not args[0].startswith("--") else None
+opt = lambda k: args[args.index(k) + 1] if k in args else None
 HERE = os.path.dirname(os.path.abspath(__file__))
 OLD_FEED = os.path.join(HERE, "..", "luxhomme-direct-feed.yml")
-SALES_NOTES = "Скидка 20% по промокоду BLACK20"
+SALES_NOTES = opt("--notes") or "Скидка 20% на весь заказ по промокоду NEWYEAR20"
+assert len(SALES_NOTES) <= 50, len(SALES_NOTES)
+ONLY = set(opt("--only").split(",")) if opt("--only") else None
 
 # товары кампании: SKU на сайте -> (модель, тип для заголовка)
 PRODUCTS = {
@@ -56,6 +62,7 @@ for p in data:
     slug = p["permalink"].rstrip("/").split("/")[-1]
     info = PRODUCTS.get(p["sku"]) or BY_SLUG.get(slug)
     if not info or not p["is_in_stock"]: continue
+    if ONLY and (p["sku"] or slug) not in ONLY: continue
     model, typ = info
     mu = p["prices"]["currency_minor_unit"]
     price = int(p["prices"]["price"]) / 10 ** mu
@@ -110,4 +117,6 @@ if "--create" in args:
           "BusinessType": "RETAIL", "SourceType": "FILE", "FileFeed": {"Data": b64, "Filename": "luxhomme-feed.yml"}}]}), ensure_ascii=False))
 if "--upload" in args:
     fid = int(args[args.index("--upload") + 1])
-    print(json.dumps(direct("v5/feeds", "update", {"Feeds": [{"Id": fid, "FileFeed": {"Data": b64, "Filename": "luxhomme-feed.yml"}}]}), ensure_ascii=False))
+    f = {"Id": fid, "FileFeed": {"Data": b64, "Filename": "luxhomme-feed.yml"}}
+    if opt("--name"): f["Name"] = opt("--name")
+    print(json.dumps(direct("v5/feeds", "update", {"Feeds": [f]}), ensure_ascii=False))

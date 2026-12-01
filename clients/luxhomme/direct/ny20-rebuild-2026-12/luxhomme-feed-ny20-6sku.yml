@@ -1,0 +1,136 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<yml_catalog date="2026-12-01 06:52">
+<shop>
+<name>Luxhommè</name>
+<company>ООО «САУДАГАР Е-КОМ»</company>
+<url>https://luxhomme.store</url>
+<currencies><currency id="RUR" rate="1"/></currencies>
+<categories>
+<category id="1">Техника для уборки</category>
+<category id="2">Техника для кухни</category>
+<category id="3">Техника для занятий спортом</category>
+</categories>
+<offers>
+<offer id="5682901" available="true">
+<url>https://luxhomme.store/products/cremax</url>
+<price>27791</price>
+<oldprice>29095</oldprice>
+<currencyId>RUR</currencyId>
+<categoryId>2</categoryId>
+<picture>https://luxhomme.store/wp-content/uploads/2026/10/CremaX-1.1.jpg</picture>
+<picture>https://luxhomme.store/wp-content/uploads/2026/10/CremaX-2.jpg</picture>
+<picture>https://luxhomme.store/wp-content/uploads/2026/10/CremaX-3.jpg</picture>
+<picture>https://luxhomme.store/wp-content/uploads/2026/10/CremaX-4.jpg</picture>
+<picture>https://luxhomme.store/wp-content/uploads/2026/10/CremaX-6.jpg</picture>
+<name>Зерновая кофемашина с кофемолкой Luxhommè CremaX</name>
+<vendor>Luxhommè</vendor>
+<model>CremaX</model>
+<typePrefix>Зерновая кофемашина с кофемолкой</typePrefix>
+<description>Рожковая кофемашина LUXHOMME CremaX со встроенной кофемолкой — кофе как в кофейне, но у вас дома. Одна машина заменяет кофемолку, капсульную кофеварку и капучинатор: варит кофе из зёрен, из молотого кофе, из капсул Nespresso и Dolce Gusto и из чалдов ESE pod. Сенсорная панель, 10 автоматических программ, два капучинатора и режим холодного кофе: от утреннего эспрессо до айс-латте одним касанием. ГЛАВНОЕ • 5 в 1: зерновой кофе, молотый кофе, капсулы Nespresso, капсулы Dolce Gusto, чалды ESE pod. Все портафильтры и адаптеры для этого уже лежат в коробке, докупать ничего не нужно. • Итальянская по</description>
+<sales_notes>Скидка 20% на весь заказ по промокоду NEWYEAR20</sales_notes>
+<delivery>true</delivery>
+<vendorCode>COFMASHPOMOL</vendorCode>
+</offer>
+<offer id="5678441" available="true">
+<url>https://luxhomme.store/products/caffio-professional</url>
+<price>14370</price>
+<oldprice>20125</oldprice>
+<currencyId>RUR</currencyId>
+<categoryId>2</categoryId>
+<picture>https://luxhomme.store/wp-content/uploads/2026/09/Caffio-Professional-1.7.png</picture>
+<picture>https://luxhomme.store/wp-content/uploads/2026/09/Caffio-Professional-1.9.png</picture>
+<picture>https://luxhomme.store/wp-content/uploads/2026/09/Caffio-Professional-23.png</picture>
+<picture>https://luxhomme.store/wp-content/uploads/2026/09/Caffio-Professional-22.png</picture>
+<picture>https://luxhomme.store/wp-content/uploads/2026/09/Caffio-Professional-21.png</picture>
+<name>Рожковая кофемашина Luxhommè Caffio Professional</name>
+<vendor>Luxhommè</vendor>
+<model>Caffio Professional</model>
+<typePrefix>Рожковая кофемашина</typePrefix>
+<description>Кофемашина рожковая Luxhommè Caffio Professional объединяет четыре формата приготовления кофе и помогает выбрать подходящий напиток для любого времени дня. Работает с молотым кофе, капсулами Nespresso и Dolce Gusto, а также ESE-pods. Автоматический съёмный капучинатор позволяет регулировать плотность молочной пенки. Система Thermoblock обеспечивает быстрый нагрев — от 10 секунд. Итальянская помпа ULKA помогает раскрыть вкус и аромат кофе. Поддерживает горячий и холодный режимы и приготовление двойных порций. Подогрев чашек помогает сохранить температуру готового напитка. Съёмные резервуары для</description>
+<sales_notes>Скидка 20% на весь заказ по промокоду NEWYEAR20</sales_notes>
+<delivery>true</delivery>
+<vendorCode>COFMASHROZH</vendorCode>
+</offer>
+<offer id="5676356" available="true">
+<url>https://luxhomme.store/products/airgrill-dual-pro</url>
+<price>13559</price>
+<oldprice>16990</oldprice>
+<currencyId>RUR</currencyId>
+<categoryId>2</categoryId>
+<picture>https://luxhomme.store/wp-content/uploads/2026/07/aerogril-14-1.png</picture>
+<picture>https://luxhomme.store/wp-content/uploads/2026/07/aerogril-12.3-1.png</picture>
+<picture>https://luxhomme.store/wp-content/uploads/2026/07/aerogril-14-3.png</picture>
+<picture>https://luxhomme.store/wp-content/uploads/2026/07/oblozhka-3-5.png</picture>
+<picture>https://luxhomme.store/wp-content/uploads/2026/07/Sloj-2-kopiya-2-3.png</picture>
+<name>Аэрогриль с двумя чашами Luxhommè AirChef Dual Pro</name>
+<vendor>Luxhommè</vendor>
+<model>AirChef Dual Pro</model>
+<typePrefix>Аэрогриль с двумя чашами</typePrefix>
+<description>Аэрогриль Luxhommè AirChef Dual Pro — это две независимые камеры в одном корпусе. Верхняя чаша на 7 литров и нижняя на 5 работают как отдельные приборы: у каждой свой нагреватель, своя программа и своя температура. Готовьте мясо и гарнир, горячее и выпечку одновременно, без смешивания запахов и вкусов. Мощность 3200 Вт (два ТЭНа по 1600 Вт) и циркуляция горячего воздуха Rapid Air — корочка снаружи, сочность внутри, почти без масла. Две чаши: 7 л сверху и 5 л снизу, независимое управление каждой. 18 автоматических программ: картофель фри, крылышки, рёбрышки, стейки, рыба, овощи, выпечка, йогурт</description>
+<sales_notes>Скидка 20% на весь заказ по промокоду NEWYEAR20</sales_notes>
+<delivery>true</delivery>
+<vendorCode>AEROGRIL2CHASHI</vendorCode>
+</offer>
+<offer id="5676179" available="true">
+<url>https://luxhomme.store/products/vertikalnyj-suhoj-pylesos-aerlyn</url>
+<price>12875</price>
+<oldprice>15990</oldprice>
+<currencyId>RUR</currencyId>
+<categoryId>1</categoryId>
+<picture>https://luxhomme.store/wp-content/uploads/2026/06/VMP-stranitsa-tovara-98.png</picture>
+<picture>https://luxhomme.store/wp-content/uploads/2026/06/VMP-stranitsa-tovara-104.png</picture>
+<picture>https://luxhomme.store/wp-content/uploads/2026/06/VMP-stranitsa-tovara-103.png</picture>
+<picture>https://luxhomme.store/wp-content/uploads/2026/06/VMP-stranitsa-tovara-102.png</picture>
+<picture>https://luxhomme.store/wp-content/uploads/2026/06/VMP-stranitsa-tovara-101.png</picture>
+<name>Вертикальный беспроводной пылесос Luxhommè Aerlyn</name>
+<vendor>Luxhommè</vendor>
+<model>Aerlyn</model>
+<typePrefix>Вертикальный беспроводной пылесос</typePrefix>
+<description>Aerlyn берёт на себя и сухую, и влажную уборку. Один беспроводной вертикальный пылесос заменяет обычный пылесос, турбощётку и швабру: прошёлся по комнате — и полы чистые, без разводов и лишних движений. Мотор 420 Вт и аккумулятор на 2200 мАч дают уверенную тягу на плитке, ламинате и коврах. Четыре режима мощности (ECO, FLOOR, CARPET, TURBO) плюс интеллектуальный авторежим, который сам подстраивается под покрытие. Турбощётка с электроприводом вычёсывает волосы, шерсть питомцев и въевшуюся пыль. Съёмный резервуар для воды на 0,8 литра для влажной уборки. LED-дисплей показывает остаток заряда, ре</description>
+<sales_notes>Скидка 20% на весь заказ по промокоду NEWYEAR20</sales_notes>
+<delivery>true</delivery>
+<vendorCode>VACCLDRY</vendorCode>
+</offer>
+<offer id="5674126" available="true">
+<url>https://luxhomme.store/products/kompaktnyj-moyushhij-pylesos-cleneo-pro</url>
+<price>13724</price>
+<oldprice>16990</oldprice>
+<currencyId>RUR</currencyId>
+<categoryId>1</categoryId>
+<picture>https://luxhomme.store/wp-content/uploads/2026/05/VMP-stranitsa-tovara-1-2.png</picture>
+<picture>https://luxhomme.store/wp-content/uploads/2026/05/VMP-stranitsa-tovara-79.png</picture>
+<picture>https://luxhomme.store/wp-content/uploads/2026/05/VMP-stranitsa-tovara-83.png</picture>
+<picture>https://luxhomme.store/wp-content/uploads/2026/05/VMP-stranitsa-tovara-86.png</picture>
+<picture>https://luxhomme.store/wp-content/uploads/2026/05/VMP-stranitsa-tovara-87.png</picture>
+<name>Компактный моющий пылесос Luxhommè Cleneo Pro</name>
+<vendor>Luxhommè</vendor>
+<model>Cleneo Pro</model>
+<typePrefix>Компактный моющий пылесос</typePrefix>
+<description>Cleneo Pro — компактный моющий пылесос для дома и автомобиля. Один прибор наводит порядок на полах, коврах и мебели, а заодно чистит салон машины, так что отдельная автомойка пылесосом уже не нужна. Два режима на выбор: пар для глубокой очистки и дезинфекции или распыление воды для обычной влажной уборки. Отдельные баки для чистой и грязной воды, чтобы чистое не смешивалось с грязным. Лёгкий гибкий шланг дотягивается до сидений, щелей и труднодоступных мест. Удобная ручка держится уверенно даже при долгой уборке. Блок для хранения шнура, чтобы провод не путался под ногами. Работает и по твёрды</description>
+<sales_notes>Скидка 20% на весь заказ по промокоду NEWYEAR20</sales_notes>
+<delivery>true</delivery>
+<vendorCode>VACCLCOMPACT</vendorCode>
+</offer>
+<offer id="5671042" available="true">
+<url>https://luxhomme.store/products/coffee</url>
+<price>9290</price>
+<oldprice>9990</oldprice>
+<currencyId>RUR</currencyId>
+<categoryId>2</categoryId>
+<picture>https://luxhomme.store/wp-content/uploads/2017/10/VMP-stranitsa-tovara-19.png</picture>
+<picture>https://luxhomme.store/wp-content/uploads/2017/10/VMP-stranitsa-tovara-25.png</picture>
+<picture>https://luxhomme.store/wp-content/uploads/2017/10/VMP-stranitsa-tovara-24.png</picture>
+<picture>https://luxhomme.store/wp-content/uploads/2017/10/VMP-stranitsa-tovara-23.png</picture>
+<picture>https://luxhomme.store/wp-content/uploads/2017/10/VMP-stranitsa-tovara-22.png</picture>
+<name>Капсульная кофемашина 4 в 1 Luxhommè CoffeeMaker Classic</name>
+<vendor>Luxhommè</vendor>
+<model>CoffeeMaker Classic</model>
+<typePrefix>Капсульная кофемашина 4 в 1</typePrefix>
+<description>Капсульная кофемашина Luxhommè Classic готовит насыщенный кофе дома нажатием кнопки. Помпа с давлением 19 бар как следует раскрывает вкус и аромат, а плотная крема появляется прямо в чашке. Работает с популярными форматами капсул, а также с чалдами и молотым кофе. Встроенный капучинатор для латте, капучино и кофе с молоком. Готовит и горячие, и холодные напитки. Четыре режима работы с электронным кнопочным управлением. Индикация готовности и выбранного режима: видно, когда машина прогрелась. Автоотключение, если кофемашину оставили без дела. Подсветка зоны пролива и корпус из стали и пластика.</description>
+<sales_notes>Скидка 20% на весь заказ по промокоду NEWYEAR20</sales_notes>
+<delivery>true</delivery>
+<vendorCode>COFMASHCAP4V1</vendorCode>
+</offer>
+</offers>
+</shop>
+</yml_catalog>

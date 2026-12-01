@@ -1,0 +1,1044 @@
+{
+ "direct": {
+  "query": {
+   "ids": [
+    103914820
+   ],
+   "dimensions": [
+    "ym:s:date",
+    "ym:s:lastsignUTMCampaign"
+   ],
+   "metrics": [
+    "ym:s:visits",
+    "ym:s:goal570909880reaches",
+    "ym:s:goal570909880revenue",
+    "ym:s:goal577003156reaches",
+    "ym:s:goal577003030reaches"
+   ],
+   "sort": [
+    "ym:s:date"
+   ],
+   "date1": "2026-11-01",
+   "date2": "2026-11-30",
+   "filters": "ym:s:lastsignUTMSource=='yandex'",
+   "limit": 1000,
+   "offset": 1,
+   "group": "Week",
+   "benchmarks_version": "1795392000000",
+   "benchmarks_sub_industry": "false",
+   "auto_group_size": "1",
+   "exp_bucket_size": "100",
+   "attr_name": "",
+   "funnel_window": "",
+   "benchmarks_quantile": "50",
+   "time_interval": "1SECOND",
+   "intervals": "1",
+   "quantile": "50",
+   "offline_window": "21",
+   "attribution": "CROSS_DEVICE_LAST_SIGNIFICANT",
+   "currency": "RUB",
+   "benchmarks_attribution": "Automatic",
+   "adfox_event_id": "0",
+   "funnel_pattern": ""
+  },
+  "data": [
+   {
+    "dimensions": [
+     {
+      "name": "2026-11-17"
+     },
+     {
+      "name": "lux_brand_bf_black20_716382798"
+     }
+    ],
+    "metrics": [
+     31.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "dimensions": [
+     {
+      "name": "2026-11-18"
+     },
+     {
+      "name": "lux_brand_bf_black20_716382798"
+     }
+    ],
+    "metrics": [
+     31.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "dimensions": [
+     {
+      "name": "2026-11-19"
+     },
+     {
+      "name": "lux_brand_bf_black20_716382798"
+     }
+    ],
+    "metrics": [
+     20.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "dimensions": [
+     {
+      "name": "2026-11-19"
+     },
+     {
+      "name": "lux_product_bf_black20_716479084"
+     }
+    ],
+    "metrics": [
+     26.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "dimensions": [
+     {
+      "name": "2026-11-20"
+     },
+     {
+      "name": "lux_brand_bf_black20_716382798"
+     }
+    ],
+    "metrics": [
+     3.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "dimensions": [
+     {
+      "name": "2026-11-20"
+     },
+     {
+      "name": "lux_product_bf_black20_716479084"
+     }
+    ],
+    "metrics": [
+     77.0,
+     0.0,
+     0.0,
+     1.0,
+     0.0
+    ]
+   },
+   {
+    "dimensions": [
+     {
+      "name": "2026-11-21"
+     },
+     {
+      "name": "lux_product_bf_black20_716479084"
+     }
+    ],
+    "metrics": [
+     74.0,
+     2.0,
+     25452.0,
+     2.0,
+     0.0
+    ]
+   },
+   {
+    "dimensions": [
+     {
+      "name": "2026-11-22"
+     },
+     {
+      "name": "lux_product_bf_black20_716479084"
+     }
+    ],
+    "metrics": [
+     136.0,
+     1.0,
+     7861.0,
+     1.0,
+     1.0
+    ]
+   },
+   {
+    "dimensions": [
+     {
+      "name": "2026-11-23"
+     },
+     {
+      "name": "lux_product_bf_black20_716479084"
+     }
+    ],
+    "metrics": [
+     71.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "dimensions": [
+     {
+      "name": "2026-11-25"
+     },
+     {
+      "name": "lux_brand_716703308"
+     }
+    ],
+    "metrics": [
+     1.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "dimensions": [
+     {
+      "name": "2026-11-25"
+     },
+     {
+      "name": "lux_product_bf_black20_716479084"
+     }
+    ],
+    "metrics": [
+     1.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "dimensions": [
+     {
+      "name": "2026-11-26"
+     },
+     {
+      "name": "lux_brand_716703308"
+     }
+    ],
+    "metrics": [
+     15.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "dimensions": [
+     {
+      "name": "2026-11-26"
+     },
+     {
+      "name": "lux_feed_bf_716703431"
+     }
+    ],
+    "metrics": [
+     4.0,
+     1.0,
+     12933.0,
+     1.0,
+     1.0
+    ]
+   },
+   {
+    "dimensions": [
+     {
+      "name": "2026-11-26"
+     },
+     {
+      "name": "lux_retarget_bf_716705252"
+     }
+    ],
+    "metrics": [
+     4.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "dimensions": [
+     {
+      "name": "2026-11-27"
+     },
+     {
+      "name": "lux_brand_716703308"
+     }
+    ],
+    "metrics": [
+     23.0,
+     4.0,
+     46245.0,
+     5.0,
+     1.0
+    ]
+   },
+   {
+    "dimensions": [
+     {
+      "name": "2026-11-27"
+     },
+     {
+      "name": "lux_feed_bf_716703431"
+     }
+    ],
+    "metrics": [
+     20.0,
+     3.0,
+     38533.0,
+     2.0,
+     0.0
+    ]
+   },
+   {
+    "dimensions": [
+     {
+      "name": "2026-11-27"
+     },
+     {
+      "name": "lux_retarget_bf_716705252"
+     }
+    ],
+    "metrics": [
+     19.0,
+     3.0,
+     37362.0,
+     1.0,
+     1.0
+    ]
+   },
+   {
+    "dimensions": [
+     {
+      "name": "2026-11-28"
+     },
+     {
+      "name": "lux_brand_716703308"
+     }
+    ],
+    "metrics": [
+     25.0,
+     5.0,
+     22754.0,
+     6.0,
+     1.0
+    ]
+   },
+   {
+    "dimensions": [
+     {
+      "name": "2026-11-28"
+     },
+     {
+      "name": "lux_feed_bf_716703431"
+     }
+    ],
+    "metrics": [
+     70.0,
+     1.0,
+     6993.0,
+     3.0,
+     0.0
+    ]
+   },
+   {
+    "dimensions": [
+     {
+      "name": "2026-11-28"
+     },
+     {
+      "name": "lux_product_bf_black20_716479084"
+     }
+    ],
+    "metrics": [
+     1.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "dimensions": [
+     {
+      "name": "2026-11-28"
+     },
+     {
+      "name": "lux_retarget_bf_716705252"
+     }
+    ],
+    "metrics": [
+     22.0,
+     4.0,
+     69421.0,
+     7.0,
+     1.0
+    ]
+   },
+   {
+    "dimensions": [
+     {
+      "name": "2026-11-29"
+     },
+     {
+      "name": "lux_brand_716703308"
+     }
+    ],
+    "metrics": [
+     18.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "dimensions": [
+     {
+      "name": "2026-11-29"
+     },
+     {
+      "name": "lux_feed_bf_716703431"
+     }
+    ],
+    "metrics": [
+     72.0,
+     1.0,
+     12162.0,
+     3.0,
+     0.0
+    ]
+   },
+   {
+    "dimensions": [
+     {
+      "name": "2026-11-29"
+     },
+     {
+      "name": "lux_product_bf_black20_716479084"
+     }
+    ],
+    "metrics": [
+     1.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "dimensions": [
+     {
+      "name": "2026-11-29"
+     },
+     {
+      "name": "lux_retarget_bf_716705252"
+     }
+    ],
+    "metrics": [
+     21.0,
+     2.0,
+     32662.0,
+     5.0,
+     1.0
+    ]
+   },
+   {
+    "dimensions": [
+     {
+      "name": "2026-11-30"
+     },
+     {
+      "name": "lux_brand_716703308"
+     }
+    ],
+    "metrics": [
+     30.0,
+     5.0,
+     59760.0,
+     6.0,
+     2.0
+    ]
+   },
+   {
+    "dimensions": [
+     {
+      "name": "2026-11-30"
+     },
+     {
+      "name": "lux_feed_bf_716703431"
+     }
+    ],
+    "metrics": [
+     46.0,
+     1.0,
+     13559.0,
+     4.0,
+     0.0
+    ]
+   },
+   {
+    "dimensions": [
+     {
+      "name": "2026-11-30"
+     },
+     {
+      "name": "lux_retarget_bf_716705252"
+     }
+    ],
+    "metrics": [
+     21.0,
+     0.0,
+     0.0,
+     2.0,
+     0.0
+    ]
+   }
+  ],
+  "total_rows": 28,
+  "total_rows_rounded": false,
+  "sampled": false,
+  "contains_sensitive_data": false,
+  "sample_share": 1.0,
+  "sample_size": 4872,
+  "sample_space": 4872,
+  "data_lag": 0,
+  "totals": [
+   883.0,
+   33.0,
+   385697.0,
+   49.0,
+   9.0
+  ],
+  "min": [
+   1.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "max": [
+   136.0,
+   5.0,
+   69421.0,
+   7.0,
+   2.0
+  ]
+ },
+ "site": {
+  "query": {
+   "ids": [
+    103914820
+   ],
+   "dimensions": [
+    "ym:s:date"
+   ],
+   "metrics": [
+    "ym:s:visits",
+    "ym:s:goal570909880reaches",
+    "ym:s:goal570909880revenue",
+    "ym:s:goal577003156reaches",
+    "ym:s:goal577003030reaches"
+   ],
+   "sort": [
+    "ym:s:date"
+   ],
+   "date1": "2026-11-01",
+   "date2": "2026-11-30",
+   "limit": 1000,
+   "offset": 1,
+   "group": "Week",
+   "benchmarks_version": "1795392000000",
+   "benchmarks_sub_industry": "false",
+   "auto_group_size": "1",
+   "exp_bucket_size": "100",
+   "attr_name": "",
+   "funnel_window": "",
+   "benchmarks_quantile": "50",
+   "time_interval": "1SECOND",
+   "intervals": "1",
+   "quantile": "50",
+   "offline_window": "21",
+   "attribution": "CROSS_DEVICE_LAST_SIGNIFICANT",
+   "currency": "RUB",
+   "benchmarks_attribution": "Automatic",
+   "adfox_event_id": "0",
+   "funnel_pattern": ""
+  },
+  "data": [
+   {
+    "dimensions": [
+     {
+      "name": "2026-11-01"
+     }
+    ],
+    "metrics": [
+     91.0,
+     7.0,
+     96025.0,
+     12.0,
+     2.0
+    ]
+   },
+   {
+    "dimensions": [
+     {
+      "name": "2026-11-02"
+     }
+    ],
+    "metrics": [
+     110.0,
+     7.0,
+     68770.0,
+     12.0,
+     2.0
+    ]
+   },
+   {
+    "dimensions": [
+     {
+      "name": "2026-11-03"
+     }
+    ],
+    "metrics": [
+     120.0,
+     6.0,
+     63773.0,
+     14.0,
+     2.0
+    ]
+   },
+   {
+    "dimensions": [
+     {
+      "name": "2026-11-04"
+     }
+    ],
+    "metrics": [
+     100.0,
+     4.0,
+     21407.0,
+     14.0,
+     1.0
+    ]
+   },
+   {
+    "dimensions": [
+     {
+      "name": "2026-11-05"
+     }
+    ],
+    "metrics": [
+     125.0,
+     13.0,
+     141110.0,
+     27.0,
+     4.0
+    ]
+   },
+   {
+    "dimensions": [
+     {
+      "name": "2026-11-06"
+     }
+    ],
+    "metrics": [
+     105.0,
+     7.0,
+     43319.0,
+     13.0,
+     3.0
+    ]
+   },
+   {
+    "dimensions": [
+     {
+      "name": "2026-11-07"
+     }
+    ],
+    "metrics": [
+     115.0,
+     5.0,
+     43343.0,
+     6.0,
+     1.0
+    ]
+   },
+   {
+    "dimensions": [
+     {
+      "name": "2026-11-08"
+     }
+    ],
+    "metrics": [
+     133.0,
+     13.0,
+     198756.0,
+     17.0,
+     3.0
+    ]
+   },
+   {
+    "dimensions": [
+     {
+      "name": "2026-11-09"
+     }
+    ],
+    "metrics": [
+     111.0,
+     6.0,
+     20364.0,
+     15.0,
+     0.0
+    ]
+   },
+   {
+    "dimensions": [
+     {
+      "name": "2026-11-10"
+     }
+    ],
+    "metrics": [
+     135.0,
+     8.0,
+     120576.0,
+     13.0,
+     2.0
+    ]
+   },
+   {
+    "dimensions": [
+     {
+      "name": "2026-11-11"
+     }
+    ],
+    "metrics": [
+     210.0,
+     16.0,
+     161765.0,
+     46.0,
+     4.0
+    ]
+   },
+   {
+    "dimensions": [
+     {
+      "name": "2026-11-12"
+     }
+    ],
+    "metrics": [
+     153.0,
+     17.0,
+     167195.0,
+     24.0,
+     1.0
+    ]
+   },
+   {
+    "dimensions": [
+     {
+      "name": "2026-11-13"
+     }
+    ],
+    "metrics": [
+     120.0,
+     9.0,
+     76338.0,
+     17.0,
+     0.0
+    ]
+   },
+   {
+    "dimensions": [
+     {
+      "name": "2026-11-14"
+     }
+    ],
+    "metrics": [
+     98.0,
+     10.0,
+     86606.0,
+     18.0,
+     2.0
+    ]
+   },
+   {
+    "dimensions": [
+     {
+      "name": "2026-11-15"
+     }
+    ],
+    "metrics": [
+     156.0,
+     11.0,
+     87731.0,
+     13.0,
+     2.0
+    ]
+   },
+   {
+    "dimensions": [
+     {
+      "name": "2026-11-16"
+     }
+    ],
+    "metrics": [
+     177.0,
+     16.0,
+     202482.0,
+     21.0,
+     4.0
+    ]
+   },
+   {
+    "dimensions": [
+     {
+      "name": "2026-11-17"
+     }
+    ],
+    "metrics": [
+     202.0,
+     15.0,
+     152663.0,
+     18.0,
+     3.0
+    ]
+   },
+   {
+    "dimensions": [
+     {
+      "name": "2026-11-18"
+     }
+    ],
+    "metrics": [
+     177.0,
+     13.0,
+     82450.0,
+     17.0,
+     2.0
+    ]
+   },
+   {
+    "dimensions": [
+     {
+      "name": "2026-11-19"
+     }
+    ],
+    "metrics": [
+     189.0,
+     14.0,
+     168520.0,
+     24.0,
+     1.0
+    ]
+   },
+   {
+    "dimensions": [
+     {
+      "name": "2026-11-20"
+     }
+    ],
+    "metrics": [
+     191.0,
+     6.0,
+     53554.0,
+     13.0,
+     0.0
+    ]
+   },
+   {
+    "dimensions": [
+     {
+      "name": "2026-11-21"
+     }
+    ],
+    "metrics": [
+     199.0,
+     8.0,
+     85771.0,
+     12.0,
+     1.0
+    ]
+   },
+   {
+    "dimensions": [
+     {
+      "name": "2026-11-22"
+     }
+    ],
+    "metrics": [
+     268.0,
+     9.0,
+     87686.0,
+     14.0,
+     3.0
+    ]
+   },
+   {
+    "dimensions": [
+     {
+      "name": "2026-11-23"
+     }
+    ],
+    "metrics": [
+     224.0,
+     14.0,
+     116386.0,
+     21.0,
+     4.0
+    ]
+   },
+   {
+    "dimensions": [
+     {
+      "name": "2026-11-24"
+     }
+    ],
+    "metrics": [
+     156.0,
+     23.0,
+     120201.0,
+     42.0,
+     8.0
+    ]
+   },
+   {
+    "dimensions": [
+     {
+      "name": "2026-11-25"
+     }
+    ],
+    "metrics": [
+     161.0,
+     11.0,
+     90955.0,
+     36.0,
+     4.0
+    ]
+   },
+   {
+    "dimensions": [
+     {
+      "name": "2026-11-26"
+     }
+    ],
+    "metrics": [
+     151.0,
+     16.0,
+     104527.0,
+     31.0,
+     3.0
+    ]
+   },
+   {
+    "dimensions": [
+     {
+      "name": "2026-11-27"
+     }
+    ],
+    "metrics": [
+     183.0,
+     22.0,
+     263519.0,
+     31.0,
+     6.0
+    ]
+   },
+   {
+    "dimensions": [
+     {
+      "name": "2026-11-28"
+     }
+    ],
+    "metrics": [
+     241.0,
+     18.0,
+     176176.0,
+     36.0,
+     4.0
+    ]
+   },
+   {
+    "dimensions": [
+     {
+      "name": "2026-11-29"
+     }
+    ],
+    "metrics": [
+     226.0,
+     14.0,
+     150721.0,
+     29.0,
+     3.0
+    ]
+   },
+   {
+    "dimensions": [
+     {
+      "name": "2026-11-30"
+     }
+    ],
+    "metrics": [
+     245.0,
+     14.0,
+     139098.0,
+     36.0,
+     4.0
+    ]
+   }
+  ],
+  "total_rows": 30,
+  "total_rows_rounded": false,
+  "sampled": false,
+  "contains_sensitive_data": false,
+  "sample_share": 1.0,
+  "sample_size": 4872,
+  "sample_space": 4872,
+  "data_lag": 0,
+  "totals": [
+   4872.0,
+   352.0,
+   3391787.0,
+   642.0,
+   79.0
+  ],
+  "min": [
+   91.0,
+   4.0,
+   20364.0,
+   6.0,
+   0.0
+  ],
+  "max": [
+   268.0,
+   23.0,
+   263519.0,
+   46.0,
+   8.0
+  ]
+ }
+}

@@ -1,0 +1,307 @@
+{
+ "total": {
+  "query": {
+   "ids": [
+    103914820
+   ],
+   "dimensions": [],
+   "metrics": [
+    "ym:s:visits",
+    "ym:s:goal570909880reaches",
+    "ym:s:goal570909880revenue",
+    "ym:s:goal577003156reaches",
+    "ym:s:goal577003030reaches"
+   ],
+   "sort": [
+    "-ym:s:visits"
+   ],
+   "date1": "2026-11-01",
+   "date2": "2026-11-30",
+   "limit": 1000,
+   "offset": 1,
+   "group": "Week",
+   "benchmarks_version": "1795392000000",
+   "benchmarks_sub_industry": "false",
+   "auto_group_size": "1",
+   "exp_bucket_size": "100",
+   "attr_name": "",
+   "funnel_window": "",
+   "benchmarks_quantile": "50",
+   "time_interval": "1SECOND",
+   "intervals": "1",
+   "quantile": "50",
+   "offline_window": "21",
+   "attribution": "CROSS_DEVICE_LAST_SIGNIFICANT",
+   "currency": "RUB",
+   "benchmarks_attribution": "Automatic",
+   "adfox_event_id": "0",
+   "funnel_pattern": ""
+  },
+  "data": [
+   {
+    "dimensions": [],
+    "metrics": [
+     4872.0,
+     352.0,
+     3391787.0,
+     642.0,
+     79.0
+    ]
+   }
+  ],
+  "total_rows": 1,
+  "total_rows_rounded": false,
+  "sampled": false,
+  "contains_sensitive_data": false,
+  "sample_share": 1.0,
+  "sample_size": 4872,
+  "sample_space": 4872,
+  "data_lag": 0,
+  "totals": [
+   4872.0,
+   352.0,
+   3391787.0,
+   642.0,
+   79.0
+  ],
+  "min": [
+   4872.0,
+   352.0,
+   3391787.0,
+   642.0,
+   79.0
+  ],
+  "max": [
+   4872.0,
+   352.0,
+   3391787.0,
+   642.0,
+   79.0
+  ]
+ },
+ "by_source": {
+  "query": {
+   "ids": [
+    103914820
+   ],
+   "dimensions": [
+    "ym:s:lastsignTrafficSource"
+   ],
+   "metrics": [
+    "ym:s:visits",
+    "ym:s:goal570909880reaches",
+    "ym:s:goal570909880revenue",
+    "ym:s:goal577003156reaches",
+    "ym:s:goal577003030reaches"
+   ],
+   "sort": [
+    "-ym:s:visits"
+   ],
+   "date1": "2026-11-01",
+   "date2": "2026-11-30",
+   "limit": 1000,
+   "offset": 1,
+   "group": "Week",
+   "benchmarks_version": "1795392000000",
+   "benchmarks_sub_industry": "false",
+   "auto_group_size": "1",
+   "exp_bucket_size": "100",
+   "attr_name": "",
+   "funnel_window": "",
+   "benchmarks_quantile": "50",
+   "time_interval": "1SECOND",
+   "intervals": "1",
+   "quantile": "50",
+   "offline_window": "21",
+   "attribution": "CROSS_DEVICE_LAST_SIGNIFICANT",
+   "currency": "RUB",
+   "benchmarks_attribution": "Automatic",
+   "adfox_event_id": "0",
+   "funnel_pattern": ""
+  },
+  "data": [
+   {
+    "dimensions": [
+     {
+      "icon_id": "2",
+      "icon_type": "traffic-source",
+      "name": "Search engine traffic",
+      "id": "organic"
+     }
+    ],
+    "metrics": [
+     1942.0,
+     160.0,
+     1710429.0,
+     252.0,
+     37.0
+    ]
+   },
+   {
+    "dimensions": [
+     {
+      "icon_id": "3",
+      "icon_type": "traffic-source",
+      "name": "Ad traffic",
+      "id": "ad"
+     }
+    ],
+    "metrics": [
+     1009.0,
+     44.0,
+     504641.0,
+     69.0,
+     11.0
+    ]
+   },
+   {
+    "dimensions": [
+     {
+      "icon_id": "1",
+      "icon_type": "traffic-source",
+      "name": "Link traffic",
+      "id": "referral"
+     }
+    ],
+    "metrics": [
+     999.0,
+     64.0,
+     426512.0,
+     184.0,
+     17.0
+    ]
+   },
+   {
+    "dimensions": [
+     {
+      "icon_id": "0",
+      "icon_type": "traffic-source",
+      "name": "Direct traffic",
+      "id": "direct"
+     }
+    ],
+    "metrics": [
+     728.0,
+     64.0,
+     545556.0,
+     115.0,
+     11.0
+    ]
+   },
+   {
+    "dimensions": [
+     {
+      "icon_id": "-1",
+      "icon_type": "traffic-source",
+      "name": "Internal traffic",
+      "id": "internal"
+     }
+    ],
+    "metrics": [
+     103.0,
+     12.0,
+     150489.0,
+     7.0,
+     3.0
+    ]
+   },
+   {
+    "dimensions": [
+     {
+      "icon_id": "8",
+      "icon_type": "traffic-source",
+      "name": "Social network traffic",
+      "id": "social"
+     }
+    ],
+    "metrics": [
+     74.0,
+     7.0,
+     49370.0,
+     11.0,
+     0.0
+    ]
+   },
+   {
+    "dimensions": [
+     {
+      "icon_id": "7",
+      "icon_type": "traffic-source",
+      "name": "Mailing traffic",
+      "id": "email"
+     }
+    ],
+    "metrics": [
+     13.0,
+     1.0,
+     4790.0,
+     4.0,
+     0.0
+    ]
+   },
+   {
+    "dimensions": [
+     {
+      "icon_id": "9",
+      "icon_type": "traffic-source",
+      "name": "Recommendation system traffic",
+      "id": "recommend"
+     }
+    ],
+    "metrics": [
+     2.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "dimensions": [
+     {
+      "icon_id": "10",
+      "icon_type": "traffic-source",
+      "name": "Messenger traffic",
+      "id": "messenger"
+     }
+    ],
+    "metrics": [
+     2.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ]
+   }
+  ],
+  "total_rows": 9,
+  "total_rows_rounded": false,
+  "sampled": false,
+  "contains_sensitive_data": false,
+  "sample_share": 1.0,
+  "sample_size": 4872,
+  "sample_space": 4872,
+  "data_lag": 0,
+  "totals": [
+   4872.0,
+   352.0,
+   3391787.0,
+   642.0,
+   79.0
+  ],
+  "min": [
+   2.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "max": [
+   1942.0,
+   160.0,
+   1710429.0,
+   252.0,
+   37.0
+  ]
+ }
+}

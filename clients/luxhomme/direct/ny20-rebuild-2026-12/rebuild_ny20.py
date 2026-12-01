@@ -88,12 +88,12 @@ def responsive(aid, title, text, img, href, sl):
 def launch():
     """Тратит деньги: даты окончания, недельные бюджеты, пауза ретаргетинга внутри РСЯ. Только после «да» клиента."""
     st = json.load(open(STATE))
-    crr = lambda w: {"BiddingStrategyType": "PAY_FOR_CONVERSION_CRR", "PayForConversionCrr": {"Crr": 20, "GoalId": 570909880, "WeeklySpendLimit": w * 10 ** 6, "BudgetType": "WEEKLY_BUDGET"}}
+    crr = lambda w: {"BiddingStrategyType": "PAY_FOR_CONVERSION_CRR", "PayForConversionCrr": {"Crr": 20, "GoalId": 570909880, "WeeklySpendLimit": w * 10 ** 6, "BudgetType": "WEEKLY_BUDGET", "CustomPeriodBudget": None}}
     neg = call("campaigns", "get", {"SelectionCriteria": {"Ids": [BRAND]}, "FieldNames": ["NegativeKeywords"]})["Campaigns"][0]["NegativeKeywords"]["Items"]
     camps = [
         {"Id": BRAND, "EndDate": None, "NegativeKeywords": {"Items": sorted(set(neg + BRAND_NEG))},
          "UnifiedCampaign": {"BiddingStrategy": {"Search": {"BiddingStrategyType": "AVERAGE_CPA_MULTIPLE_GOALS",
-                                                            "AverageCpaMultipleGoals": {"WeeklySpendLimit": WEEKLY[BRAND] * 10 ** 6, "BudgetType": "WEEKLY_BUDGET"}},
+                                                            "AverageCpaMultipleGoals": {"WeeklySpendLimit": WEEKLY[BRAND] * 10 ** 6, "BudgetType": "WEEKLY_BUDGET", "CustomPeriodBudget": None}},
                                                  "Network": {"BiddingStrategyType": "SERVING_OFF"}}}},
         {"Id": FEED, "EndDate": None, "UnifiedCampaign": {"BiddingStrategy": {"Search": crr(WEEKLY[FEED]), "Network": {"BiddingStrategyType": "NETWORK_DEFAULT"}}}},
         {"Id": RET, "EndDate": None, "UnifiedCampaign": {"BiddingStrategy": {"Search": {"BiddingStrategyType": "SERVING_OFF"}, "Network": crr(WEEKLY[RET])}}},

@@ -10,9 +10,9 @@ from openpyxl.utils import get_column_letter
 norm = lambda s: re.sub(r"\s+", " ", s.lower().replace("ё", "е").replace("è", "e").replace("é", "e")).strip()
 NAME = re.compile(r"(?<![а-яa-z])(lux\s?e?\s?hom+e?|luxhom\w*|luxehom\w*|люкс\s?х[оа]у?м\w*|люксхом\w*|лухом\w*|люхом\w*|лакс\s?хом\w*)(?![а-яa-z])")
 MODEL = re.compile(r"(?<![а-яa-z])(air\s?chef|aerlyn|cleneo|aqvion|eco\s?steam|air\s?stea?m|caffio|crema\s?x|coffee\s?maker classic|u\s?fit|u\s?clean|sc[\s-]?100|steamly)(?![а-яa-z])")
-OTHER = re.compile(r"xiaomi|electrolux|электролюкс|dreame|tefal|philips|redmond|редмонд|polaris|kitfort|китфорт|delonghi|делонги|nespresso|evoteq|galaxy|галакси|karcher|керхер|bissell|vitek|витек|scishare|garlyn|deerma|wishmaster|luxmon|люксембург|люксвелл|luxon|orvelon|onkofe|ecosteampro\.fr|al[\s-]?ko|леон|чита|шилова|мега техник|стим люкс")
-PROD = [("Аэрогрили", r"аэрогрил|аэрофрит|air\s?chef|мультипеч|аэрогр"), ("Кофемашины", r"кофемаш|кофевар|coffee|caffio|crema|капсул|кофе"),
-        ("Паровые швабры", r"швабр|пароочист|паров|eco\s?steam|air\s?stea?m|sc[\s-]?100|steamly|отпарив"), ("Пылесосы", r"пылесос|cleneo|aqvion|aerlyn"),
+OTHER = re.compile(r"steba|brevona|zf8\d\d|xiaomi|electrolux|электролюкс|dreame|tefal|philips|redmond|редмонд|polaris|kitfort|китфорт|delonghi|делонги|nespresso|evoteq|galaxy|галакси|karcher|керхер|bissell|vitek|витек|scishare|garlyn|deerma|wishmaster|luxmon|люксембург|люксвелл|luxon|orvelon|onkofe|ecosteampro\.fr|al[\s-]?ko|леон|чита|шилова|мега техник|стим люкс")
+PROD = [("Аэрогрили", r"аэрогрил|аэрофрит|air\s?chef|мультипеч|аэрогр"), ("Кофемашины", r"кофемаш|кофевар|coffee|cof+e+\s?maker|caffio|crema|капсул|кофе|classic|4 в 1|nespresso|dolce"),
+        ("Паровые швабры", r"швабр|пароочист|парооч|паров|eco\s?steam|air\s?stea?m|sc[\s-]?100|steamly|отпарив|7 в 1|1[45]00\s?вт|shvpar|steam"), ("Пылесосы", r"пылесос|cleneo|aqvion|aerlyn|cleaner|vac"),
         ("Виброплатформы", r"вибро|u\s?fit|тренаж"), ("Робот для окон", r"окон|окна|стеклоочист|мойщик|u\s?clean")]
 GROUPS = [("Мусор и чужие бренды", None),
           ("Инструкции и сервис", r"инструкц|как |подключ|ошибк|ремонт|сервис|гарант|запчаст|насадк|фильтр|не работ|не включ|разобрат|собрат|режим|почему|мануал|manual"),
@@ -29,13 +29,14 @@ REC = {"Мусор и чужие бренды": "Минус-слово в бре
        "Бренд + товар или модель": "Директ: группа товара, ссылка на карточку или категорию. SEO: title карточки с брендом",
        "Чистый бренд": "Директ: группа «Бренд», 100% показов",
        "Модель без бренда": "Директ: группа товара. SEO: модель в title и H1 карточки",
+       "Бренд + прочее": "Проверить вручную: неполный или неясный запрос с брендом",
        "Без бренда (из брендовой кампании)": "Проверить: показ по автотаргетингу. Если не про наш товар, в минус"}
 
 
 def classify(q):
     has_name, has_model = bool(NAME.search(q)), bool(MODEL.search(q))
     prod = next((p for p, rx in PROD if re.search(rx, q)), "")
-    if OTHER.search(q) or not (has_name or has_model):
+    if (OTHER.search(q) and not has_name) or not (has_name or has_model):
         g = "Мусор и чужие бренды" if (OTHER.search(q) or not prod) else "Без бренда (из брендовой кампании)"
         return g, prod, has_name, has_model
     for g, rx in GROUPS[1:]:
@@ -44,7 +45,7 @@ def classify(q):
     if prod or has_model:
         return ("Бренд + товар или модель" if has_name else "Модель без бренда"), prod, has_name, has_model
     rest = NAME.sub("", q).strip(" -.,")
-    return ("Чистый бренд" if not rest else "Чистый бренд"), prod, has_name, has_model
+    return ("Чистый бренд" if not rest else "Бренд + прочее"), prod, has_name, has_model
 
 
 # --- сбор
@@ -85,20 +86,21 @@ H = ["Запрос", "Группа", "Товар", "Есть название б
      "Google: показы (26.08–25.11)", "Google: клики", "Google: позиция", "Директ: показы рекламы (01.08–02.12)", "Директ: клики", "Директ: расход с НДС, ₽",
      "Директ: заказы (цель 570909880)", "Сумма показов во всех источниках", "Фраза в брендовой кампании", "Кампании Директа, где был показ", "Рекомендация"]
 ws.append(H)
-rows = []
+rows, junk = [], []
 for q, d in data.items():
     g, prod, has_name, has_model = classify(q)
-    if g == "Мусор и чужие бренды" and not d["d_brandcamp"] and not (NAME.search(q) or MODEL.search(q)):
-        continue  # чужие запросы из небрендовых кампаний не нужны
-    if g == "Без бренда (из брендовой кампании)" and not d["d_brandcamp"]:
-        continue
     tot = d["w_show"] + d["g_show"] + d["d_show"]
-    rows.append([q, g, prod, "да" if has_name else "нет", d["w_show"] or None, d["w_click"] or None, d["w_pos"] or None,
-                 d["g_show"] or None, d["g_click"] or None, d["g_pos"] or None, d["d_show"] or None, d["d_click"] or None,
-                 round(d["d_cost"], 2) or None, d["d_conv"] or None, tot, covered(q) or ("нет, ловит автотаргетинг" if g not in ("Мусор и чужие бренды",) else ""),
-                 "; ".join(sorted(camps[q]))[:250], REC.get(g, "")])
+    row = [q, g, prod, "да" if has_name else "нет", d["w_show"] or None, d["w_click"] or None, d["w_pos"] or None,
+           d["g_show"] or None, d["g_click"] or None, d["g_pos"] or None, d["d_show"] or None, d["d_click"] or None,
+           round(d["d_cost"], 2) or None, d["d_conv"] or None, tot, "", "; ".join(sorted(camps[q]))[:250], REC.get(g, "")]
+    if g in ("Мусор и чужие бренды", "Без бренда (из брендовой кампании)"):
+        if d["d_brandcamp"] and d["d_click"] >= 1:
+            junk.append(row)
+        continue
+    row[15] = covered(q) or "нет, ловит автотаргетинг"
+    rows.append(row)
 order = [g for g, _ in GROUPS] + ["Чистый бренд", "Бренд + товар или модель", "Модель без бренда", "Без бренда (из брендовой кампании)"]
-pri = {g: i for i, g in enumerate(["Чистый бренд", "Бренд + сайт и покупка", "Промокод и скидки", "Бренд + товар или модель", "Модель без бренда",
+pri = {g: i for i, g in enumerate(["Чистый бренд", "Бренд + сайт и покупка", "Промокод и скидки", "Бренд + товар или модель", "Модель без бренда", "Бренд + прочее",
                                     "Отзывы и о бренде", "Бренд + маркетплейс или магазин", "Инструкции и сервис", "Без бренда (из брендовой кампании)", "Мусор и чужие бренды"])}
 rows.sort(key=lambda r: (pri.get(r[1], 99), r[2], -r[14]))
 for r in rows:
@@ -113,14 +115,21 @@ for r in rows:
 for g in sorted(agg, key=lambda g: pri.get(g, 99)):
     a = agg[g]; ws2.append([g] + a[:6] + [round(a[6], 2), a[7], REC.get(g, "")])
 
-# минус-слова
-ws3 = wb.create_sheet("Минус-слова")
-ws3.append(["Запрос", "Показы Директ", "Клики Директ", "Расход Директ, ₽", "Кампании", "Предлагаемое минус-слово"])
-for r in rows:
-    if r[1] == "Мусор и чужие бренды" and (r[10] or 0):
-        m = OTHER.search(r[0])
-        ws3.append([r[0], r[10], r[11], r[12], r[16], m.group(0) if m else "проверить вручную"])
-
+# запросы без бренда из брендовых кампаний (для минус-слов)
+ws3 = wb.create_sheet("Без бренда (для минус-слов)")
+ws3.append(["Запрос", "Группа", "Товар", "Показы Директ", "Клики Директ", "Расход Директ, ₽", "Заказы Директ", "Кампании", "Чужой бренд или мусорное слово"])
+junk.sort(key=lambda r: -(r[12] or 0))
+for r in junk[:1500]:
+    m = OTHER.search(r[0])
+    ws3.append([r[0], r[1], r[2], r[10], r[11], r[12], r[13], r[16], m.group(0) if m else ""])
+ws6 = wb.create_sheet("Минус-слова")
+ws6.append(["Слово", "Запросов с кликами", "Клики Директ", "Расход Директ, ₽"])
+mw = collections.defaultdict(lambda: [0, 0, 0.0])
+for r in junk:
+    for m in set(x.group(0) for x in OTHER.finditer(r[0])):
+        a = mw[m]; a[0] += 1; a[1] += r[11] or 0; a[2] += r[12] or 0
+for k, a in sorted(mw.items(), key=lambda x: -x[1][2]):
+    ws6.append([k, a[0], a[1], round(a[2], 2)])
 # фразы кампании
 ws4 = wb.create_sheet("Фразы кампании 716703308")
 ws4.append(["Группа", "Фраза", "Статус"])
@@ -134,7 +143,8 @@ for line in [["Источник", "Период", "Что это"],
              ["Яндекс Директ", "01.08–02.12.2026", "Отчёт по поисковым запросам (Reports API): брендовые запросы из всех кампаний и все запросы брендовых кампаний. Показы рекламы, а не частотность."],
              ["Фразы кампании", "02.12.2026", "Ключевые фразы ЕПК «Бренд широкие» 716703308."],
              ["Нет в файле", "", "Частотность Wordstat: API Wordstat недоступен из окружения. Её можно добавить вручную в отдельный столбец."],
-             ["Группы", "", "Классификация по словам в запросе, автоматически. Спорные строки проверить вручную."]]:
+             ["Группы", "", "Классификация по словам в запросе, автоматически. Спорные строки проверить вручную."],
+             ["Без бренда", "", "Старые брендовые кампании (714637078, 713806605, 714159553 и др., август–сентябрь) показывались по общим запросам через автотаргетинг. Такие запросы вынесены на отдельный лист: только с кликами, топ-1500 по расходу."]]:
     ws5.append(line)
 
 for sh in wb.worksheets:
@@ -146,4 +156,4 @@ for sh in wb.worksheets:
         sh.column_dimensions[get_column_letter(i)].width = min(max(12, L * 0.9), 60)
 ws.column_dimensions["A"].width = 55
 wb.save("Luxhomme_brendovaya-semantika_2026-12.xlsx")
-print("запросов", len(rows)); [print(" ", g, a[0], "показы Д", a[4], "клики Д", a[5]) for g, a in sorted(agg.items(), key=lambda x: pri.get(x[0], 99))]
+print("брендовых запросов", len(rows), "| без бренда с кликами из брендовых кампаний", len(junk)); [print(" ", g, a[0], "показы Д", a[4], "клики Д", a[5]) for g, a in sorted(agg.items(), key=lambda x: pri.get(x[0], 99))]

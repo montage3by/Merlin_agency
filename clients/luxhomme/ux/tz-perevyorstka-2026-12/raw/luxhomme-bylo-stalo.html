@@ -1,0 +1,799 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>luxhomme.store — было / стало</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600&family=JetBrains+Mono&display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#E9E7E2;font-family:Onest,Arial,sans-serif;color:#2A2A2A}
+header{padding:40px 48px 24px;max-width:1340px;margin:0 auto}
+header h1{margin:0 0 8px;font-size:34px;font-weight:600}
+header p{margin:0 0 20px;color:#5E5E5E;font-size:14px}
+nav{display:flex;flex-wrap:wrap;gap:8px}
+nav a{background:#fff;border-radius:100px;padding:8px 14px;font-size:13px;color:#2A2A2A;text-decoration:none}
+nav a:hover{background:#6B743F;color:#fff}
+.board{max-width:1340px;margin:0 auto 56px;overflow-x:auto}
+.bt{font-size:15px;font-weight:600;margin:0 0 10px 4px;color:#5E5E5E}
+.frame{width:1340px;border-radius:12px;overflow:hidden;box-shadow:0 2px 16px rgba(0,0,0,.08)}
+@media print{.board{page-break-after:always}nav{display:none}}
+</style></head><body>
+<header><h1>luxhomme.store — было / стало</h1><p>Макеты по 17 пунктам аудита UX/UI · 30.11.2026 · слева «было», справа «стало»; фото товаров — заглушки, значения в [скобках] нужно заполнить</p><nav><a href="#b1">01 · 05 · 07 — Мобильный первый экран: промо, оверлеи, таб-бар</a><a href="#b2">02 · 03 · 13 — Мобильная карточка товара</a><a href="#b3">03 · 13 — Десктоп карточка товара</a><a href="#b4">04 · 08 — Карточки в каталоге: доставка и отзывы</a><a href="#b5">06 — Корзина</a><a href="#b6">09 · 12 — Каталог на мобильном и поиск в шапке</a><a href="#b7">10 — Главная: hero и категории</a><a href="#b8">11 · 14 — Карточка ниже первого экрана</a><a href="#b9">15 · 16 — Доступность и SEO</a><a href="#b10">17 — Длина главной на мобильном</a></nav></header>
+<section class="board" id="b1"><h2 class="bt">01 · 05 · 07 — Мобильный первый экран: промо, оверлеи, таб-бар</h2><style>#b1 .ph{width:375px;height:760px;position:relative;overflow:hidden;background:#EFEEEB;border-radius:28px;box-shadow:0 0 0 8px #2A2A2A;flex:none}#b1 .num{width:22px;height:22px;border-radius:11px;background:#C2410C;color:#fff;font-size:12px;font-weight:600;display:flex;align-items:center;justify-content:center;flex:none}#b1 .ok{background:#6B743F}#b1 .ic{width:22px;height:22px;stroke:#2A2A2A;fill:none;stroke-width:1.6}#b1 .tab{display:flex;flex-direction:column;align-items:center;gap:4px;font-size:11px;color:#2A2A2A;flex:1}</style><div class="frame">
+<div style="width:1340px;height:1100px;box-sizing:border-box;padding:40px 48px;background:#F7F6F3;font-family:Onest,Arial,sans-serif;color:#2A2A2A;display:flex;flex-direction:column;gap:28px">
+<div style="display:flex;flex-direction:column;gap:6px">
+<div style="font-size:13px;color:#5E5E5E">Пункты 1, 5, 7 · Мобильный, главная, первый визит</div>
+<h1 style="margin:0;font-size:30px;font-weight:600">Первый экран: одно предложение вместо четырёх слоёв</h1>
+</div>
+<div style="display:flex;gap:56px">
+<div style="display:flex;gap:24px;flex:1">
+<div class="ph">
+<div style="position:absolute;inset:0;display:flex;flex-direction:column">
+<div style="background:#DDD7C1;height:56px;display:flex;align-items:center;gap:10px;padding:0 14px;font-size:14px;line-height:18px">
+<span style="flex:1">Дарим 500 баллов на первый заказ</span>
+<span style="background:#6B743F;color:#fff;border-radius:100px;padding:9px 16px;font-size:13px;font-weight:600">Забрать</span>
+<span style="font-size:18px">×</span>
+</div>
+<div style="height:68px;display:flex;align-items:center;padding:0 16px;gap:18px;border-bottom:1px solid #DDD">
+<span style="font-size:26px;font-weight:500;letter-spacing:-0.5px;flex:1">luxhommè</span>
+<svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6-7-11a7 7 0 0 1 14 0c0 5-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>
+<span style="position:relative"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8h14l-3-3M20 16H6l3 3"/></svg><span style="position:absolute;top:-8px;right:-10px;background:#7FA7E8;color:#fff;font-size:10px;border-radius:9px;padding:1px 5px">0</span></span>
+<svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="9" r="3.5"/><path d="M5 20c1.5-4 12.5-4 14 0"/><circle cx="12" cy="12" r="10"/></svg>
+</div>
+<div style="margin:0 16px;height:420px;border-radius:4px;background:#1B2340;position:relative;overflow:hidden">
+<div style="position:absolute;left:24px;top:56px;background:#0E1328;border-radius:14px;padding:16px 18px;color:#F3EBD8;font-size:30px;line-height:32px;font-weight:600">Исполняйте<br>желания<br><span style="font-size:20px;font-weight:400">распродарки</span></div>
+<div style="position:absolute;bottom:14px;left:14px;right:14px;text-align:center;font-size:11px;color:#9AA3C7;border:1px dashed #4A5482;border-radius:6px;padding:6px">текст — часть картинки</div>
+</div>
+<div style="display:flex;justify-content:center;padding:14px 0"><span style="background:#6B743F;color:#fff;border-radius:100px;padding:12px 26px;font-size:15px;font-weight:600">В каталог</span></div>
+</div>
+<div style="position:absolute;inset:0;background:rgba(20,20,20,.45)"></div>
+<div style="position:absolute;left:18px;right:18px;top:150px;background:#F3F1EC;border-radius:14px;padding:22px 20px;display:flex;flex-direction:column;gap:10px">
+<div style="font-size:21px;font-weight:600;line-height:26px">Промокод на скидку 10% — сразу на почту</div>
+<div style="height:40px;border-radius:20px;background:#fff;border:1px solid #D8D5CE;font-size:13px;color:#777;display:flex;align-items:center;padding:0 14px">Ваше имя</div>
+<div style="height:40px;border-radius:20px;background:#fff;border:1px solid #D8D5CE;font-size:13px;color:#777;display:flex;align-items:center;padding:0 14px">Ваш email</div>
+<div style="height:40px;border-radius:20px;background:#8C9466;color:#fff;font-size:14px;font-weight:600;display:flex;align-items:center;justify-content:center">Получить промокод</div>
+<div style="font-size:11px;color:#5E5E5E">☐ Согласие на обработку данных<br>☐ Согласие на рекламную рассылку</div>
+</div>
+<div style="position:absolute;left:12px;right:12px;bottom:84px;background:#E6E0D8;border-radius:14px;padding:14px;font-size:13px;line-height:18px;display:flex;flex-direction:column;gap:10px">
+<span>Используем cookie для работы сайта. Остальные — с вашего согласия. <u>Подробнее</u></span>
+<div style="display:flex;gap:8px"><span style="flex:1;border:1px solid #444;border-radius:8px;padding:10px;text-align:center">Принять</span><span style="flex:1;border:1px solid #444;border-radius:8px;padding:10px;text-align:center">Настроить</span></div>
+</div>
+<div style="position:absolute;right:14px;bottom:214px;width:48px;height:48px;border-radius:24px;background:#F3F1EC;box-shadow:0 2px 8px rgba(0,0,0,.25);display:flex;align-items:center;justify-content:center"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 18l2-4a7 7 0 1 1 3 3z"/></svg></div>
+<div style="position:absolute;left:0;right:0;bottom:0;height:72px;background:#F7F6F3;border-top:1px solid #DDD;display:flex;align-items:center">
+<div class="tab"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="6" height="6"/><rect x="14" y="4" width="6" height="6"/><rect x="4" y="14" width="6" height="6"/><rect x="14" y="14" width="6" height="6"/></svg>Каталог</div>
+<div class="tab"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.5v.5"/></svg>О нас</div>
+<div class="tab"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h7a2 2 0 0 1 2 2v13a2 2 0 0 0-2-2H3zM21 5h-7a2 2 0 0 0-2 2v13a2 2 0 0 1 2-2h7z"/></svg>Блог</div>
+<div class="tab"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 14v-2a8 8 0 0 1 16 0v2M4 14h3v5H4zM17 14h3v5h-3z"/></svg>Покупателям</div>
+<div class="tab"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 8h14l-1 12H6zM9 8a3 3 0 0 1 6 0"/></svg>Корзина</div>
+</div>
+<div class="num" style="position:absolute;left:4px;top:16px">1</div>
+<div class="num" style="position:absolute;right:6px;top:140px">2</div>
+<div class="num" style="position:absolute;right:6px;bottom:180px">3</div>
+<div class="num" style="position:absolute;right:66px;bottom:228px">4</div>
+<div class="num" style="position:absolute;left:4px;bottom:24px">5</div>
+</div>
+<div style="display:flex;flex-direction:column;gap:14px;width:170px;padding-top:6px">
+<div style="font-size:13px;font-weight:600;letter-spacing:1px;color:#C2410C">БЫЛО</div>
+<div style="display:flex;gap:8px;font-size:13px;line-height:18px"><div class="num">1</div><span>Плашка в 2 строки: «500 баллов»</span></div>
+<div style="display:flex;gap:8px;font-size:13px;line-height:18px"><div class="num">2</div><span>Через секунды — модалка «−10%»: второе, другое предложение</span></div>
+<div style="display:flex;gap:8px;font-size:13px;line-height:18px"><div class="num">3</div><span>Cookie 114 px поверх контента</span></div>
+<div style="display:flex;gap:8px;font-size:13px;line-height:18px"><div class="num">4</div><span>Чат перекрывает кнопки</span></div>
+<div style="display:flex;gap:8px;font-size:13px;line-height:18px"><div class="num">5</div><span>Таб-бар: «О нас», «Блог» вместо поиска</span></div>
+<div style="font-size:13px;line-height:18px;color:#5E5E5E;border-top:1px solid #DDD;padding-top:12px">Фиксированные элементы: 310 из 812 px — 38% экрана</div>
+</div>
+</div>
+
+<div style="display:flex;gap:24px;flex:1">
+<div class="ph">
+<div style="position:absolute;inset:0;display:flex;flex-direction:column">
+<div style="background:#DDD7C1;height:34px;display:flex;align-items:center;justify-content:center;gap:8px;font-size:13px">+500 ₽ на первый заказ · <a href="#" style="color:#2A2A2A;font-weight:600">Забрать</a></div>
+<div style="height:56px;display:flex;align-items:center;padding:0 16px;gap:18px">
+<span style="font-size:22px;font-weight:500;letter-spacing:-0.5px;flex:1">luxhommè</span>
+<svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6-7-11a7 7 0 0 1 14 0c0 5-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>
+</div>
+<div style="margin:0 16px;height:330px;border-radius:12px;background:#1B2340;position:relative;overflow:hidden;color:#F3EBD8">
+<div style="position:absolute;left:20px;right:20px;top:24px;display:flex;flex-direction:column;gap:8px">
+<div style="font-size:12px;letter-spacing:1px;opacity:.8">РАСПРОДАРКИ · ДО 14 ДЕКАБРЯ</div>
+<h2 style="margin:0;font-size:30px;line-height:34px;font-weight:600">Скидки до 30% на технику для дома</h2>
+<div style="font-size:14px;line-height:20px;opacity:.85">И розыгрыш сертификата на 100 000 ₽</div>
+</div>
+<div style="position:absolute;left:20px;bottom:20px;right:20px;display:flex;gap:8px">
+<a href="#" style="background:#F3EBD8;color:#1B2340;border-radius:100px;padding:12px 20px;font-size:14px;font-weight:600;text-decoration:none">Смотреть скидки</a>
+</div>
+<div style="position:absolute;right:16px;bottom:70px;width:120px;height:120px;border-radius:8px;border:1px dashed #4A5482;font-size:11px;color:#9AA3C7;display:flex;align-items:center;justify-content:center;text-align:center">фото техники</div>
+</div>
+<div style="display:flex;gap:8px;padding:14px 16px 0;overflow:hidden">
+<span style="background:#fff;border-radius:100px;padding:10px 14px;font-size:13px;white-space:nowrap">Кофемашины</span>
+<span style="background:#fff;border-radius:100px;padding:10px 14px;font-size:13px;white-space:nowrap">Пылесосы</span>
+<span style="background:#fff;border-radius:100px;padding:10px 14px;font-size:13px;white-space:nowrap">Аэрогрили</span>
+<span style="background:#fff;border-radius:100px;padding:10px 14px;font-size:13px;white-space:nowrap">Швабры</span>
+</div>
+<div style="padding:18px 16px 0;font-size:18px;font-weight:600">Хиты распродажи</div>
+<div style="display:flex;gap:10px;padding:10px 16px 0">
+<div style="flex:1;height:120px;background:#E1DFDA;border-radius:6px"></div>
+<div style="flex:1;height:120px;background:#E1DFDA;border-radius:6px"></div>
+</div>
+</div>
+<div style="position:absolute;left:12px;right:12px;bottom:82px;background:#2A2A2A;color:#fff;border-radius:12px;padding:10px 10px 10px 14px;font-size:12px;display:flex;align-items:center;gap:8px">
+<span style="flex:1">Мы используем cookie. <u>Подробнее</u></span>
+<span style="padding:9px 12px;border-radius:8px;border:1px solid #777">Настроить</span>
+<span style="padding:9px 12px;border-radius:8px;background:#fff;color:#2A2A2A;font-weight:600">Принять</span>
+</div>
+<div style="position:absolute;left:0;right:0;bottom:0;height:68px;background:#F7F6F3;border-top:1px solid #DDD;display:flex;align-items:center">
+<div class="tab" style="color:#6B743F"><svg class="ic" style="stroke:#6B743F" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11l8-7 8 7v9h-5v-6H9v6H4z"/></svg>Главная</div>
+<div class="tab"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="6" height="6"/><rect x="14" y="4" width="6" height="6"/><rect x="4" y="14" width="6" height="6"/><rect x="14" y="14" width="6" height="6"/></svg>Каталог</div>
+<div class="tab"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6"/><path d="M16 16l4 4"/></svg>Поиск</div>
+<div class="tab"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-5 14.5-5 16 0"/></svg>Профиль</div>
+<div class="tab"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 8h14l-1 12H6zM9 8a3 3 0 0 1 6 0"/></svg>Корзина</div>
+</div>
+<div class="num ok" style="position:absolute;left:4px;top:6px">1</div>
+<div class="num ok" style="position:absolute;right:6px;top:100px">2</div>
+<div class="num ok" style="position:absolute;right:6px;bottom:96px">3</div>
+<div class="num ok" style="position:absolute;left:4px;bottom:22px">4</div>
+</div>
+<div style="display:flex;flex-direction:column;gap:14px;width:170px;padding-top:6px">
+<div style="font-size:13px;font-weight:600;letter-spacing:1px;color:#6B743F">СТАЛО</div>
+<div style="display:flex;gap:8px;font-size:13px;line-height:18px"><div class="num ok">1</div><span>Одно предложение, одна строка 34 px. Его же повторяем в корзине</span></div>
+<div style="display:flex;gap:8px;font-size:13px;line-height:18px"><div class="num ok">2</div><span>Шапка 56 px. Оффер живым текстом, есть дата и кнопка</span></div>
+<div style="display:flex;gap:8px;font-size:13px;line-height:18px"><div class="num ok">3</div><span>Cookie в одну строку, ~52 px</span></div>
+<div style="display:flex;gap:8px;font-size:13px;line-height:18px"><div class="num ok">4</div><span>Таб-бар: Поиск и Профиль</span></div>
+<div style="font-size:13px;line-height:18px;color:#5E5E5E;border-top:1px solid #DDD;padding-top:12px">Поп-ап «−10%» убран. Чат — в «Профиль → Помощь». Фиксированные элементы: ~210 px, после cookie — 19%</div>
+</div>
+</div>
+</div>
+</div>
+</div></section><section class="board" id="b2"><h2 class="bt">02 · 03 · 13 — Мобильная карточка товара</h2><style>#b2 .ph{width:375px;height:760px;position:relative;overflow:hidden;background:#EFEEEB;border-radius:28px;box-shadow:0 0 0 8px #2A2A2A;flex:none}#b2 .num{width:22px;height:22px;border-radius:11px;background:#C2410C;color:#fff;font-size:12px;font-weight:600;display:flex;align-items:center;justify-content:center;flex:none}#b2 .ok{background:#6B743F}#b2 .ic{width:22px;height:22px;stroke:#2A2A2A;fill:none;stroke-width:1.6;flex:none}#b2 .photo{background:repeating-linear-gradient(45deg,#E1DFDA,#E1DFDA 10px,#DAD7D1 10px,#DAD7D1 20px);display:flex;align-items:center;justify-content:center;font-size:12px;color:#5E5E5E}#b2 .chip{background:#fff;border-radius:8px;padding:8px 10px;font-size:12px;line-height:15px}</style><div class="frame">
+<div style="width:1340px;height:1100px;box-sizing:border-box;padding:40px 48px;background:#F7F6F3;font-family:Onest,Arial,sans-serif;color:#2A2A2A;display:flex;flex-direction:column;gap:28px">
+<div style="display:flex;flex-direction:column;gap:6px">
+<div style="font-size:13px;color:#5E5E5E">Пункты 2, 3, 13 · Мобильный, карточка CremaX, первый экран</div>
+<h1 style="margin:0;font-size:30px;font-weight:600">Карточка: цена и кнопка всегда под пальцем</h1>
+</div>
+<div style="display:flex;gap:56px">
+<div style="display:flex;gap:24px;flex:1">
+<div class="ph">
+<div style="position:absolute;inset:0;display:flex;flex-direction:column">
+<div style="background:#DDD7C1;height:56px;display:flex;align-items:center;gap:10px;padding:0 14px;font-size:14px;line-height:18px"><span style="flex:1">Дарим 500 баллов на первый заказ</span><span style="background:#6B743F;color:#fff;border-radius:100px;padding:9px 16px;font-size:13px;font-weight:600">Забрать</span><span>×</span></div>
+<div style="height:68px;display:flex;align-items:center;padding:0 16px;font-size:26px;font-weight:500;border-bottom:1px solid #DDD">luxhommè</div>
+<div style="padding:12px 16px;font-size:15px;line-height:24px"><u>Главная</u> / <u>Каталог</u> / <u>Кофемашины</u><br>/ Кофемашина автоматическая зерновая с капучинатором и кофемолкой CremaX</div>
+<div class="photo" style="height:330px">Фото 1 из 1</div>
+<div style="display:flex;padding:8px 0 0 0"><div class="photo" style="width:64px;height:64px;outline:2px solid #2A2A2A">1</div></div>
+<div style="padding:14px 16px 0;font-size:24px;line-height:28px;font-weight:500">Кофемашина автоматическая зерновая с…</div>
+</div>
+<div style="position:absolute;left:0;right:0;bottom:0;height:72px;background:#F7F6F3;border-top:1px solid #DDD;display:flex;align-items:center;justify-content:space-around;font-size:11px"><span>Каталог</span><span>О нас</span><span>Блог</span><span>Покупателям</span><span>Корзина</span></div>
+<div class="num" style="position:absolute;right:6px;top:136px">1</div>
+<div class="num" style="position:absolute;right:6px;top:300px">2</div>
+<div class="num" style="position:absolute;right:6px;bottom:100px">3</div>
+</div>
+<div style="display:flex;flex-direction:column;gap:14px;width:170px;padding-top:6px">
+<div style="font-size:13px;font-weight:600;letter-spacing:1px;color:#C2410C">БЫЛО</div>
+<div style="display:flex;gap:8px;font-size:13px;line-height:18px"><div class="num">1</div><span>Крошки с полным названием — 2 строки, дубль заголовка</span></div>
+<div style="display:flex;gap:8px;font-size:13px;line-height:18px"><div class="num">2</div><span>Одно фото на товар за 27 791 ₽</span></div>
+<div style="display:flex;gap:8px;font-size:13px;line-height:18px"><div class="num">3</div><span>Цены и кнопки на первом экране нет. Ниже: бонусы над ценой, «Сравнить» во всю ширину, «Модель / Заводская модель / Цвет»</span></div>
+<div style="font-size:13px;line-height:18px;color:#5E5E5E;border-top:1px solid #DDD;padding-top:12px">После прокрутки кнопка покупки уезжает и больше не видна</div>
+</div>
+</div>
+
+<div style="display:flex;gap:24px;flex:1">
+<div class="ph">
+<div style="position:absolute;inset:0;display:flex;flex-direction:column">
+<div style="height:52px;display:flex;align-items:center;padding:0 12px;gap:10px">
+<svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg>
+<span style="font-size:15px;flex:1">Кофемашины</span>
+<svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8h14l-3-3M20 16H6l3 3"/></svg>
+<svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-8-5-8-11a4.5 4.5 0 0 1 8-2.5A4.5 4.5 0 0 1 20 9c0 6-8 11-8 11z"/></svg>
+</div>
+<div class="photo" style="height:290px;position:relative">Галерея: 8 фото · свайп
+<span style="position:absolute;left:12px;top:12px;background:#C2410C;color:#fff;border-radius:6px;padding:4px 8px;font-size:12px;font-weight:600">−4%</span>
+<span style="position:absolute;bottom:10px;left:0;right:0;display:flex;justify-content:center;gap:6px"><i style="width:18px;height:6px;border-radius:3px;background:#2A2A2A"></i><i style="width:6px;height:6px;border-radius:3px;background:#999"></i><i style="width:6px;height:6px;border-radius:3px;background:#999"></i><i style="width:6px;height:6px;border-radius:3px;background:#999"></i><i style="width:6px;height:6px;border-radius:3px;background:#999"></i></span>
+</div>
+<div style="padding:12px 16px 0;display:flex;flex-direction:column;gap:8px">
+<div style="font-size:19px;line-height:24px;font-weight:600">Кофемашина CremaX с капучинатором и кофемолкой</div>
+<div style="font-size:13px;color:#5E5E5E">★ [рейтинг] · <u>[N] отзывов с Ozon</u> · В наличии</div>
+<div style="display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px">
+<div class="chip"><b>5 в 1</b>: зёрна, молотый, Nespresso, Dolce Gusto, ESE</div>
+<div class="chip"><b>20 бар</b>, встроенная кофемолка</div>
+<div class="chip"><b>Капучинатор</b> автоматический</div>
+<div class="chip"><b>Бак 2 л</b> — на 10–12 чашек</div>
+</div>
+<div style="display:flex;flex-direction:column;gap:4px;font-size:12px;color:#5E5E5E">
+<span>✓ Гарантия [срок] · Оплата частями и при получении</span>
+<span>✓ Доставка 3 дек., бесплатно в ПВЗ, Москва</span>
+</div>
+</div>
+</div>
+<div style="position:absolute;left:0;right:0;bottom:68px;background:#fff;box-shadow:0 -4px 12px rgba(0,0,0,.08);padding:10px 14px;display:flex;align-items:center;gap:10px">
+<div style="display:flex;flex-direction:column;flex:1"><span style="font-size:20px;font-weight:600">27 791 ₽</span><span style="font-size:12px;color:#5E5E5E"><s>29 095 ₽</s> · +2 780 баллов</span></div>
+<span style="border:1.5px solid #6B743F;color:#6B743F;border-radius:100px;padding:11px 12px;font-size:13px;font-weight:600">В 1 клик</span>
+<span style="background:#6B743F;color:#fff;border-radius:100px;padding:12px 18px;font-size:14px;font-weight:600">В корзину</span>
+</div>
+<div style="position:absolute;left:0;right:0;bottom:0;height:68px;background:#F7F6F3;border-top:1px solid #DDD;display:flex;align-items:center;justify-content:space-around;font-size:11px"><span>Главная</span><span>Каталог</span><span>Поиск</span><span>Профиль</span><span>Корзина</span></div>
+<div class="num ok" style="position:absolute;left:4px;top:14px">1</div>
+<div class="num ok" style="position:absolute;right:6px;top:64px">2</div>
+<div class="num ok" style="position:absolute;right:6px;top:410px">3</div>
+<div class="num ok" style="position:absolute;right:6px;top:560px">4</div>
+<div class="num ok" style="position:absolute;left:4px;bottom:120px">5</div>
+</div>
+<div style="display:flex;flex-direction:column;gap:14px;width:170px;padding-top:6px">
+<div style="font-size:13px;font-weight:600;letter-spacing:1px;color:#6B743F">СТАЛО</div>
+<div style="display:flex;gap:8px;font-size:13px;line-height:18px"><div class="num ok">1</div><span>Крошки → одна ссылка «← Кофемашины»</span></div>
+<div style="display:flex;gap:8px;font-size:13px;line-height:18px"><div class="num ok">2</div><span>Галерея 6–10 фото, бейдж скидки, точки-индикатор</span></div>
+<div style="display:flex;gap:8px;font-size:13px;line-height:18px"><div class="num ok">3</div><span>Рейтинг и наличие под названием, 4 преимущества вместо служебных полей</span></div>
+<div style="display:flex;gap:8px;font-size:13px;line-height:18px"><div class="num ok">4</div><span>Гарантия, оплата, доставка с датой — рядом с ценой</span></div>
+<div style="display:flex;gap:8px;font-size:13px;line-height:18px"><div class="num ok">5</div><span>Закреплённая панель: цена → старая цена → баллы; «В корзину» главная, «В 1 клик» контурная. «Сравнить» — иконка в шапке</span></div>
+</div>
+</div>
+</div>
+</div>
+</div></section><section class="board" id="b3"><h2 class="bt">03 · 13 — Десктоп карточка товара</h2><style>#b3 .br{width:1244px;background:#EFEEEB;border-radius:10px;box-shadow:0 0 0 1px #D5D2CB;overflow:hidden;position:relative}#b3 .num{width:22px;height:22px;border-radius:11px;background:#C2410C;color:#fff;font-size:12px;font-weight:600;display:flex;align-items:center;justify-content:center;flex:none}#b3 .ok{background:#6B743F}#b3 .photo{background:repeating-linear-gradient(45deg,#E1DFDA,#E1DFDA 10px,#DAD7D1 10px,#DAD7D1 20px);display:flex;align-items:center;justify-content:center;font-size:12px;color:#5E5E5E}#b3 .row{display:flex;justify-content:space-between;font-size:13px;padding:9px 0;border-bottom:1px solid #D5D2CB}#b3 .ic{width:22px;height:22px;stroke:#2A2A2A;fill:none;stroke-width:1.6;flex:none}</style><div class="frame">
+<div style="width:1340px;height:1260px;box-sizing:border-box;padding:40px 48px;background:#F7F6F3;font-family:Onest,Arial,sans-serif;color:#2A2A2A;display:flex;flex-direction:column;gap:20px">
+<div style="display:flex;flex-direction:column;gap:6px">
+<div style="font-size:13px;color:#5E5E5E">Пункты 3, 13 · Десктоп 1440, карточка CremaX</div>
+<h1 style="margin:0;font-size:30px;font-weight:600">Карточка на десктопе: аргументы вместо служебных полей</h1>
+</div>
+<div style="font-size:13px;font-weight:600;letter-spacing:1px;color:#C2410C">БЫЛО</div>
+<div class="br" style="height:470px">
+<div style="padding:16px 40px;font-size:12px;color:#5E5E5E"><u>Главная</u> / <u>Каталог</u> / <u>Кофемашины</u> / Кофемашина автоматическая зерновая с капучинатором и кофемолкой CremaX</div>
+<div style="display:flex;gap:24px;padding:0 40px">
+<div class="photo" style="width:56px;height:56px;outline:2px solid #2A2A2A">1</div>
+<div class="photo" style="width:480px;height:390px">Фото 1 из 1</div>
+<div style="flex:1;display:flex;flex-direction:column;gap:10px">
+<div style="font-size:24px;line-height:30px">Кофемашина автоматическая зерновая с капучинатором и кофемолкой CremaX</div>
+<div style="display:flex;justify-content:space-between;font-size:14px;color:#5E5E5E"><span>О товаре</span><span>Больше характеристик ↗</span></div>
+<div><div class="row"><span>Модель</span><span>CremaX</span></div><div class="row"><span>Заводская модель</span><span>301CCB</span></div><div class="row"><span>Тип кофемашины</span><span>автоматическая зерновая</span></div><div class="row"><span>Цвет</span><span>белый</span></div></div>
+<div style="font-size:12px;color:#6B743F">+2 780 ₽ бонусами на счёт</div>
+<div style="display:flex;align-items:baseline;gap:10px"><span style="font-size:28px">27 791 ₽</span><s style="font-size:12px;color:#777">29 095 ₽</s></div>
+<div style="border:1px solid #2A2A2A;border-radius:100px;padding:10px;text-align:center;font-size:13px">⇆ Сравнить</div>
+<div style="display:flex;gap:10px"><span style="flex:1;background:#6B743F;color:#fff;border-radius:6px;padding:12px;text-align:center;font-size:13px">Купить в 1 клик</span><span style="flex:1;background:#6B743F;color:#fff;border-radius:6px;padding:12px;text-align:center;font-size:13px">В корзину</span></div>
+<div style="font-size:13px;color:#5E5E5E">Доставка · Москва · Рассчитываем срок доставки…</div>
+</div>
+</div>
+<div class="num" style="position:absolute;left:600px;top:60px">1</div>
+<div class="num" style="position:absolute;right:16px;top:118px">2</div>
+<div class="num" style="position:absolute;right:16px;top:262px">3</div>
+<div class="num" style="position:absolute;right:16px;top:330px">4</div>
+<div class="num" style="position:absolute;right:16px;top:428px">5</div>
+</div>
+<div style="display:flex;gap:28px;font-size:13px;line-height:18px;flex-wrap:wrap">
+<span style="display:flex;gap:8px"><b class="num">1</b>Одно фото</span>
+<span style="display:flex;gap:8px"><b class="num">2</b>Модель, заводской артикул, цвет — не аргументы</span>
+<span style="display:flex;gap:8px"><b class="num">3</b>Баллы над ценой, скидка не видна</span>
+<span style="display:flex;gap:8px"><b class="num">4</b>«Сравнить» весомее покупки, две кнопки одного веса</span>
+<span style="display:flex;gap:8px"><b class="num">5</b>Срок доставки не назван</span>
+</div>
+
+<div style="font-size:13px;font-weight:600;letter-spacing:1px;color:#6B743F;margin-top:8px">СТАЛО</div>
+<div class="br" style="height:470px">
+<div style="padding:16px 40px;font-size:12px;color:#5E5E5E"><u>Каталог</u> / <u>Кофемашины</u></div>
+<div style="display:flex;gap:24px;padding:0 40px">
+<div style="display:flex;flex-direction:column;gap:8px"><div class="photo" style="width:56px;height:56px;outline:2px solid #2A2A2A">1</div><div class="photo" style="width:56px;height:56px">2</div><div class="photo" style="width:56px;height:56px">3</div><div class="photo" style="width:56px;height:56px">4</div><div class="photo" style="width:56px;height:56px">▶</div></div>
+<div class="photo" style="width:480px;height:390px;position:relative">Галерея 6–10 фото + видео<span style="position:absolute;left:14px;top:14px;background:#C2410C;color:#fff;border-radius:6px;padding:4px 8px;font-size:13px;font-weight:600">−4%</span></div>
+<div style="flex:1;display:flex;flex-direction:column;gap:12px">
+<div style="font-size:26px;line-height:32px;font-weight:500">Кофемашина CremaX с капучинатором и кофемолкой</div>
+<div style="font-size:13px;color:#5E5E5E">★ [рейтинг] · <u>[N] отзывов с Ozon</u> · <span style="color:#3F6B2E">● В наличии</span></div>
+<div style="display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px">
+<div style="background:#fff;border-radius:8px;padding:10px 12px;font-size:13px;line-height:17px"><b>5 в 1</b> — зёрна, молотый, Nespresso, Dolce Gusto, ESE</div>
+<div style="background:#fff;border-radius:8px;padding:10px 12px;font-size:13px;line-height:17px"><b>20 бар</b> и встроенная кофемолка</div>
+<div style="background:#fff;border-radius:8px;padding:10px 12px;font-size:13px;line-height:17px"><b>Автоматический</b> капучинатор</div>
+<div style="background:#fff;border-radius:8px;padding:10px 12px;font-size:13px;line-height:17px"><b>Бак 2 л</b>, все адаптеры в комплекте</div>
+</div>
+<div style="display:flex;align-items:baseline;gap:10px"><span style="font-size:32px;font-weight:600">27 791 ₽</span><s style="font-size:15px;color:#5E5E5E">29 095 ₽</s><span style="font-size:13px;color:#6B743F">+2 780 баллов</span></div>
+<div style="display:flex;gap:10px;align-items:center">
+<span style="flex:2;background:#6B743F;color:#fff;border-radius:100px;padding:14px;text-align:center;font-size:15px;font-weight:600">В корзину</span>
+<span style="flex:1;border:1.5px solid #6B743F;color:#6B743F;border-radius:100px;padding:13px;text-align:center;font-size:14px;font-weight:600">В 1 клик</span>
+<span style="width:46px;height:46px;border-radius:23px;border:1px solid #C9C5BD;display:flex;align-items:center;justify-content:center"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8h14l-3-3M20 16H6l3 3"/></svg></span>
+</div>
+<div style="display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;font-size:12px;line-height:16px;color:#3A3A3A">
+<span>Доставка 3 дек.<br>бесплатно в ПВЗ</span><span>Гарантия [срок]<br>сервис бренда</span><span>Оплата частями<br>и при получении</span>
+</div>
+</div>
+</div>
+<div class="num ok" style="position:absolute;left:30px;top:60px">1</div>
+<div class="num ok" style="position:absolute;right:16px;top:124px">2</div>
+<div class="num ok" style="position:absolute;right:16px;top:290px">3</div>
+<div class="num ok" style="position:absolute;right:16px;top:342px">4</div>
+<div class="num ok" style="position:absolute;right:16px;top:404px">5</div>
+</div>
+<div style="display:flex;gap:28px;font-size:13px;line-height:18px;flex-wrap:wrap">
+<span style="display:flex;gap:8px"><b class="num ok">1</b>Галерея с видео, бейдж скидки</span>
+<span style="display:flex;gap:8px"><b class="num ok">2</b>Рейтинг, наличие, 4 преимущества</span>
+<span style="display:flex;gap:8px"><b class="num ok">3</b>Цена → старая цена → баллы</span>
+<span style="display:flex;gap:8px"><b class="num ok">4</b>«В корзину» главная, «Сравнить» иконкой</span>
+<span style="display:flex;gap:8px"><b class="num ok">5</b>Дата доставки, гарантия, оплата у кнопки</span>
+</div>
+</div>
+</div></section><section class="board" id="b4"><h2 class="bt">04 · 08 — Карточки в каталоге: доставка и отзывы</h2><style>#b4 .num{width:22px;height:22px;border-radius:11px;background:#C2410C;color:#fff;font-size:12px;font-weight:600;display:flex;align-items:center;justify-content:center;flex:none}#b4 .ok{background:#6B743F}#b4 .photo{background:repeating-linear-gradient(45deg,#D8D5CF,#D8D5CF 10px,#D2CFC8 10px,#D2CFC8 20px);display:flex;align-items:center;justify-content:center;font-size:12px;color:#5E5E5E;border-radius:4px}#b4 .card{width:270px;background:#E1DFDA;border-radius:6px;padding:12px;box-sizing:border-box;display:flex;flex-direction:column;gap:8px;position:relative}</style><div class="frame">
+<div style="width:1340px;height:1060px;box-sizing:border-box;padding:40px 48px;background:#F7F6F3;font-family:Onest,Arial,sans-serif;color:#2A2A2A;display:flex;flex-direction:column;gap:24px">
+<div style="display:flex;flex-direction:column;gap:6px">
+<div style="font-size:13px;color:#5E5E5E">Пункты 4, 8 · Каталог и витрины, карточка товара в сетке</div>
+<h1 style="margin:0;font-size:30px;font-weight:600">Карточка в сетке: свой срок доставки и честные отзывы</h1>
+</div>
+<div style="display:flex;gap:64px">
+<div style="display:flex;flex-direction:column;gap:14px">
+<div style="font-size:13px;font-weight:600;letter-spacing:1px;color:#C2410C">БЫЛО</div>
+<div style="display:flex;gap:16px;align-items:flex-start">
+<div class="card">
+<div class="photo" style="height:210px">Паровая швабра SC-100 Max</div>
+<span style="font-size:11px;border:1px solid #999;border-radius:100px;padding:3px 9px;align-self:flex-start">Чистота</span>
+<div style="font-size:14px;line-height:18px">Паровая швабра Luxhommè SC-100 Max</div>
+<div style="font-size:12px">★ 4,9 · 50 отзывов</div>
+<div style="font-size:12px;line-height:17px;color:#444">Мощность, Вт: 1500<br>Время нагрева, с: 30<br>Объём резервуара для воды, мл: 360</div>
+<s style="font-size:12px;color:#888">7 990 ₽</s>
+<div style="font-size:22px">7 218 ₽</div>
+<div style="font-size:12px;color:#6B743F">+722 ₽ бонусами на счёт</div>
+<div style="background:#6B743F;color:#fff;border-radius:100px;padding:11px;text-align:center;font-size:13px">В корзину</div>
+<div style="background:#DDD7C1;border-radius:6px;padding:8px 10px;font-size:12px;line-height:16px">Узнаём срок доставки Ozon<br>Ozon</div>
+<div class="num" style="position:absolute;right:-10px;top:300px">1</div>
+<div class="num" style="position:absolute;right:-10px;bottom:20px">2</div>
+</div>
+<div class="card">
+<div class="photo" style="height:210px">Кофемашина CremaX</div>
+<span style="font-size:11px;border:1px solid #999;border-radius:100px;padding:3px 9px;align-self:flex-start">Кухня</span>
+<div style="font-size:14px;line-height:18px">Кофемашина автоматическая зерновая с капучинатором и кофемолкой CremaX</div>
+<div style="font-size:12px">Пока нет отзывов</div>
+<div style="font-size:12px;line-height:17px;color:#444">Давление помпы, бар: 20<br>Объём резервуара для воды, л: 2</div>
+<s style="font-size:12px;color:#888">29 095 ₽</s>
+<div style="font-size:22px">27 791 ₽</div>
+<div style="font-size:12px;color:#6B743F">+2 780 ₽ бонусами на счёт</div>
+<div style="background:#6B743F;color:#fff;border-radius:100px;padding:11px;text-align:center;font-size:13px">В корзину</div>
+<div style="background:#DDD7C1;border-radius:6px;padding:8px 10px;font-size:12px;line-height:16px">Ozon · 3 декабря<br>В ПВЗ</div>
+<div class="num" style="position:absolute;right:-10px;top:330px">3</div>
+<div class="num" style="position:absolute;right:-10px;top:440px">4</div>
+</div>
+</div>
+<div style="display:flex;flex-direction:column;gap:8px;width:560px;font-size:13px;line-height:18px">
+<span style="display:flex;gap:8px"><b class="num">1</b>Одинаковое «4,9 · 50 отзывов» у четырёх товаров — похоже на заглушку</span>
+<span style="display:flex;gap:8px"><b class="num">2</b>«Узнаём срок доставки Ozon» висит; покупатель не понимает, при чём тут Ozon</span>
+<span style="display:flex;gap:8px"><b class="num">3</b>Название в 4 строки, 3 строки характеристик — карточки разной высоты</span>
+<span style="display:flex;gap:8px"><b class="num">4</b>Старая цена 12 px, размера скидки нет</span>
+</div>
+</div>
+
+<div style="display:flex;flex-direction:column;gap:14px">
+<div style="font-size:13px;font-weight:600;letter-spacing:1px;color:#6B743F">СТАЛО</div>
+<div style="display:flex;gap:16px;align-items:flex-start">
+<div class="card">
+<div class="photo" style="height:210px;position:relative">Паровая швабра SC-100 Max<span style="position:absolute;left:8px;top:8px;background:#C2410C;color:#fff;border-radius:6px;padding:3px 7px;font-size:12px;font-weight:600">−10%</span></div>
+<div style="font-size:15px;line-height:20px;font-weight:500;height:40px;overflow:hidden">Паровая швабра SC-100 Max</div>
+<div style="font-size:12px;color:#3A3A3A">★ [рейтинг] · [N] отзывов</div>
+<div style="display:flex;align-items:baseline;gap:8px"><span style="font-size:22px;font-weight:600">7 218 ₽</span><s style="font-size:14px;color:#5E5E5E">7 990 ₽</s></div>
+<div style="font-size:12px;color:#5E5E5E">+722 балла · Доставка 3 дек., бесплатно в ПВЗ</div>
+<div style="background:#6B743F;color:#fff;border-radius:100px;padding:11px;text-align:center;font-size:13px;font-weight:600">В корзину</div>
+<div class="num ok" style="position:absolute;right:-10px;top:236px">1</div>
+<div class="num ok" style="position:absolute;right:-10px;top:330px">2</div>
+</div>
+<div class="card">
+<div class="photo" style="height:210px;position:relative">Кофемашина CremaX<span style="position:absolute;left:8px;top:8px;background:#C2410C;color:#fff;border-radius:6px;padding:3px 7px;font-size:12px;font-weight:600">−4%</span></div>
+<div style="font-size:15px;line-height:20px;font-weight:500;height:40px;overflow:hidden">Кофемашина CremaX с капучинатором</div>
+<div style="font-size:12px;color:#3A3A3A">Новинка · отзывов пока нет</div>
+<div style="display:flex;align-items:baseline;gap:8px"><span style="font-size:22px;font-weight:600">27 791 ₽</span><s style="font-size:14px;color:#5E5E5E">29 095 ₽</s></div>
+<div style="font-size:12px;color:#5E5E5E">+2 780 баллов · Доставка 3 дек., бесплатно в ПВЗ</div>
+<div style="background:#6B743F;color:#fff;border-radius:100px;padding:11px;text-align:center;font-size:13px;font-weight:600">В корзину</div>
+<div class="num ok" style="position:absolute;right:-10px;top:270px">3</div>
+</div>
+</div>
+<div style="display:flex;flex-direction:column;gap:8px;width:560px;font-size:13px;line-height:18px">
+<span style="display:flex;gap:8px"><b class="num ok">1</b>Реальный рейтинг и число отзывов; название максимум в 2 строки</span>
+<span style="display:flex;gap:8px"><b class="num ok">2</b>Одна строка: баллы + своя дата доставки. Не посчиталась — строку скрываем</span>
+<span style="display:flex;gap:8px"><b class="num ok">3</b>Без отзывов — одна формулировка везде: «Новинка · отзывов пока нет». Никаких «0.0 / 5»</span>
+<span style="color:#5E5E5E">Характеристики уходят в карточку товара — все карточки в ряду одной высоты</span>
+</div>
+</div>
+</div>
+</div>
+</div></section><section class="board" id="b5"><h2 class="bt">06 — Корзина</h2><style>#b5 .num{width:22px;height:22px;border-radius:11px;background:#C2410C;color:#fff;font-size:12px;font-weight:600;display:flex;align-items:center;justify-content:center;flex:none}#b5 .ok{background:#6B743F}#b5 .side{width:360px;background:#fff;border-radius:8px;padding:20px;box-sizing:border-box;display:flex;flex-direction:column;gap:14px;position:relative;font-size:13px;line-height:18px}#b5 .fold{position:absolute;left:-30px;right:-30px;border-top:2px dashed #C2410C}#b5 .fold span{position:absolute;right:0;top:-22px;font-size:11px;color:#C2410C;background:#F7F6F3;padding:0 6px}#b5 .ln{display:flex;justify-content:space-between}</style><div class="frame">
+<div style="width:1340px;height:1180px;box-sizing:border-box;padding:40px 48px;background:#F7F6F3;font-family:Onest,Arial,sans-serif;color:#2A2A2A;display:flex;flex-direction:column;gap:24px">
+<div style="display:flex;flex-direction:column;gap:6px">
+<div style="font-size:13px;color:#5E5E5E">Пункт 6 · Корзина, десктоп 1440×900, правая колонка</div>
+<h1 style="margin:0;font-size:30px;font-weight:600">Корзина: «Оформить заказ» на первом экране</h1>
+</div>
+<div style="display:flex;gap:60px;padding-left:30px">
+<div style="display:flex;gap:28px">
+<div style="display:flex;flex-direction:column;gap:12px">
+<div style="font-size:13px;font-weight:600;letter-spacing:1px;color:#C2410C">БЫЛО</div>
+<div class="side">
+<div style="font-size:18px">Сумма заказа</div>
+<div style="background:#D9E4B5;border-radius:10px;padding:18px;display:flex;flex-direction:column;gap:10px">
+<div style="font-size:22px;line-height:27px;font-weight:600">Спишите 500 баллов с этого заказа</div>
+<div>1 балл = 1 ₽ · регистрация займёт минуту</div>
+<div style="background:#6B743F;color:#fff;border-radius:100px;padding:12px;text-align:center;font-weight:600">Зарегистрироваться и списать</div>
+<div style="font-size:11px;line-height:15px;color:#4A4A4A">По доступному балансу. Общая скидка с акциями и промокодами — до 30% стоимости товаров.</div>
+</div>
+<div class="ln" style="border-bottom:1px solid #E5E2DC;padding-bottom:10px"><span>Есть промокод?</span><span>+</span></div>
+<div><b>Ваши бонусы</b><br>Получите +2 780 бонусов за этот заказ<br><span style="font-size:11px;color:#5E5E5E">Предварительно по текущему уровню клуба. <u>Условия начисления</u></span></div>
+<div style="background:#F1EEE6;border-radius:8px;padding:10px">Этот заказ участвует в розыгрыше · <u>Правила акции</u></div>
+<div class="ln"><span>Стоимость товаров</span><span>27 791 ₽</span></div>
+<div class="ln"><span>Доставка</span><span style="text-align:right">ПВЗ — от 0 ₽<br><span style="color:#5E5E5E">Срок уточним при оформлении</span></span></div>
+<div class="ln" style="font-size:20px;font-weight:600"><span>Итог</span><span>27 791 ₽</span></div>
+<div style="background:#6B743F;color:#fff;border-radius:100px;padding:13px;text-align:center;font-weight:600">Оформить заказ</div>
+<div style="border:1px solid #2A2A2A;border-radius:100px;padding:12px;text-align:center">Оформить через Яндекс</div>
+<div class="fold" style="top:300px"><span>край экрана 900 px</span></div>
+<div class="num" style="position:absolute;left:-34px;top:70px">1</div>
+<div class="num" style="position:absolute;left:-34px;top:520px">2</div>
+<div class="num" style="position:absolute;left:-34px;top:620px">3</div>
+<div class="num" style="position:absolute;left:-34px;top:700px">4</div>
+</div>
+</div>
+<div style="display:flex;flex-direction:column;gap:12px;width:170px;padding-top:30px;font-size:13px;line-height:18px">
+<span style="display:flex;gap:8px"><b class="num">1</b>Верх колонки — продажа регистрации, а не заказ</span>
+<span style="display:flex;gap:8px"><b class="num">2</b>Доставка «от 0 ₽, срок уточним» — неизвестность перед оплатой</span>
+<span style="display:flex;gap:8px"><b class="num">3</b>Кнопка заказа — ниже края экрана</span>
+<span style="display:flex;gap:8px"><b class="num">4</b>Чем Яндекс лучше — не сказано</span>
+</div>
+</div>
+
+<div style="display:flex;gap:28px">
+<div style="display:flex;flex-direction:column;gap:12px">
+<div style="font-size:13px;font-weight:600;letter-spacing:1px;color:#6B743F">СТАЛО</div>
+<div class="side">
+<div style="font-size:18px">Сумма заказа</div>
+<div class="ln"><span>Товары, 1 шт.</span><span>27 791 ₽</span></div>
+<div class="ln"><span>Доставка в ПВЗ, Москва · <u>изменить</u></span><span style="text-align:right">Бесплатно<br><span style="color:#5E5E5E">3 декабря</span></span></div>
+<div class="ln" style="font-size:22px;font-weight:600;border-top:1px solid #E5E2DC;padding-top:12px"><span>Итого</span><span>27 791 ₽</span></div>
+<div style="color:#6B743F">+2 780 баллов за заказ · участвует в розыгрыше</div>
+<div style="background:#6B743F;color:#fff;border-radius:100px;padding:14px;text-align:center;font-weight:600;font-size:15px">Оформить заказ</div>
+<div style="border:1px solid #2A2A2A;border-radius:100px;padding:10px;text-align:center;line-height:16px">Яндекс Пэй<br><span style="font-size:11px;color:#5E5E5E">без заполнения формы · Сплит частями</span></div>
+<div style="background:#F1EEE6;border-radius:8px;padding:10px 12px;display:flex;justify-content:space-between"><span>Войдите и спишите 500 баллов</span><span>→</span></div>
+<div class="ln" style="border-top:1px solid #E5E2DC;padding-top:10px"><span>Промокод</span><span>+</span></div>
+<div class="fold" style="top:440px"><span>край экрана 900 px</span></div>
+<div class="num ok" style="position:absolute;left:-34px;top:100px">1</div>
+<div class="num ok" style="position:absolute;left:-34px;top:250px">2</div>
+<div class="num ok" style="position:absolute;left:-34px;top:300px">3</div>
+<div class="num ok" style="position:absolute;left:-34px;top:360px">4</div>
+</div>
+</div>
+<div style="display:flex;flex-direction:column;gap:12px;width:170px;padding-top:30px;font-size:13px;line-height:18px">
+<span style="display:flex;gap:8px"><b class="num ok">1</b>Сначала цифры: товары, доставка с датой, итог</span>
+<span style="display:flex;gap:8px"><b class="num ok">2</b>«Оформить заказ» — главная кнопка, на первом экране</span>
+<span style="display:flex;gap:8px"><b class="num ok">3</b>У Яндекса подписана выгода</span>
+<span style="display:flex;gap:8px"><b class="num ok">4</b>Баллы и промокод — компактные строки под кнопкой</span>
+<span style="color:#5E5E5E">Подписи «ВАШ ВЫБОР / ТОВАР / ИТОГО» над списком товаров убираем</span>
+</div>
+</div>
+</div>
+</div>
+</div></section><section class="board" id="b6"><h2 class="bt">09 · 12 — Каталог на мобильном и поиск в шапке</h2><style>#b6 .ph{width:375px;height:760px;position:relative;overflow:hidden;background:#EFEEEB;border-radius:28px;box-shadow:0 0 0 8px #2A2A2A;flex:none}#b6 .num{width:22px;height:22px;border-radius:11px;background:#C2410C;color:#fff;font-size:12px;font-weight:600;display:flex;align-items:center;justify-content:center;flex:none}#b6 .ok{background:#6B743F}#b6 .ic{width:22px;height:22px;stroke:#2A2A2A;fill:none;stroke-width:1.6;flex:none}#b6 .photo{background:repeating-linear-gradient(45deg,#D8D5CF,#D8D5CF 10px,#D2CFC8 10px,#D2CFC8 20px);display:flex;align-items:center;justify-content:center;font-size:11px;color:#5E5E5E;border-radius:4px}#b6 .sel{height:46px;border-radius:8px;background:#fff;border:1px solid #CFCBC3;display:flex;align-items:center;justify-content:space-between;padding:0 14px;font-size:15px}#b6 .chip{border-radius:100px;padding:9px 14px;font-size:13px;white-space:nowrap;background:#fff}</style><div class="frame">
+<div style="width:1340px;height:1260px;box-sizing:border-box;padding:40px 48px;background:#F7F6F3;font-family:Onest,Arial,sans-serif;color:#2A2A2A;display:flex;flex-direction:column;gap:28px">
+<div style="display:flex;flex-direction:column;gap:6px">
+<div style="font-size:13px;color:#5E5E5E">Пункты 9, 12 · Каталог на мобильном, шапка на десктопе</div>
+<h1 style="margin:0;font-size:30px;font-weight:600">Каталог: товары на первом экране, поиск всегда под рукой</h1>
+</div>
+<div style="display:flex;gap:56px">
+<div style="display:flex;gap:24px">
+<div class="ph">
+<div style="position:absolute;inset:0;display:flex;flex-direction:column">
+<div style="background:#DDD7C1;height:56px;display:flex;align-items:center;padding:0 14px;font-size:14px">Дарим 500 баллов на первый заказ</div>
+<div style="height:68px;display:flex;align-items:center;padding:0 16px;font-size:26px;font-weight:500;border-bottom:1px solid #DDD">luxhommè</div>
+<div style="padding:14px 16px 0;display:flex;flex-direction:column;gap:14px">
+<div style="font-size:13px">Главная / <b>Каталог</b></div>
+<div style="font-size:30px;border-bottom:1px solid #BDB9B1;padding-bottom:12px">Каталог товаров</div>
+<div style="display:flex;flex-wrap:wrap;gap:10px 14px;font-size:15px"><u>Аэрогрили</u><u>Кофемашины</u><u>Моющие пылесосы</u><u>Паровые швабры</u></div>
+<div class="sel" style="justify-content:center">Все товары ⌄</div>
+<div class="sel" style="background:#E1DFDA;border:none;color:#777">⌕ Введите название или артикул товар</div>
+<div style="font-size:14px">Тип техники</div>
+<div class="sel">Все типы <span>⌄</span></div>
+<div style="font-size:14px">Сортировка</div>
+<div class="sel">По популярности <span>⌄</span></div>
+</div>
+</div>
+<div style="position:absolute;left:0;right:0;bottom:0;height:72px;background:#F7F6F3;border-top:1px solid #DDD;display:flex;align-items:center;justify-content:space-around;font-size:11px"><span>Каталог</span><span>О нас</span><span>Блог</span><span>Покупателям</span><span>Корзина</span></div>
+<div class="num" style="position:absolute;right:6px;top:262px">1</div>
+<div class="num" style="position:absolute;right:6px;top:318px">2</div>
+<div class="num" style="position:absolute;right:6px;top:376px">3</div>
+<div class="num" style="position:absolute;right:6px;top:540px">4</div>
+</div>
+<div style="display:flex;flex-direction:column;gap:14px;width:170px;padding-top:6px;font-size:13px;line-height:18px">
+<div style="font-weight:600;letter-spacing:1px;color:#C2410C">БЫЛО</div>
+<span style="display:flex;gap:8px"><b class="num">1</b>Теги: только 4 типа из 8</span>
+<span style="display:flex;gap:8px"><b class="num">2</b>Серии «Забота / Кухня / Чистота» — третий фильтр</span>
+<span style="display:flex;gap:8px"><b class="num">3</b>Поиск только здесь, плейсхолдер обрезан</span>
+<span style="display:flex;gap:8px"><b class="num">4</b>Два селекта столбиком</span>
+<span style="color:#5E5E5E;border-top:1px solid #DDD;padding-top:12px">Ни одного товара на первом экране. После 6 позиций — «Показать ещё», хотя товаров всего 19</span>
+</div>
+</div>
+
+<div style="display:flex;gap:24px">
+<div class="ph">
+<div style="position:absolute;inset:0;display:flex;flex-direction:column">
+<div style="height:60px;display:flex;align-items:center;gap:10px;padding:0 12px">
+<span style="font-size:20px;font-weight:500">luxhommè</span>
+<div style="flex:1;height:38px;border-radius:19px;background:#fff;display:flex;align-items:center;gap:6px;padding:0 12px;font-size:13px;color:#5E5E5E"><svg class="ic" style="width:18px;height:18px;stroke:#5E5E5E" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6"/><path d="M16 16l4 4"/></svg>Поиск</div>
+</div>
+<div style="padding:4px 16px 0;display:flex;align-items:baseline;gap:8px"><span style="font-size:24px;font-weight:600">Каталог</span><span style="font-size:14px;color:#5E5E5E">19 товаров</span></div>
+<div style="display:flex;gap:8px;padding:12px 16px 0;overflow:hidden">
+<span class="chip" style="background:#2A2A2A;color:#fff">Все</span><span class="chip">Кофемашины</span><span class="chip">Пылесосы</span><span class="chip">Аэрогрили</span><span class="chip">Швабры</span>
+</div>
+<div style="display:flex;gap:8px;padding:10px 16px 0">
+<span style="flex:1;height:38px;border-radius:8px;border:1px solid #CFCBC3;display:flex;align-items:center;justify-content:center;font-size:13px">⇅ По популярности</span>
+<span style="flex:1;height:38px;border-radius:8px;border:1px solid #CFCBC3;display:flex;align-items:center;justify-content:center;font-size:13px">Фильтры</span>
+</div>
+<div style="display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;padding:14px 16px 0">
+<div style="background:#E1DFDA;border-radius:6px;padding:8px;display:flex;flex-direction:column;gap:6px"><div class="photo" style="height:140px">AirChef</div><div style="font-size:13px;line-height:17px">Аэрогриль AirChef 5,5 л</div><div style="font-size:17px;font-weight:600">5 036 ₽ <s style="font-size:12px;font-weight:400;color:#5E5E5E">5 990</s></div><div style="background:#6B743F;color:#fff;border-radius:100px;padding:8px;text-align:center;font-size:12px">В корзину</div></div>
+<div style="background:#E1DFDA;border-radius:6px;padding:8px;display:flex;flex-direction:column;gap:6px"><div class="photo" style="height:140px">SC-100 Max</div><div style="font-size:13px;line-height:17px">Паровая швабра SC-100 Max</div><div style="font-size:17px;font-weight:600">7 218 ₽ <s style="font-size:12px;font-weight:400;color:#5E5E5E">7 990</s></div><div style="background:#6B743F;color:#fff;border-radius:100px;padding:8px;text-align:center;font-size:12px">В корзину</div></div>
+<div style="background:#E1DFDA;border-radius:6px;height:120px"></div>
+<div style="background:#E1DFDA;border-radius:6px;height:120px"></div>
+</div>
+</div>
+<div style="position:absolute;left:0;right:0;bottom:0;height:68px;background:#F7F6F3;border-top:1px solid #DDD;display:flex;align-items:center;justify-content:space-around;font-size:11px"><span>Главная</span><span style="color:#6B743F;font-weight:600">Каталог</span><span>Поиск</span><span>Профиль</span><span>Корзина</span></div>
+<div class="num ok" style="position:absolute;right:6px;top:18px">1</div>
+<div class="num ok" style="position:absolute;right:6px;top:116px">2</div>
+<div class="num ok" style="position:absolute;right:6px;top:166px">3</div>
+<div class="num ok" style="position:absolute;right:6px;top:230px">4</div>
+</div>
+<div style="display:flex;flex-direction:column;gap:14px;width:170px;padding-top:6px;font-size:13px;line-height:18px">
+<div style="font-weight:600;letter-spacing:1px;color:#6B743F">СТАЛО</div>
+<span style="display:flex;gap:8px"><b class="num ok">1</b>Поиск в шапке на всех страницах</span>
+<span style="display:flex;gap:8px"><b class="num ok">2</b>Один ряд чипсов: все 8 типов, листается вбок</span>
+<span style="display:flex;gap:8px"><b class="num ok">3</b>Сортировка и фильтры — одна строка</span>
+<span style="display:flex;gap:8px"><b class="num ok">4</b>Товары видны сразу</span>
+<span style="color:#5E5E5E;border-top:1px solid #DDD;padding-top:12px">Все 19 позиций одной лентой, без «Показать ещё»</span>
+</div>
+</div>
+</div>
+
+<div style="display:flex;gap:40px">
+<div style="flex:1;display:flex;flex-direction:column;gap:10px">
+<div style="font-size:13px;font-weight:600;letter-spacing:1px;color:#C2410C">БЫЛО · ШАПКА ДЕСКТОП</div>
+<div style="height:64px;background:#fff;border-radius:8px;display:flex;align-items:center;padding:0 20px;gap:22px;font-size:13px">
+<span style="font-size:20px;font-weight:500">luxhommè</span><span style="flex:1"></span><span>Каталог ⌄</span><span>О нас</span><span>Блог</span><span>Покупателям ⌄</span><span style="flex:1"></span><span>Москва</span><span>⇆ 0</span><span>◯</span><span>Корзина</span>
+</div>
+</div>
+<div style="flex:1;display:flex;flex-direction:column;gap:10px">
+<div style="font-size:13px;font-weight:600;letter-spacing:1px;color:#6B743F">СТАЛО · ШАПКА ДЕСКТОП</div>
+<div style="height:64px;background:#fff;border-radius:8px;display:flex;align-items:center;padding:0 20px;gap:18px;font-size:13px">
+<span style="font-size:20px;font-weight:500">luxhommè</span><span style="background:#6B743F;color:#fff;border-radius:100px;padding:8px 14px">Каталог</span>
+<div style="flex:1;height:38px;border-radius:19px;background:#EFEEEB;display:flex;align-items:center;padding:0 14px;color:#5E5E5E">⌕ Кофемашина, пылесос, артикул…</div>
+<span>Москва</span><span>Профиль</span><span>Корзина</span>
+</div>
+</div>
+</div>
+</div>
+</div></section><section class="board" id="b7"><h2 class="bt">10 — Главная: hero и категории</h2><style>#b7 .br{width:1244px;background:#EFEEEB;border-radius:10px;box-shadow:0 0 0 1px #D5D2CB;overflow:hidden;position:relative}#b7 .num{width:22px;height:22px;border-radius:11px;background:#C2410C;color:#fff;font-size:12px;font-weight:600;display:flex;align-items:center;justify-content:center;flex:none}#b7 .ok{background:#6B743F}#b7 .cat{flex:1;background:#fff;border-radius:10px;padding:12px 8px;display:flex;flex-direction:column;align-items:center;gap:8px;font-size:13px;text-align:center}#b7 .cat i{width:56px;height:56px;border-radius:28px;background:#E1DFDA;display:block}</style><div class="frame">
+<div style="width:1340px;height:1580px;box-sizing:border-box;padding:40px 48px;background:#F7F6F3;font-family:Onest,Arial,sans-serif;color:#2A2A2A;display:flex;flex-direction:column;gap:18px">
+<div style="display:flex;flex-direction:column;gap:6px">
+<div style="font-size:13px;color:#5E5E5E">Пункт 10 · Главная, десктоп 1440, первый экран</div>
+<h1 style="margin:0;font-size:30px;font-weight:600">Hero: выгода живым текстом и короткий путь к категориям</h1>
+</div>
+<div style="font-size:13px;font-weight:600;letter-spacing:1px;color:#C2410C">БЫЛО</div>
+<div class="br" style="height:500px">
+<div style="height:40px;background:#DDD7C1;display:flex;align-items:center;justify-content:center;gap:12px;font-size:13px">Дарим 500 баллов на первый заказ <span style="background:#6B743F;color:#fff;border-radius:100px;padding:5px 12px">Забрать</span></div>
+<div style="height:50px;background:#B9B6AF;display:flex;align-items:center;padding:0 40px;gap:24px;font-size:12px;color:#fff"><span style="font-size:18px;font-weight:500;flex:1">luxhommè</span><span>Каталог</span><span>О нас</span><span>Блог</span><span>Покупателям</span><span style="flex:1"></span><span>⇆ ◯ Корзина</span></div>
+<div style="height:300px;background:#1B2340;position:relative">
+<div style="position:absolute;left:60px;top:60px;background:#0E1328;border-radius:16px;padding:22px 28px;color:#F3EBD8;font-size:44px;line-height:48px;font-weight:600">Исполняйте<br>желания<br><span style="font-size:28px;font-weight:400">распродарки</span></div>
+<div style="position:absolute;right:120px;top:50px;width:420px;height:200px;border:1px dashed #4A5482;border-radius:8px;color:#9AA3C7;font-size:12px;display:flex;align-items:center;justify-content:center">техника в снегу — вся картинка, включая текст слева</div>
+</div>
+<div style="display:flex;align-items:center;padding:16px 40px;gap:12px">
+<span style="width:34px;height:34px;border-radius:17px;background:#DDD7C1;display:flex;align-items:center;justify-content:center">‹</span>
+<span style="flex:1;display:flex;justify-content:center;gap:16px;font-size:18px;color:#6B743F">● <span style="color:#BDB9B1">● ● ● ● ●</span></span>
+<span style="background:#6B743F;color:#fff;border-radius:100px;padding:10px 20px;font-size:13px">В каталог</span>
+<span style="width:34px;height:34px;border-radius:17px;background:#DDD7C1;display:flex;align-items:center;justify-content:center">›</span>
+</div>
+<div style="padding:0 40px;font-size:22px">Почему покупать у Luxhommè</div>
+<div class="num" style="position:absolute;left:12px;top:150px">1</div>
+<div class="num" style="position:absolute;right:16px;top:330px">2</div>
+<div class="num" style="position:absolute;left:12px;top:414px">3</div>
+<div class="num" style="position:absolute;left:12px;top:466px">4</div>
+</div>
+<div style="display:flex;gap:28px;font-size:13px;line-height:18px;flex-wrap:wrap">
+<span style="display:flex;gap:8px"><b class="num">1</b>Текст в картинке; настоящий H1 скрыт шрифтом 1 px</span>
+<span style="display:flex;gap:8px"><b class="num">2</b>Не видно ни размера скидки, ни сроков, ни розыгрыша</span>
+<span style="display:flex;gap:8px"><b class="num">3</b>6 слайдов, кнопка «В каталог» без конкретики</span>
+<span style="display:flex;gap:8px"><b class="num">4</b>Дальше — три большие карточки преимуществ, категорий нет</span>
+</div>
+
+<div style="font-size:13px;font-weight:600;letter-spacing:1px;color:#6B743F;margin-top:6px">СТАЛО</div>
+<div class="br" style="height:500px">
+<div style="height:34px;background:#DDD7C1;display:flex;align-items:center;justify-content:center;font-size:13px">+500 ₽ на первый заказ · <u style="margin-left:6px">Забрать</u></div>
+<div style="height:56px;background:#fff;display:flex;align-items:center;padding:0 40px;gap:18px;font-size:13px"><span style="font-size:18px;font-weight:500">luxhommè</span><span style="background:#6B743F;color:#fff;border-radius:100px;padding:7px 14px">Каталог</span><span style="flex:1;height:34px;border-radius:17px;background:#EFEEEB;display:flex;align-items:center;padding:0 14px;color:#5E5E5E">⌕ Поиск</span><span>Москва</span><span>Профиль</span><span>Корзина</span></div>
+<div style="height:250px;background:#1B2340;position:relative;color:#F3EBD8">
+<div style="position:absolute;left:60px;top:36px;width:520px;display:flex;flex-direction:column;gap:12px">
+<div style="font-size:12px;letter-spacing:1.5px;opacity:.8">РАСПРОДАРКИ · 9 НОЯБРЯ — 14 ДЕКАБРЯ</div>
+<h2 style="margin:0;font-size:40px;line-height:44px;font-weight:600">Скидки до 30% на технику для дома</h2>
+<div style="font-size:15px;opacity:.85">Каждая покупка — участие в розыгрыше сертификата на 100 000 ₽</div>
+<div style="display:flex;gap:10px"><span style="background:#F3EBD8;color:#1B2340;border-radius:100px;padding:11px 20px;font-size:14px;font-weight:600">Смотреть скидки</span><span style="border:1px solid #F3EBD8;border-radius:100px;padding:10px 18px;font-size:14px">Правила розыгрыша</span></div>
+</div>
+<div style="position:absolute;right:120px;top:30px;width:420px;height:190px;border:1px dashed #4A5482;border-radius:8px;color:#9AA3C7;font-size:12px;display:flex;align-items:center;justify-content:center">фото техники — без текста</div>
+<div style="position:absolute;bottom:14px;left:0;right:0;display:flex;justify-content:center;gap:8px"><i style="width:22px;height:6px;border-radius:3px;background:#F3EBD8"></i><i style="width:6px;height:6px;border-radius:3px;background:#6A7299"></i><i style="width:6px;height:6px;border-radius:3px;background:#6A7299"></i></div>
+</div>
+<div style="display:flex;gap:10px;padding:16px 40px 0">
+<div class="cat"><i></i>Кофемашины</div><div class="cat"><i></i>Аэрогрили</div><div class="cat"><i></i>Сухие пылесосы</div><div class="cat"><i></i>Моющие пылесосы</div><div class="cat"><i></i>Паровые швабры</div><div class="cat"><i></i>Виброплатформы</div><div class="cat"><i></i>Мойщики окон</div>
+</div>
+<div class="num ok" style="position:absolute;left:12px;top:130px">1</div>
+<div class="num ok" style="position:absolute;left:12px;top:270px">2</div>
+<div class="num ok" style="position:absolute;right:16px;top:318px">3</div>
+<div class="num ok" style="position:absolute;left:12px;top:380px">4</div>
+</div>
+<div style="display:flex;gap:28px;font-size:13px;line-height:18px;flex-wrap:wrap">
+<span style="display:flex;gap:8px"><b class="num ok">1</b>Заголовок — живой текст и H1, дата акции</span>
+<span style="display:flex;gap:8px"><b class="num ok">2</b>Конкретная кнопка и розыгрыш прямо в hero</span>
+<span style="display:flex;gap:8px"><b class="num ok">3</b>3 слайда вместо 6</span>
+<span style="display:flex;gap:8px"><b class="num ok">4</b>Ряд из 7 категорий на первом экране</span>
+</div>
+</div>
+</div></section><section class="board" id="b8"><h2 class="bt">11 · 14 — Карточка ниже первого экрана</h2><style>#b8 .num{width:22px;height:22px;border-radius:11px;background:#C2410C;color:#fff;font-size:12px;font-weight:600;display:flex;align-items:center;justify-content:center;flex:none}#b8 .ok{background:#6B743F}#b8 .col{width:560px;background:#EFEEEB;border-radius:10px;box-shadow:0 0 0 1px #D5D2CB;padding:24px;box-sizing:border-box;display:flex;flex-direction:column;gap:14px;position:relative}#b8 .h{font-size:22px;font-weight:500;margin-top:6px}#b8 .vid{flex:1;height:84px;border-radius:6px;background:#2F2F2F;color:#fff;font-size:12px;padding:8px;box-sizing:border-box;display:flex;flex-direction:column;justify-content:flex-end}#b8 .pc{flex:1;background:#E1DFDA;border-radius:6px;padding:8px;display:flex;flex-direction:column;gap:6px;font-size:12px;line-height:16px}#b8 .pc i{display:block;height:80px;border-radius:4px;background:repeating-linear-gradient(45deg,#D8D5CF,#D8D5CF 8px,#D2CFC8 8px,#D2CFC8 16px)}#b8 .q{display:flex;justify-content:space-between;font-size:14px;padding:11px 0;border-bottom:1px solid #D5D2CB}</style><div class="frame">
+<div style="width:1340px;height:1280px;box-sizing:border-box;padding:40px 48px;background:#F7F6F3;font-family:Onest,Arial,sans-serif;color:#2A2A2A;display:flex;flex-direction:column;gap:24px">
+<div style="display:flex;flex-direction:column;gap:6px">
+<div style="font-size:13px;color:#5E5E5E">Пункты 11, 14 · Карточка CremaX, ниже первого экрана</div>
+<h1 style="margin:0;font-size:30px;font-weight:600">Ниже первого экрана: каждый блок отвечает на вопрос покупателя</h1>
+</div>
+<div style="display:flex;gap:60px;padding-left:20px">
+<div style="display:flex;flex-direction:column;gap:10px">
+<div style="font-size:13px;font-weight:600;letter-spacing:1px;color:#C2410C">БЫЛО</div>
+<div class="col">
+<div class="h" style="margin-top:0">Видео</div>
+<div style="display:flex;gap:8px"><div class="vid">▶ Смотреть обзор</div><div class="vid">▶ Смотреть обзор</div><div class="vid">▶ Смотреть обзор</div><div class="vid">▶ Смотреть обзор</div></div>
+<div class="h">Инструкция</div>
+<div style="font-size:13px;background:#fff;border-radius:6px;padding:10px 12px;word-break:break-all">Руководство_пользователя_Рожковая_кофемашина_с_помолом_CremaX_compressed (1)</div>
+<div class="h">Часто задаваемые вопросы</div>
+<div style="height:30px"></div>
+<div class="h">Другие товары</div>
+<div style="display:flex;gap:8px">
+<div class="pc"><i></i>Паровая швабра AirSteam Pro — насадка для пола<br><b>2 390 ₽</b></div>
+<div class="pc"><i></i>Салфетки для робота-мойщика окон, 5 шт<br><b>1 990 ₽</b></div>
+<div class="pc"><i></i>Кофемашина Caffio Professional<br><span style="color:#5E5E5E">Отзывы — в карточке</span><br><b>14 370 ₽</b></div>
+</div>
+<div class="num" style="position:absolute;left:-32px;top:66px">1</div>
+<div class="num" style="position:absolute;left:-32px;top:190px">2</div>
+<div class="num" style="position:absolute;left:-32px;top:250px">3</div>
+<div class="num" style="position:absolute;left:-32px;top:390px">4</div>
+<div class="num" style="position:absolute;right:16px;top:430px">5</div>
+</div>
+<div style="display:flex;flex-direction:column;gap:8px;font-size:13px;line-height:18px;width:560px">
+<span style="display:flex;gap:8px"><b class="num">1</b>Четыре ролика с одной подписью — непонятно, что в каком</span>
+<span style="display:flex;gap:8px"><b class="num">2</b>Сырое имя файла; тип «рожковая» спорит с «автоматической зерновой» на сайте</span>
+<span style="display:flex;gap:8px"><b class="num">3</b>Заголовок FAQ без содержания</span>
+<span style="display:flex;gap:8px"><b class="num">4</b>К кофемашине — насадка для швабры и салфетки для мойщика окон</span>
+<span style="display:flex;gap:8px"><b class="num">5</b>«Отзывы — в карточке», хотя у Caffio 18 отзывов</span>
+</div>
+</div>
+
+<div style="display:flex;flex-direction:column;gap:10px">
+<div style="font-size:13px;font-weight:600;letter-spacing:1px;color:#6B743F">СТАЛО</div>
+<div class="col">
+<div class="h" style="margin-top:0">Видео</div>
+<div style="display:flex;gap:8px"><div class="vid">▶ Обзор CremaX<br><span style="opacity:.7">[мм:сс]</span></div><div class="vid">▶ Капучино одной кнопкой<br><span style="opacity:.7">[мм:сс]</span></div><div class="vid">▶ Капсулы и адаптеры<br><span style="opacity:.7">[мм:сс]</span></div><div class="vid">▶ Чистка и уход<br><span style="opacity:.7">[мм:сс]</span></div></div>
+<div class="h">Инструкция</div>
+<div style="font-size:14px;background:#fff;border-radius:6px;padding:10px 12px;display:flex;justify-content:space-between"><span><b>Инструкция CremaX</b> · PDF · [размер]</span><u>Скачать</u></div>
+<div class="h">Частые вопросы</div>
+<div>
+<div class="q" style="flex-direction:column;gap:6px"><span style="display:flex;justify-content:space-between"><b>Подходят ли капсулы Nespresso и Dolce Gusto?</b><span>−</span></span><span style="font-size:13px;color:#4A4A4A">Да. Адаптеры для Nespresso, Dolce Gusto и чалд ESE уже в коробке — докупать ничего не нужно.</span></div>
+<div class="q"><span>Как часто чистить от накипи?</span><span>+</span></div>
+<div class="q"><span>Что входит в комплект?</span><span>+</span></div>
+</div>
+<div class="h">Сравните с другими кофемашинами</div>
+<div style="display:flex;gap:8px">
+<div class="pc"><i></i>Caffio Professional, рожковая<br>★ 5,0 · 18 отзывов<br><b>14 370 ₽</b></div>
+<div class="pc"><i></i>CoffeeMaker Classic<br>★ [рейтинг]<br><b>[цена]</b></div>
+<div class="pc"><i></i>[Аксессуар для кофе из ассортимента]<br><b>[цена]</b></div>
+</div>
+<div class="num ok" style="position:absolute;left:-32px;top:66px">1</div>
+<div class="num ok" style="position:absolute;left:-32px;top:190px">2</div>
+<div class="num ok" style="position:absolute;left:-32px;top:250px">3</div>
+<div class="num ok" style="position:absolute;left:-32px;top:470px">4</div>
+</div>
+<div style="display:flex;flex-direction:column;gap:8px;font-size:13px;line-height:18px;width:560px">
+<span style="display:flex;gap:8px"><b class="num ok">1</b>У каждого ролика тема и длительность</span>
+<span style="display:flex;gap:8px"><b class="num ok">2</b>Понятное название файла, формат, размер, кнопка</span>
+<span style="display:flex;gap:8px"><b class="num ok">3</b>5–7 вопросов из вопросов покупателей на маркетплейсах</span>
+<span style="display:flex;gap:8px"><b class="num ok">4</b>Рекомендации из той же категории, с реальными отзывами</span>
+</div>
+</div>
+</div>
+</div>
+</div></section><section class="board" id="b9"><h2 class="bt">15 · 16 — Доступность и SEO</h2><style>#b9 .code{font-family:'JetBrains Mono',monospace;font-size:12px;line-height:18px;background:#2A2A2A;color:#EDEAE3;border-radius:8px;padding:12px 14px;white-space:pre-wrap;word-break:break-word}#b9 .bad{color:#F4A37B}#b9 .good{color:#C9D89A}#b9 .lbl{font-size:12px;font-weight:600;letter-spacing:1px}#b9 .rw{display:grid;grid-template-columns:220px minmax(0,1fr) minmax(0,1fr);gap:20px;align-items:start;padding:16px 0;border-top:1px solid #DDD}</style><div class="frame">
+<div style="width:1340px;height:1240px;box-sizing:border-box;padding:40px 48px;background:#F7F6F3;font-family:Onest,Arial,sans-serif;color:#2A2A2A;display:flex;flex-direction:column;gap:14px">
+<div style="display:flex;flex-direction:column;gap:6px">
+<div style="font-size:13px;color:#5E5E5E">Пункты 15, 16 · Разметка, доступность, SEO — правки для разработки</div>
+<h1 style="margin:0;font-size:30px;font-weight:600">Невидимые правки: alt, подписи, тап-зоны, title</h1>
+</div>
+<div class="rw" style="border-top:none;padding-bottom:0"><span></span><span class="lbl" style="color:#C2410C">БЫЛО</span><span class="lbl" style="color:#6B743F">СТАЛО</span></div>
+<div class="rw">
+<div style="font-size:14px;line-height:20px"><b>Скрытый H1</b><br><span style="color:#5E5E5E">Поисковики могут счесть скрытым текстом</span></div>
+<div class="code">&lt;h1 style="<span class="bad">font-size:1px</span>"&gt;
+  Готовим дом к празднику
+&lt;/h1&gt;
+&lt;img src="hero.png"&gt; <span class="bad">← текст внутри картинки</span></div>
+<div class="code">&lt;h1 class="hero__title"&gt;
+  <span class="good">Скидки до 30% на технику для дома</span>
+&lt;/h1&gt;
+&lt;img src="hero.png" alt="Кофемашина, аэрогриль и пылесос Luxhommè"&gt;</div>
+</div>
+<div class="rw">
+<div style="font-size:14px;line-height:20px"><b>alt у картинок</b><br><span style="color:#5E5E5E">44 из 86 на главной — без alt</span></div>
+<div class="code">&lt;img src="CremaX-2-.png" <span class="bad">alt=""</span>&gt;</div>
+<div class="code">&lt;img src="CremaX-2-.png"
+  <span class="good">alt="Кофемашина CremaX, белая, с капучинатором"</span>&gt;</div>
+</div>
+<div class="rw">
+<div style="font-size:14px;line-height:20px"><b>Ссылки-логотипы</b><br><span style="color:#5E5E5E">7 маркетплейсов без текста</span></div>
+<div class="code">&lt;a href="https://www.ozon.ru/seller/…"&gt;
+  &lt;img src="ozon.svg"&gt;  <span class="bad">← скринридер: «ссылка»</span>
+&lt;/a&gt;</div>
+<div class="code">&lt;a href="https://www.ozon.ru/seller/…"
+   <span class="good">aria-label="Luxhommè на Ozon"</span>&gt;
+  &lt;img src="ozon.svg" alt=""&gt;
+&lt;/a&gt;</div>
+</div>
+<div class="rw">
+<div style="font-size:14px;line-height:20px"><b>Тап-зоны и мелкий текст</b><br><span style="color:#5E5E5E">Точки слайдера 32×44, ссылка @Luxhomme 16 px, чекбоксы 18×18, старая цена 12 px</span></div>
+<div style="display:flex;gap:18px;align-items:center;background:#fff;border-radius:8px;padding:16px">
+<span style="display:flex;gap:6px"><i style="width:8px;height:8px;border-radius:4px;background:#6B743F;outline:1px dashed #C2410C;outline-offset:3px"></i><i style="width:8px;height:8px;border-radius:4px;background:#BDB9B1"></i><i style="width:8px;height:8px;border-radius:4px;background:#BDB9B1"></i></span>
+<span style="font-size:12px;outline:1px dashed #C2410C">@Luxhomme</span>
+<span style="width:14px;height:14px;border:1px solid #777;outline:1px dashed #C2410C;outline-offset:2px"></span>
+<s style="font-size:12px;color:#888">29 095 ₽</s>
+</div>
+<div style="display:flex;gap:18px;align-items:center;background:#fff;border-radius:8px;padding:16px">
+<span style="display:flex;gap:0"><span style="width:44px;height:44px;display:flex;align-items:center;justify-content:center;outline:1px dashed #6B743F"><i style="width:8px;height:8px;border-radius:4px;background:#6B743F"></i></span><span style="width:44px;height:44px;display:flex;align-items:center;justify-content:center"><i style="width:8px;height:8px;border-radius:4px;background:#BDB9B1"></i></span></span>
+<span style="font-size:14px;padding:13px 6px;outline:1px dashed #6B743F">@Luxhomme</span>
+<span style="width:44px;height:44px;display:flex;align-items:center;justify-content:center;outline:1px dashed #6B743F"><span style="width:20px;height:20px;border:1.5px solid #2A2A2A;border-radius:4px"></span></span>
+<s style="font-size:14px;color:#5E5E5E">29 095 ₽</s>
+</div>
+</div>
+<div class="rw">
+<div style="font-size:14px;line-height:20px"><b>Title карточки</b><br><span style="color:#5E5E5E">Шаблон склеивает «Купить» с названием в именительном</span></div>
+<div class="code">&lt;title&gt;Купить кофемашину <span class="bad">автоматическая зерновая</span> с капучинатором и кофемолкой CremaX — 27 791 ₽ | Luxhommè&lt;/title&gt;</div>
+<div class="code">&lt;title&gt;<span class="good">Кофемашина CremaX с капучинатором и кофемолкой</span> — купить за 27 791 ₽ | Luxhommè&lt;/title&gt;
+<span class="good">← отдельное поле SEO-title в карточке</span></div>
+</div>
+<div class="rw">
+<div style="font-size:14px;line-height:20px"><b>Написание бренда</b></div>
+<div class="code"><span class="bad">Luxhommè · Luxhomme · LUXHOMMÈ · luxhomm</span></div>
+<div class="code"><span class="good">Luxhommè</span> — везде в текстах, title и alt
+(латиница с è, как в логотипе)</div>
+</div>
+</div>
+</div></section><section class="board" id="b10"><h2 class="bt">17 — Длина главной на мобильном</h2><style>#b10 .stack{width:300px;display:flex;flex-direction:column;background-image:repeating-linear-gradient(to bottom,transparent 0 100px,#C2410C 100px 101.5px);position:relative}#b10 .b{box-sizing:border-box;border:1px solid #F7F6F3;background:#E1DFDA;font-size:12px;line-height:15px;padding:4px 8px;display:flex;align-items:center;overflow:hidden;opacity:.92}#b10 .g{background:#D6DCC0}#b10 .x{background:#EBD3C6}#b10 .scr{display:flex;flex-direction:column;font-size:11px;color:#C2410C;width:56px;text-align:right}#b10 .scr span{height:101.5px;box-sizing:border-box;padding-top:2px}</style><div class="frame">
+<div style="width:1340px;height:1540px;box-sizing:border-box;padding:40px 48px;background:#F7F6F3;font-family:Onest,Arial,sans-serif;color:#2A2A2A;display:flex;flex-direction:column;gap:24px">
+<div style="display:flex;flex-direction:column;gap:6px">
+<div style="font-size:13px;color:#5E5E5E">Пункт 17 · Главная на мобильном, схема в масштабе 1:8, красные линии — каждые 812 px (один экран)</div>
+<h1 style="margin:0;font-size:30px;font-weight:600">Главная на мобильном: с 11 экранов до 5</h1>
+</div>
+<div style="display:flex;gap:40px;align-items:flex-start">
+<div style="display:flex;flex-direction:column;gap:10px">
+<div style="font-size:13px;font-weight:600;letter-spacing:1px;color:#C2410C">БЫЛО · ~8 700 px ≈ 11 экранов</div>
+<div style="display:flex;gap:10px">
+<div class="scr"><span>экран 1</span><span>2</span><span>3</span><span>4</span><span>5</span><span>6</span><span>7</span><span>8</span><span>9</span><span>10</span><span>11</span></div>
+<div class="stack">
+<div class="b" style="height:16px;font-size:10px">Плашка + шапка</div>
+<div class="b" style="height:70px">Hero-слайдер (текст в картинке)</div>
+<div class="b" style="height:11px"></div>
+<div class="b" style="height:88px">Почему покупать — 3 большие карточки</div>
+<div class="b" style="height:112px">Исследуйте наши серии</div>
+<div class="b g" style="height:262px">Товары: 6 шт., 2×3, «Показать ещё»</div>
+<div class="b x" style="height:125px">О бренде и ценности</div>
+<div class="b x" style="height:50px">Мы на маркетплейсах — 7 логотипов</div>
+<div class="b" style="height:100px">Клуб лояльности</div>
+<div class="b" style="height:162px">Жизнь проще — блог, 3 статьи</div>
+<div class="b x" style="height:38px">Телеграм</div>
+<div class="b" style="height:55px">Футер</div>
+</div>
+</div>
+</div>
+
+<div style="display:flex;flex-direction:column;gap:10px">
+<div style="font-size:13px;font-weight:600;letter-spacing:1px;color:#6B743F">СТАЛО · ~3 800 px ≈ 5 экранов</div>
+<div style="display:flex;gap:10px">
+<div class="scr"><span>экран 1</span><span>2</span><span>3</span><span>4</span><span>5</span></div>
+<div class="stack">
+<div class="b" style="height:12px;font-size:10px">Шапка</div>
+<div class="b" style="height:41px">Hero: живой текст + кнопка</div>
+<div class="b g" style="height:20px">Категории — чипсы</div>
+<div class="b g" style="height:112px">Хиты: 4 товара 2×2 + «Все товары»</div>
+<div class="b" style="height:20px">Преимущества — строка иконок</div>
+<div class="b" style="height:50px">Серии: 3 плитки в ряд</div>
+<div class="b g" style="height:62px">Новинки — карусель</div>
+<div class="b" style="height:38px">Клуб: один баннер</div>
+<div class="b" style="height:56px">Блог — карусель</div>
+<div class="b" style="height:75px">Футер: маркетплейсы, Телеграм, соцсети</div>
+</div>
+</div>
+</div>
+
+<div style="display:flex;flex-direction:column;gap:14px;width:420px;font-size:14px;line-height:20px;padding-top:30px">
+<div style="font-weight:600">Что меняем</div>
+<div style="display:flex;gap:10px"><i style="width:14px;height:14px;background:#D6DCC0;flex:none;margin-top:3px"></i><span>Товары поднимаются со 2–4-го экрана на 1–2-й</span></div>
+<div style="display:flex;gap:10px"><i style="width:14px;height:14px;background:#EBD3C6;flex:none;margin-top:3px"></i><span>«О бренде», маркетплейсы и Телеграм уходят в футер или на страницу «О нас» — они уводят с сайта и не продают</span></div>
+<div style="display:flex;gap:10px"><i style="width:14px;height:14px;background:#E1DFDA;flex:none;margin-top:3px"></i><span>Блоки-карточки (преимущества, блог) становятся строками и каруселями: та же информация в 3–4 раза короче</span></div>
+<div style="color:#5E5E5E;border-top:1px solid #DDD;padding-top:12px">Высоты блоков «было» — оценка по скриншотам 375×812, общая длина 8 711 px измерена. «Стало» — целевая раскладка.</div>
+</div>
+</div>
+</div>
+</div></section>
+</body></html>

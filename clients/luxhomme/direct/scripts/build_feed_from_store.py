@@ -113,7 +113,7 @@ def direct(path, method, params):
 
 b64 = base64.b64encode(open(OUT, "rb").read()).decode()
 if "--create" in args:
-    print(json.dumps(direct("v5/feeds", "add", {"Feeds": [{"Name": "Luxhommè сайт: товарная ЧП BLACK20 (файл из каталога)",
+    print(json.dumps(direct("v5/feeds", "add", {"Feeds": [{"Name": opt("--name") or "Luxhommè сайт: все товары (файл из каталога)",
           "BusinessType": "RETAIL", "SourceType": "FILE", "FileFeed": {"Data": b64, "Filename": "luxhomme-feed.yml"}}]}), ensure_ascii=False))
 if "--upload" in args:
     fid = int(args[args.index("--upload") + 1])

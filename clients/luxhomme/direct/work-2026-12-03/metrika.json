@@ -1,0 +1,678 @@
+{
+ "query": {
+  "ids": [
+   103914820
+  ],
+  "dimensions": [
+   "ym:s:date",
+   "ym:s:lastsignUTMSource",
+   "ym:s:lastsignUTMCampaign"
+  ],
+  "metrics": [
+   "ym:s:visits",
+   "ym:s:goal570909880reaches",
+   "ym:s:goal570909880revenue",
+   "ym:s:goal577003156reaches"
+  ],
+  "sort": [
+   "-ym:s:visits"
+  ],
+  "date1": "2026-12-01",
+  "date2": "2026-12-03",
+  "limit": 1000,
+  "offset": 1,
+  "group": "Week",
+  "benchmarks_version": "1795392000000",
+  "benchmarks_sub_industry": "false",
+  "auto_group_size": "1",
+  "exp_bucket_size": "100",
+  "attr_name": "",
+  "funnel_window": "",
+  "benchmarks_quantile": "50",
+  "time_interval": "1SECOND",
+  "intervals": "1",
+  "quantile": "50",
+  "offline_window": "21",
+  "attribution": "CROSS_DEVICE_LAST_SIGNIFICANT",
+  "currency": "RUB",
+  "benchmarks_attribution": "Automatic",
+  "adfox_event_id": "0",
+  "funnel_pattern": ""
+ },
+ "data": [
+  {
+   "dimensions": [
+    {
+     "name": "2026-12-01"
+    },
+    {
+     "name": null
+    },
+    {
+     "name": null
+    }
+   ],
+   "metrics": [
+    148.0,
+    14.0,
+    132663.0,
+    16.0
+   ]
+  },
+  {
+   "dimensions": [
+    {
+     "name": "2026-12-02"
+    },
+    {
+     "name": null
+    },
+    {
+     "name": null
+    }
+   ],
+   "metrics": [
+    118.0,
+    11.0,
+    77622.0,
+    14.0
+   ]
+  },
+  {
+   "dimensions": [
+    {
+     "name": "2026-12-03"
+    },
+    {
+     "name": null
+    },
+    {
+     "name": null
+    }
+   ],
+   "metrics": [
+    49.0,
+    5.0,
+    59718.0,
+    3.0
+   ]
+  },
+  {
+   "dimensions": [
+    {
+     "name": "2026-12-02"
+    },
+    {
+     "name": "vitrina"
+    },
+    {
+     "name": "vendor_org_253615_vitrina_2026-09"
+    }
+   ],
+   "metrics": [
+    41.0,
+    5.0,
+    30632.0,
+    9.0
+   ]
+  },
+  {
+   "dimensions": [
+    {
+     "name": "2026-12-01"
+    },
+    {
+     "name": "vitrina"
+    },
+    {
+     "name": "vendor_org_253615_vitrina_2026-09"
+    }
+   ],
+   "metrics": [
+    28.0,
+    1.0,
+    5036.0,
+    5.0
+   ]
+  },
+  {
+   "dimensions": [
+    {
+     "name": "2026-12-01"
+    },
+    {
+     "name": "yandex"
+    },
+    {
+     "name": "lux_brand_716703308"
+    }
+   ],
+   "metrics": [
+    20.0,
+    1.0,
+    500.0,
+    2.0
+   ]
+  },
+  {
+   "dimensions": [
+    {
+     "name": "2026-12-02"
+    },
+    {
+     "name": "yandex"
+    },
+    {
+     "name": "lux_brand_716703308"
+    }
+   ],
+   "metrics": [
+    19.0,
+    0.0,
+    0.0,
+    2.0
+   ]
+  },
+  {
+   "dimensions": [
+    {
+     "name": "2026-12-02"
+    },
+    {
+     "name": "yandex"
+    },
+    {
+     "name": "lux_feed_ny20_716703431"
+    }
+   ],
+   "metrics": [
+    13.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "dimensions": [
+    {
+     "name": "2026-12-02"
+    },
+    {
+     "name": "yandex"
+    },
+    {
+     "name": "lux_retarget_ny20_716705252"
+    }
+   ],
+   "metrics": [
+    12.0,
+    2.0,
+    19508.0,
+    2.0
+   ]
+  },
+  {
+   "dimensions": [
+    {
+     "name": "2026-12-01"
+    },
+    {
+     "name": "yandex"
+    },
+    {
+     "name": "lux_retarget_bf_716705252"
+    }
+   ],
+   "metrics": [
+    10.0,
+    1.0,
+    27791.0,
+    0.0
+   ]
+  },
+  {
+   "dimensions": [
+    {
+     "name": "2026-12-03"
+    },
+    {
+     "name": "vitrina"
+    },
+    {
+     "name": "vendor_org_253615_vitrina_2026-09"
+    }
+   ],
+   "metrics": [
+    9.0,
+    0.0,
+    0.0,
+    3.0
+   ]
+  },
+  {
+   "dimensions": [
+    {
+     "name": "2026-12-02"
+    },
+    {
+     "name": "yandex"
+    },
+    {
+     "name": "lux_retarget_bf_716705252"
+    }
+   ],
+   "metrics": [
+    8.0,
+    1.0,
+    27791.0,
+    0.0
+   ]
+  },
+  {
+   "dimensions": [
+    {
+     "name": "2026-12-01"
+    },
+    {
+     "name": "yandex"
+    },
+    {
+     "name": "lux_feed_bf_716703431"
+    }
+   ],
+   "metrics": [
+    7.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "dimensions": [
+    {
+     "name": "2026-12-03"
+    },
+    {
+     "name": "yandex"
+    },
+    {
+     "name": "lux_retarget_ny20_716705252"
+    }
+   ],
+   "metrics": [
+    7.0,
+    2.0,
+    28291.0,
+    0.0
+   ]
+  },
+  {
+   "dimensions": [
+    {
+     "name": "2026-12-01"
+    },
+    {
+     "name": "yandex"
+    },
+    {
+     "name": "lux_retarget_ny20_716705252"
+    }
+   ],
+   "metrics": [
+    5.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "dimensions": [
+    {
+     "name": "2026-12-03"
+    },
+    {
+     "name": "yandex"
+    },
+    {
+     "name": "lux_brand_716703308"
+    }
+   ],
+   "metrics": [
+    4.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "dimensions": [
+    {
+     "name": "2026-12-03"
+    },
+    {
+     "name": "yandex"
+    },
+    {
+     "name": "lux_feed_ny20_716703431"
+    }
+   ],
+   "metrics": [
+    4.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "dimensions": [
+    {
+     "name": "2026-12-01"
+    },
+    {
+     "name": "chatgpt.com"
+    },
+    {
+     "name": null
+    }
+   ],
+   "metrics": [
+    3.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "dimensions": [
+    {
+     "name": "2026-12-01"
+    },
+    {
+     "name": "ig"
+    },
+    {
+     "name": null
+    }
+   ],
+   "metrics": [
+    2.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "dimensions": [
+    {
+     "name": "2026-12-01"
+    },
+    {
+     "name": "yandex"
+    },
+    {
+     "name": "lux_feed_ny20_716703431"
+    }
+   ],
+   "metrics": [
+    2.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "dimensions": [
+    {
+     "name": "2026-12-01"
+    },
+    {
+     "name": "yandex"
+    },
+    {
+     "name": "lux_rsya_ny20_716887296"
+    }
+   ],
+   "metrics": [
+    2.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "dimensions": [
+    {
+     "name": "2026-12-02"
+    },
+    {
+     "name": "ig"
+    },
+    {
+     "name": null
+    }
+   ],
+   "metrics": [
+    2.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "dimensions": [
+    {
+     "name": "2026-12-02"
+    },
+    {
+     "name": "instagram"
+    },
+    {
+     "name": "gago_family"
+    }
+   ],
+   "metrics": [
+    2.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "dimensions": [
+    {
+     "name": "2026-12-02"
+    },
+    {
+     "name": "ya"
+    },
+    {
+     "name": "lux_retarget_ny20_716705252"
+    }
+   ],
+   "metrics": [
+    2.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "dimensions": [
+    {
+     "name": "2026-12-03"
+    },
+    {
+     "name": "yandex"
+    },
+    {
+     "name": "lux_retarget_bf_716705252"
+    }
+   ],
+   "metrics": [
+    2.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "dimensions": [
+    {
+     "name": "2026-12-01"
+    },
+    {
+     "name": "followish"
+    },
+    {
+     "name": null
+    }
+   ],
+   "metrics": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "dimensions": [
+    {
+     "name": "2026-12-02"
+    },
+    {
+     "name": "chatgpt.com"
+    },
+    {
+     "name": null
+    }
+   ],
+   "metrics": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "dimensions": [
+    {
+     "name": "2026-12-02"
+    },
+    {
+     "name": "newsletter"
+    },
+    {
+     "name": "segodnya_posledniy_den_chyernoy_pyatnitsy"
+    }
+   ],
+   "metrics": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "dimensions": [
+    {
+     "name": "2026-12-02"
+    },
+    {
+     "name": "yandex"
+    },
+    {
+     "name": "lux_feed_bf_716703431"
+    }
+   ],
+   "metrics": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "dimensions": [
+    {
+     "name": "2026-12-03"
+    },
+    {
+     "name": "bitrix"
+    },
+    {
+     "name": "info_wet_floors_2026_10"
+    }
+   ],
+   "metrics": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "dimensions": [
+    {
+     "name": "2026-12-03"
+    },
+    {
+     "name": "ig"
+    },
+    {
+     "name": null
+    }
+   ],
+   "metrics": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "dimensions": [
+    {
+     "name": "2026-12-03"
+    },
+    {
+     "name": "yandex"
+    },
+    {
+     "name": "lux_rsya_ny20_716887296"
+    }
+   ],
+   "metrics": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  }
+ ],
+ "total_rows": 32,
+ "total_rows_rounded": false,
+ "sampled": false,
+ "contains_sensitive_data": false,
+ "sample_share": 1.0,
+ "sample_size": 526,
+ "sample_space": 526,
+ "data_lag": 0,
+ "totals": [
+  526.0,
+  43.0,
+  409552.0,
+  59.0
+ ],
+ "min": [
+  1.0,
+  0.0,
+  0.0,
+  0.0
+ ],
+ "max": [
+  148.0,
+  14.0,
+  132663.0,
+  16.0
+ ]
+}

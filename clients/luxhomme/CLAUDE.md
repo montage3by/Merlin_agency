@@ -14,6 +14,7 @@
 | **Стратегия Чёрной пятницы 17–30.11** (Директ, медийка Ozon, email, сайт и SEO) | `strategy/black-friday-2026-11.md`, PDF: `strategy/Luxhomme_Black-Friday_strategiya_2026-11.pdf` |
 | **Брендовый спрос на сайт: план дек–фев** (12 000 брендовых запросов, 2 000 визитов; недоучёт Метрики из-за cookie; 5 направлений) | `strategy/brand-search-to-site-2026-12.md` |
 | Постмит 20.11: SEO/GEO, конверсия сайта, медийка Ozon (расхождение), Директ | `meetings/2026-11-20-postmit.md` |
+| **Постмит 03.12: SEO-аудит от внешнего агентства (Сергей)** (оценка 6,2/10, прогноз 8–40 тыс. визитов, сверка с нашими данными, вопросы ко 2-й встрече, вилка целей до 08.12) | `meetings/2026-12-03-seo-audit-agency-postmit.md`, расшифровка `meetings/raw/2026-12-03-seo-audit-agency_part1.txt`, `_part2.txt` |
 | Заказы по площадкам 01.08–31.10 с источниками UTM (Ozon, 2 кабинета, FBO + FBS + внешний трафик) | `orders/README.md`, финальная таблица `orders/Luxhomme_zakazy_UTM_2-kabineta_2026-08-10.xlsx`, только с UTM: `orders/Luxhomme_zakazy_tolko-UTM_2-kabineta_2026-08-10.xlsx`, с затратами Директа по заказам: `orders/Luxhomme_zakazy_UTM_zatraty-Direct_2026-08-10.xlsx` |
 | Клиент, каналы продаж, рекламные кабинеты | `context.md` |
 | Формулы метрик, карта таблицы «Меморандум 1 млрд» | `metrics.md` |

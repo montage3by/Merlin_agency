@@ -1,0 +1,660 @@
+{
+ "images": {
+  "airgrill_1080x1080": "wTHJO4KOcpwMjJXGJPSgMA",
+  "airgrill_1080x1440": "z5oJbJ65eX2_gSlAMqW-Og",
+  "coffee_1080x1080": "TJ_4z7Zupm7_04TT4jkAag",
+  "coffee_1080x1440": "UU-ZSUCmqHV-6KC-VNyXoA",
+  "general_1080x1080": "pp4MU5hEL5D91gA1F5txVg",
+  "general_1080x1440": "QmV32DKyK3ZNxLivV6iqgA",
+  "mop_1080x1080": "sdgZRqncMhEBHS1BKNV6Ug",
+  "mop_1080x1440": "g67P3Wx05Kf8y-pKEzgRvQ",
+  "vacuum_1080x1080": "qR9QEbPwt3TqqVJexgEU-w",
+  "vacuum_1080x1440": "rCFMswIPG3iv7yv1teiDkA"
+ },
+ "ads_after": [
+  {
+   "Id": 1928018705810119467,
+   "CampaignId": 716705252,
+   "AdGroupId": 5831945188,
+   "Status": "ACCEPTED",
+   "State": "ON",
+   "ResponsiveAd": {
+    "AdImages": {
+     "Items": [
+      {
+       "ImageHash": "P8n1iAMHiK1cGcLGmJoQVA",
+       "ImageUrl": "https://direct.yandex.ru/images/direct/5331951/P8n1iAMHiK1cGcLGmJoQVA",
+       "Status": "ACCEPTED"
+      },
+      {
+       "ImageHash": "pp4MU5hEL5D91gA1F5txVg",
+       "ImageUrl": "https://direct.yandex.ru/images/direct/4298071/pp4MU5hEL5D91gA1F5txVg",
+       "Status": "ACCEPTED"
+      },
+      {
+       "ImageHash": "QmV32DKyK3ZNxLivV6iqgA",
+       "ImageUrl": "https://direct.yandex.ru/images/direct/5219612/QmV32DKyK3ZNxLivV6iqgA",
+       "Status": "ACCEPTED"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "Id": 1928018705810119468,
+   "CampaignId": 716705252,
+   "AdGroupId": 5831945188,
+   "Status": "ACCEPTED",
+   "State": "ON",
+   "ResponsiveAd": {
+    "AdImages": {
+     "Items": [
+      {
+       "ImageHash": "pp81g-DyS2MvpB09nqB2LQ",
+       "ImageUrl": "https://direct.yandex.ru/images/direct/4011619/pp81g-DyS2MvpB09nqB2LQ",
+       "Status": "ACCEPTED"
+      },
+      {
+       "ImageHash": "wTHJO4KOcpwMjJXGJPSgMA",
+       "ImageUrl": "https://direct.yandex.ru/images/direct/4011205/wTHJO4KOcpwMjJXGJPSgMA",
+       "Status": "ACCEPTED"
+      },
+      {
+       "ImageHash": "z5oJbJ65eX2_gSlAMqW-Og",
+       "ImageUrl": "https://direct.yandex.ru/images/direct/4382678/z5oJbJ65eX2_gSlAMqW-Og",
+       "Status": "ACCEPTED"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "Id": 1928018705810119469,
+   "CampaignId": 716705252,
+   "AdGroupId": 5831945188,
+   "Status": "ACCEPTED",
+   "State": "ON",
+   "ResponsiveAd": {
+    "AdImages": {
+     "Items": [
+      {
+       "ImageHash": "k-RU4mbuevo5WGuoDsAVhA",
+       "ImageUrl": "https://direct.yandex.ru/images/direct/5220139/k-RU4mbuevo5WGuoDsAVhA",
+       "Status": "ACCEPTED"
+      },
+      {
+       "ImageHash": "TJ_4z7Zupm7_04TT4jkAag",
+       "ImageUrl": "https://direct.yandex.ru/images/direct/5236371/TJ_4z7Zupm7_04TT4jkAag",
+       "Status": "ACCEPTED"
+      },
+      {
+       "ImageHash": "UU-ZSUCmqHV-6KC-VNyXoA",
+       "ImageUrl": "https://direct.yandex.ru/images/direct/5305666/UU-ZSUCmqHV-6KC-VNyXoA",
+       "Status": "ACCEPTED"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "Id": 1928018745539221672,
+   "CampaignId": 716705252,
+   "AdGroupId": 5831946103,
+   "Status": "ACCEPTED",
+   "State": "ON",
+   "ResponsiveAd": {
+    "AdImages": {
+     "Items": [
+      {
+       "ImageHash": "P8n1iAMHiK1cGcLGmJoQVA",
+       "ImageUrl": "https://direct.yandex.ru/images/direct/5331951/P8n1iAMHiK1cGcLGmJoQVA",
+       "Status": "ACCEPTED"
+      },
+      {
+       "ImageHash": "pp4MU5hEL5D91gA1F5txVg",
+       "ImageUrl": "https://direct.yandex.ru/images/direct/4298071/pp4MU5hEL5D91gA1F5txVg",
+       "Status": "ACCEPTED"
+      },
+      {
+       "ImageHash": "QmV32DKyK3ZNxLivV6iqgA",
+       "ImageUrl": "https://direct.yandex.ru/images/direct/5219612/QmV32DKyK3ZNxLivV6iqgA",
+       "Status": "ACCEPTED"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "Id": 1928018745539221673,
+   "CampaignId": 716705252,
+   "AdGroupId": 5831946103,
+   "Status": "ACCEPTED",
+   "State": "ON",
+   "ResponsiveAd": {
+    "AdImages": {
+     "Items": [
+      {
+       "ImageHash": "BD-mL8vY1TjdkDIAW1f56g",
+       "ImageUrl": "https://direct.yandex.ru/images/direct/4488415/BD-mL8vY1TjdkDIAW1f56g",
+       "Status": "ACCEPTED"
+      },
+      {
+       "ImageHash": "qR9QEbPwt3TqqVJexgEU-w",
+       "ImageUrl": "https://direct.yandex.ru/images/direct/5219612/qR9QEbPwt3TqqVJexgEU-w",
+       "Status": "ACCEPTED"
+      },
+      {
+       "ImageHash": "rCFMswIPG3iv7yv1teiDkA",
+       "ImageUrl": "https://direct.yandex.ru/images/direct/4055067/rCFMswIPG3iv7yv1teiDkA",
+       "Status": "ACCEPTED"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "Id": 1928018745539221674,
+   "CampaignId": 716705252,
+   "AdGroupId": 5831946103,
+   "Status": "ACCEPTED",
+   "State": "ON",
+   "ResponsiveAd": {
+    "AdImages": {
+     "Items": [
+      {
+       "ImageHash": "pp81g-DyS2MvpB09nqB2LQ",
+       "ImageUrl": "https://direct.yandex.ru/images/direct/4011619/pp81g-DyS2MvpB09nqB2LQ",
+       "Status": "ACCEPTED"
+      },
+      {
+       "ImageHash": "wTHJO4KOcpwMjJXGJPSgMA",
+       "ImageUrl": "https://direct.yandex.ru/images/direct/4011205/wTHJO4KOcpwMjJXGJPSgMA",
+       "Status": "ACCEPTED"
+      },
+      {
+       "ImageHash": "z5oJbJ65eX2_gSlAMqW-Og",
+       "ImageUrl": "https://direct.yandex.ru/images/direct/4382678/z5oJbJ65eX2_gSlAMqW-Og",
+       "Status": "ACCEPTED"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "Id": 1928018754128355801,
+   "CampaignId": 716705252,
+   "AdGroupId": 5831946627,
+   "Status": "ACCEPTED",
+   "State": "ON",
+   "ResponsiveAd": {
+    "AdImages": {
+     "Items": [
+      {
+       "ImageHash": "P8n1iAMHiK1cGcLGmJoQVA",
+       "ImageUrl": "https://direct.yandex.ru/images/direct/5331951/P8n1iAMHiK1cGcLGmJoQVA",
+       "Status": "ACCEPTED"
+      },
+      {
+       "ImageHash": "pp4MU5hEL5D91gA1F5txVg",
+       "ImageUrl": "https://direct.yandex.ru/images/direct/4298071/pp4MU5hEL5D91gA1F5txVg",
+       "Status": "ACCEPTED"
+      },
+      {
+       "ImageHash": "QmV32DKyK3ZNxLivV6iqgA",
+       "ImageUrl": "https://direct.yandex.ru/images/direct/5219612/QmV32DKyK3ZNxLivV6iqgA",
+       "Status": "ACCEPTED"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "Id": 1928018754128355802,
+   "CampaignId": 716705252,
+   "AdGroupId": 5831946627,
+   "Status": "ACCEPTED",
+   "State": "ON",
+   "ResponsiveAd": {
+    "AdImages": {
+     "Items": [
+      {
+       "ImageHash": "k-RU4mbuevo5WGuoDsAVhA",
+       "ImageUrl": "https://direct.yandex.ru/images/direct/5220139/k-RU4mbuevo5WGuoDsAVhA",
+       "Status": "ACCEPTED"
+      },
+      {
+       "ImageHash": "TJ_4z7Zupm7_04TT4jkAag",
+       "ImageUrl": "https://direct.yandex.ru/images/direct/5236371/TJ_4z7Zupm7_04TT4jkAag",
+       "Status": "ACCEPTED"
+      },
+      {
+       "ImageHash": "UU-ZSUCmqHV-6KC-VNyXoA",
+       "ImageUrl": "https://direct.yandex.ru/images/direct/5305666/UU-ZSUCmqHV-6KC-VNyXoA",
+       "Status": "ACCEPTED"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "Id": 1928018754128355803,
+   "CampaignId": 716705252,
+   "AdGroupId": 5831946627,
+   "Status": "ACCEPTED",
+   "State": "ON",
+   "ResponsiveAd": {
+    "AdImages": {
+     "Items": [
+      {
+       "ImageHash": "_qg-X0FlVcKVbBbf2FDZdg",
+       "ImageUrl": "https://direct.yandex.ru/images/direct/5232614/_qg-X0FlVcKVbBbf2FDZdg",
+       "Status": "ACCEPTED"
+      },
+      {
+       "ImageHash": "sdgZRqncMhEBHS1BKNV6Ug",
+       "ImageUrl": "https://direct.yandex.ru/images/direct/14441785/sdgZRqncMhEBHS1BKNV6Ug",
+       "Status": "ACCEPTED"
+      },
+      {
+       "ImageHash": "g67P3Wx05Kf8y-pKEzgRvQ",
+       "ImageUrl": "https://direct.yandex.ru/images/direct/5236055/g67P3Wx05Kf8y-pKEzgRvQ",
+       "Status": "ACCEPTED"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "Id": 1928556229557611990,
+   "CampaignId": 716705252,
+   "AdGroupId": 5834647351,
+   "Status": "ACCEPTED",
+   "State": "ON",
+   "ResponsiveAd": {
+    "AdImages": {
+     "Items": [
+      {
+       "ImageHash": "P8n1iAMHiK1cGcLGmJoQVA",
+       "ImageUrl": "https://direct.yandex.ru/images/direct/5331951/P8n1iAMHiK1cGcLGmJoQVA",
+       "Status": "ACCEPTED"
+      },
+      {
+       "ImageHash": "pp4MU5hEL5D91gA1F5txVg",
+       "ImageUrl": "https://direct.yandex.ru/images/direct/4298071/pp4MU5hEL5D91gA1F5txVg",
+       "Status": "ACCEPTED"
+      },
+      {
+       "ImageHash": "QmV32DKyK3ZNxLivV6iqgA",
+       "ImageUrl": "https://direct.yandex.ru/images/direct/5219612/QmV32DKyK3ZNxLivV6iqgA",
+       "Status": "ACCEPTED"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "Id": 1928556229557611991,
+   "CampaignId": 716705252,
+   "AdGroupId": 5834647351,
+   "Status": "ACCEPTED",
+   "State": "ON",
+   "ResponsiveAd": {
+    "AdImages": {
+     "Items": [
+      {
+       "ImageHash": "pp81g-DyS2MvpB09nqB2LQ",
+       "ImageUrl": "https://direct.yandex.ru/images/direct/4011619/pp81g-DyS2MvpB09nqB2LQ",
+       "Status": "ACCEPTED"
+      },
+      {
+       "ImageHash": "wTHJO4KOcpwMjJXGJPSgMA",
+       "ImageUrl": "https://direct.yandex.ru/images/direct/4011205/wTHJO4KOcpwMjJXGJPSgMA",
+       "Status": "ACCEPTED"
+      },
+      {
+       "ImageHash": "z5oJbJ65eX2_gSlAMqW-Og",
+       "ImageUrl": "https://direct.yandex.ru/images/direct/4382678/z5oJbJ65eX2_gSlAMqW-Og",
+       "Status": "ACCEPTED"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "Id": 1928556229557611992,
+   "CampaignId": 716705252,
+   "AdGroupId": 5834647351,
+   "Status": "ACCEPTED",
+   "State": "ON",
+   "ResponsiveAd": {
+    "AdImages": {
+     "Items": [
+      {
+       "ImageHash": "k-RU4mbuevo5WGuoDsAVhA",
+       "ImageUrl": "https://direct.yandex.ru/images/direct/5220139/k-RU4mbuevo5WGuoDsAVhA",
+       "Status": "ACCEPTED"
+      },
+      {
+       "ImageHash": "TJ_4z7Zupm7_04TT4jkAag",
+       "ImageUrl": "https://direct.yandex.ru/images/direct/5236371/TJ_4z7Zupm7_04TT4jkAag",
+       "Status": "ACCEPTED"
+      },
+      {
+       "ImageHash": "UU-ZSUCmqHV-6KC-VNyXoA",
+       "ImageUrl": "https://direct.yandex.ru/images/direct/5305666/UU-ZSUCmqHV-6KC-VNyXoA",
+       "Status": "ACCEPTED"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "Id": 1928492171193026020,
+   "CampaignId": 716887296,
+   "AdGroupId": 5834468757,
+   "Status": "ACCEPTED",
+   "State": "SUSPENDED",
+   "ResponsiveAd": {
+    "AdImages": {
+     "Items": [
+      {
+       "ImageHash": "P8n1iAMHiK1cGcLGmJoQVA",
+       "ImageUrl": "https://direct.yandex.ru/images/direct/5331951/P8n1iAMHiK1cGcLGmJoQVA",
+       "Status": "ACCEPTED"
+      },
+      {
+       "ImageHash": "pp4MU5hEL5D91gA1F5txVg",
+       "ImageUrl": "https://direct.yandex.ru/images/direct/4298071/pp4MU5hEL5D91gA1F5txVg",
+       "Status": "ACCEPTED"
+      },
+      {
+       "ImageHash": "QmV32DKyK3ZNxLivV6iqgA",
+       "ImageUrl": "https://direct.yandex.ru/images/direct/5219612/QmV32DKyK3ZNxLivV6iqgA",
+       "Status": "ACCEPTED"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "Id": 1928492171193026021,
+   "CampaignId": 716887296,
+   "AdGroupId": 5834468757,
+   "Status": "ACCEPTED",
+   "State": "SUSPENDED",
+   "ResponsiveAd": {
+    "AdImages": {
+     "Items": [
+      {
+       "ImageHash": "pp81g-DyS2MvpB09nqB2LQ",
+       "ImageUrl": "https://direct.yandex.ru/images/direct/4011619/pp81g-DyS2MvpB09nqB2LQ",
+       "Status": "ACCEPTED"
+      },
+      {
+       "ImageHash": "wTHJO4KOcpwMjJXGJPSgMA",
+       "ImageUrl": "https://direct.yandex.ru/images/direct/4011205/wTHJO4KOcpwMjJXGJPSgMA",
+       "Status": "ACCEPTED"
+      },
+      {
+       "ImageHash": "z5oJbJ65eX2_gSlAMqW-Og",
+       "ImageUrl": "https://direct.yandex.ru/images/direct/4382678/z5oJbJ65eX2_gSlAMqW-Og",
+       "Status": "ACCEPTED"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "Id": 1928492171193026022,
+   "CampaignId": 716887296,
+   "AdGroupId": 5834468757,
+   "Status": "ACCEPTED",
+   "State": "SUSPENDED",
+   "ResponsiveAd": {
+    "AdImages": {
+     "Items": [
+      {
+       "ImageHash": "k-RU4mbuevo5WGuoDsAVhA",
+       "ImageUrl": "https://direct.yandex.ru/images/direct/5220139/k-RU4mbuevo5WGuoDsAVhA",
+       "Status": "ACCEPTED"
+      },
+      {
+       "ImageHash": "TJ_4z7Zupm7_04TT4jkAag",
+       "ImageUrl": "https://direct.yandex.ru/images/direct/5236371/TJ_4z7Zupm7_04TT4jkAag",
+       "Status": "ACCEPTED"
+      },
+      {
+       "ImageHash": "UU-ZSUCmqHV-6KC-VNyXoA",
+       "ImageUrl": "https://direct.yandex.ru/images/direct/5305666/UU-ZSUCmqHV-6KC-VNyXoA",
+       "Status": "ACCEPTED"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "Id": 1928492171193026025,
+   "CampaignId": 716887296,
+   "AdGroupId": 5834468758,
+   "Status": "ACCEPTED",
+   "State": "ON",
+   "ResponsiveAd": {
+    "AdImages": {
+     "Items": [
+      {
+       "ImageHash": "P8n1iAMHiK1cGcLGmJoQVA",
+       "ImageUrl": "https://direct.yandex.ru/images/direct/5331951/P8n1iAMHiK1cGcLGmJoQVA",
+       "Status": "ACCEPTED"
+      },
+      {
+       "ImageHash": "pp4MU5hEL5D91gA1F5txVg",
+       "ImageUrl": "https://direct.yandex.ru/images/direct/4298071/pp4MU5hEL5D91gA1F5txVg",
+       "Status": "ACCEPTED"
+      },
+      {
+       "ImageHash": "QmV32DKyK3ZNxLivV6iqgA",
+       "ImageUrl": "https://direct.yandex.ru/images/direct/5219612/QmV32DKyK3ZNxLivV6iqgA",
+       "Status": "ACCEPTED"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "Id": 1928492171193026026,
+   "CampaignId": 716887296,
+   "AdGroupId": 5834468758,
+   "Status": "ACCEPTED",
+   "State": "ON",
+   "ResponsiveAd": {
+    "AdImages": {
+     "Items": [
+      {
+       "ImageHash": "pp81g-DyS2MvpB09nqB2LQ",
+       "ImageUrl": "https://direct.yandex.ru/images/direct/4011619/pp81g-DyS2MvpB09nqB2LQ",
+       "Status": "ACCEPTED"
+      },
+      {
+       "ImageHash": "wTHJO4KOcpwMjJXGJPSgMA",
+       "ImageUrl": "https://direct.yandex.ru/images/direct/4011205/wTHJO4KOcpwMjJXGJPSgMA",
+       "Status": "ACCEPTED"
+      },
+      {
+       "ImageHash": "z5oJbJ65eX2_gSlAMqW-Og",
+       "ImageUrl": "https://direct.yandex.ru/images/direct/4382678/z5oJbJ65eX2_gSlAMqW-Og",
+       "Status": "ACCEPTED"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "Id": 1928492171193026027,
+   "CampaignId": 716887296,
+   "AdGroupId": 5834468758,
+   "Status": "ACCEPTED",
+   "State": "ON",
+   "ResponsiveAd": {
+    "AdImages": {
+     "Items": [
+      {
+       "ImageHash": "k-RU4mbuevo5WGuoDsAVhA",
+       "ImageUrl": "https://direct.yandex.ru/images/direct/5220139/k-RU4mbuevo5WGuoDsAVhA",
+       "Status": "ACCEPTED"
+      },
+      {
+       "ImageHash": "TJ_4z7Zupm7_04TT4jkAag",
+       "ImageUrl": "https://direct.yandex.ru/images/direct/5236371/TJ_4z7Zupm7_04TT4jkAag",
+       "Status": "ACCEPTED"
+      },
+      {
+       "ImageHash": "UU-ZSUCmqHV-6KC-VNyXoA",
+       "ImageUrl": "https://direct.yandex.ru/images/direct/5305666/UU-ZSUCmqHV-6KC-VNyXoA",
+       "Status": "ACCEPTED"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "Id": 1928492171193026023,
+   "CampaignId": 716887296,
+   "AdGroupId": 5834469060,
+   "Status": "ACCEPTED",
+   "State": "SUSPENDED",
+   "ResponsiveAd": {
+    "AdImages": {
+     "Items": [
+      {
+       "ImageHash": "_qg-X0FlVcKVbBbf2FDZdg",
+       "ImageUrl": "https://direct.yandex.ru/images/direct/5232614/_qg-X0FlVcKVbBbf2FDZdg",
+       "Status": "ACCEPTED"
+      },
+      {
+       "ImageHash": "sdgZRqncMhEBHS1BKNV6Ug",
+       "ImageUrl": "https://direct.yandex.ru/images/direct/14441785/sdgZRqncMhEBHS1BKNV6Ug",
+       "Status": "ACCEPTED"
+      },
+      {
+       "ImageHash": "g67P3Wx05Kf8y-pKEzgRvQ",
+       "ImageUrl": "https://direct.yandex.ru/images/direct/5236055/g67P3Wx05Kf8y-pKEzgRvQ",
+       "Status": "ACCEPTED"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "Id": 1928492171193026024,
+   "CampaignId": 716887296,
+   "AdGroupId": 5834469060,
+   "Status": "ACCEPTED",
+   "State": "SUSPENDED",
+   "ResponsiveAd": {
+    "AdImages": {
+     "Items": [
+      {
+       "ImageHash": "BD-mL8vY1TjdkDIAW1f56g",
+       "ImageUrl": "https://direct.yandex.ru/images/direct/4488415/BD-mL8vY1TjdkDIAW1f56g",
+       "Status": "ACCEPTED"
+      },
+      {
+       "ImageHash": "qR9QEbPwt3TqqVJexgEU-w",
+       "ImageUrl": "https://direct.yandex.ru/images/direct/5219612/qR9QEbPwt3TqqVJexgEU-w",
+       "Status": "ACCEPTED"
+      },
+      {
+       "ImageHash": "rCFMswIPG3iv7yv1teiDkA",
+       "ImageUrl": "https://direct.yandex.ru/images/direct/4055067/rCFMswIPG3iv7yv1teiDkA",
+       "Status": "ACCEPTED"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "Id": 1928492171193026028,
+   "CampaignId": 716887296,
+   "AdGroupId": 5834469061,
+   "Status": "ACCEPTED",
+   "State": "ON",
+   "ResponsiveAd": {
+    "AdImages": {
+     "Items": [
+      {
+       "ImageHash": "_qg-X0FlVcKVbBbf2FDZdg",
+       "ImageUrl": "https://direct.yandex.ru/images/direct/5232614/_qg-X0FlVcKVbBbf2FDZdg",
+       "Status": "ACCEPTED"
+      },
+      {
+       "ImageHash": "sdgZRqncMhEBHS1BKNV6Ug",
+       "ImageUrl": "https://direct.yandex.ru/images/direct/14441785/sdgZRqncMhEBHS1BKNV6Ug",
+       "Status": "ACCEPTED"
+      },
+      {
+       "ImageHash": "g67P3Wx05Kf8y-pKEzgRvQ",
+       "ImageUrl": "https://direct.yandex.ru/images/direct/5236055/g67P3Wx05Kf8y-pKEzgRvQ",
+       "Status": "ACCEPTED"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "Id": 1928492171193026029,
+   "CampaignId": 716887296,
+   "AdGroupId": 5834469061,
+   "Status": "ACCEPTED",
+   "State": "ON",
+   "ResponsiveAd": {
+    "AdImages": {
+     "Items": [
+      {
+       "ImageHash": "BD-mL8vY1TjdkDIAW1f56g",
+       "ImageUrl": "https://direct.yandex.ru/images/direct/4488415/BD-mL8vY1TjdkDIAW1f56g",
+       "Status": "ACCEPTED"
+      },
+      {
+       "ImageHash": "qR9QEbPwt3TqqVJexgEU-w",
+       "ImageUrl": "https://direct.yandex.ru/images/direct/5219612/qR9QEbPwt3TqqVJexgEU-w",
+       "Status": "ACCEPTED"
+      },
+      {
+       "ImageHash": "rCFMswIPG3iv7yv1teiDkA",
+       "ImageUrl": "https://direct.yandex.ru/images/direct/4055067/rCFMswIPG3iv7yv1teiDkA",
+       "Status": "ACCEPTED"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "Id": 1928492171193026030,
+   "CampaignId": 716887296,
+   "AdGroupId": 5834469061,
+   "Status": "ACCEPTED",
+   "State": "ON",
+   "ResponsiveAd": {
+    "AdImages": {
+     "Items": [
+      {
+       "ImageHash": "P8n1iAMHiK1cGcLGmJoQVA",
+       "ImageUrl": "https://direct.yandex.ru/images/direct/5331951/P8n1iAMHiK1cGcLGmJoQVA",
+       "Status": "ACCEPTED"
+      },
+      {
+       "ImageHash": "pp4MU5hEL5D91gA1F5txVg",
+       "ImageUrl": "https://direct.yandex.ru/images/direct/4298071/pp4MU5hEL5D91gA1F5txVg",
+       "Status": "ACCEPTED"
+      },
+      {
+       "ImageHash": "QmV32DKyK3ZNxLivV6iqgA",
+       "ImageUrl": "https://direct.yandex.ru/images/direct/5219612/QmV32DKyK3ZNxLivV6iqgA",
+       "Status": "ACCEPTED"
+      }
+     ]
+    }
+   }
+  }
+ ]
+}

@@ -1,7 +1,8 @@
 """Работа по Директу 03.12.2026 (задачи 2, 3, 5, 9 из ../../tasks/2026-12-03-seo-direct.md).
-usage: python3 -I apply.py backup | safe | spend
+usage: python3 -I apply.py backup | safe | spend | drr
   safe  : площадки, минус-слова бренда, новые фразы бренда (денег сверх лимитов не тратит)
-  spend : РСЯ на оплату за клики (лимит 2 300 ₽ в неделю), ретаргетинг недельный лимит 25 000 ₽"""
+  spend : РСЯ на оплату за клики (лимит 2 300 ₽ в неделю), ретаргетинг недельный лимит 25 000 ₽
+  drr   : ДРР в стратегиях 20 → 16% (решение 03.12: не выше 20% с НДС; Директ считает расход без НДС 22%, 16 × 1,22 = 19,52%)"""
 import json, sys
 sys.path.insert(0, "../ny20-rebuild-2026-12")
 from dapi import call, check
@@ -57,4 +58,24 @@ def spend():
     print("ретаргетинг: недельный лимит 25 000 ₽, ДРР 20% без изменений")
 
 
-{"backup": backup, "safe": safe, "spend": spend}[sys.argv[1]]()
+CRR = 16  # целое число процентов; 16,4 API не принимает
+
+
+def drr():
+    check(call("campaigns", "update", {"Campaigns": [{"Id": FEED, "UnifiedCampaign": {"BiddingStrategy": {
+        "Search": {"BiddingStrategyType": "PAY_FOR_CONVERSION_CRR",
+                   "PayForConversionCrr": {"Crr": CRR, "GoalId": 570909880, "WeeklySpendLimit": 15000 * 10 ** 6, "BudgetType": "WEEKLY_BUDGET"}},
+        "Network": {"BiddingStrategyType": "NETWORK_DEFAULT"}}}}]}), "UpdateResults")
+    check(call("campaigns", "update", {"Campaigns": [{"Id": RET, "UnifiedCampaign": {"BiddingStrategy": {
+        "Search": {"BiddingStrategyType": "SERVING_OFF"},
+        "Network": {"BiddingStrategyType": "PAY_FOR_CONVERSION_CRR",
+                    "PayForConversionCrr": {"Crr": CRR, "GoalId": 570909880, "WeeklySpendLimit": 25000 * 10 ** 6, "BudgetType": "WEEKLY_BUDGET"}}}}}]}), "UpdateResults")
+    for c in call("campaigns", "get", {"SelectionCriteria": {"Ids": [FEED, RET]}, "FieldNames": ["Id", "Name", "State"],
+                                       "UnifiedCampaignFieldNames": ["BiddingStrategy"]})["Campaigns"]:
+        bs = c["UnifiedCampaign"]["BiddingStrategy"]
+        side = bs["Search"] if bs["Search"]["BiddingStrategyType"] == "PAY_FOR_CONVERSION_CRR" else bs["Network"]
+        p = side["PayForConversionCrr"]
+        print(c["Id"], c["Name"], c["State"], "ДРР", p["Crr"], "цель", p["GoalId"], "лимит", p["WeeklySpendLimit"] // 10 ** 6)
+
+
+{"backup": backup, "safe": safe, "spend": spend, "drr": drr}[sys.argv[1]]()

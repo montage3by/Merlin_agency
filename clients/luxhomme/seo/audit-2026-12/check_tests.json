@@ -1,0 +1,248 @@
+{
+ "/nesushchestvuyushchaya-stranica-xyz": {
+  "code": 200,
+  "redirect": "",
+  "title": "Luxhommè — бытовая техника для жизни",
+  "canonical": "",
+  "robots": "index, follow",
+  "ctype": "",
+  "xrobots": ""
+ },
+ "/blog/xyz-net-takoj": {
+  "code": 200,
+  "redirect": "",
+  "title": "Luxhommè — бытовая техника для жизни",
+  "canonical": "",
+  "robots": "index, follow",
+  "ctype": "",
+  "xrobots": ""
+ },
+ "/products/test-123": {
+  "code": 200,
+  "redirect": "",
+  "title": "Товар | Luxhommè",
+  "canonical": "",
+  "robots": "index, follow",
+  "ctype": "",
+  "xrobots": ""
+ },
+ "/catalog/xyz-123": {
+  "code": 404,
+  "redirect": "",
+  "title": "Страница не найдена — Luxhommè",
+  "canonical": "",
+  "robots": "noindex, follow",
+  "ctype": "",
+  "xrobots": ""
+ },
+ "/products/white-wooden-chair": {
+  "code": 200,
+  "redirect": "",
+  "title": "Товар | Luxhommè",
+  "canonical": "",
+  "robots": "index, follow",
+  "ctype": "",
+  "xrobots": ""
+ },
+ "/my-account-2": {
+  "code": 200,
+  "redirect": "",
+  "title": "Luxhommè — бытовая техника для жизни",
+  "canonical": "",
+  "robots": "index, follow",
+  "ctype": "",
+  "xrobots": ""
+ },
+ "/vi": {
+  "code": 200,
+  "redirect": "",
+  "title": "Luxhommè — бытовая техника для жизни",
+  "canonical": "",
+  "robots": "index, follow",
+  "ctype": "",
+  "xrobots": ""
+ },
+ "/product/coffee": {
+  "code": 308,
+  "redirect": "https://luxhomme.store/products/coffee",
+  "title": "",
+  "canonical": "",
+  "robots": "",
+  "ctype": "",
+  "xrobots": ""
+ },
+ "/id": {
+  "code": 200,
+  "redirect": "",
+  "title": "Luxhommè — бытовая техника для жизни",
+  "canonical": "",
+  "robots": "index, follow",
+  "ctype": "",
+  "xrobots": ""
+ },
+ "/products/podarochnyj-sertifikat-1": {
+  "code": 200,
+  "redirect": "",
+  "title": "Товар | Luxhommè",
+  "canonical": "",
+  "robots": "index, follow",
+  "ctype": "",
+  "xrobots": ""
+ },
+ "/catalog/vibroplatformy": {
+  "code": 404,
+  "redirect": "",
+  "title": "Страница не найдена — Luxhommè",
+  "canonical": "",
+  "robots": "noindex, follow",
+  "ctype": "",
+  "xrobots": ""
+ },
+ "/catalog/roboty-mojshhiki-okon": {
+  "code": 404,
+  "redirect": "",
+  "title": "Страница не найдена — Luxhommè",
+  "canonical": "",
+  "robots": "noindex, follow",
+  "ctype": "",
+  "xrobots": ""
+ },
+ "/llms.txt": {
+  "code": 200,
+  "redirect": "",
+  "title": "Luxhommè — бытовая техника для жизни",
+  "canonical": "",
+  "robots": "index, follow",
+  "ctype": "",
+  "xrobots": ""
+ },
+ "/comments/feed/": {
+  "code": 308,
+  "redirect": "https://luxhomme.store/comments/feed",
+  "title": "",
+  "canonical": "",
+  "robots": "",
+  "ctype": "",
+  "xrobots": ""
+ },
+ "/blog/aerogril-ili-duhovka": {
+  "code": 200,
+  "redirect": "",
+  "title": "Аэрогриль или духовка: что лучше для повседневной готовки | Luxhommè",
+  "canonical": "https://luxhomme.store/blog/aerogril-ili-duhovka",
+  "robots": "index, follow",
+  "ctype": "",
+  "xrobots": ""
+ },
+ "/catalog?series=kitchen": {
+  "code": 200,
+  "redirect": "",
+  "title": "Каталог бытовой техники Luxhommè",
+  "canonical": "",
+  "robots": "noindex, follow",
+  "ctype": "",
+  "xrobots": ""
+ },
+ "/?utm_source=test": {
+  "code": 200,
+  "redirect": "",
+  "title": "Luxhommè — бытовая техника для жизни | Luxhommè",
+  "canonical": "https://luxhomme.store",
+  "robots": "index, follow",
+  "ctype": "",
+  "xrobots": ""
+ },
+ "/about": {
+  "code": 200,
+  "redirect": "",
+  "title": "О нас | Luxhommè | Luxhommè",
+  "canonical": "https://luxhomme.store/about",
+  "robots": "index, follow",
+  "ctype": "",
+  "xrobots": ""
+ },
+ "/delivery": {
+  "code": 200,
+  "redirect": "",
+  "title": "Доставка и оплата | Luxhommè | Luxhommè",
+  "canonical": "https://luxhomme.store/delivery",
+  "robots": "index, follow",
+  "ctype": "",
+  "xrobots": ""
+ },
+ "/service": {
+  "code": 200,
+  "redirect": "",
+  "title": "Сервис и гарантия | Luxhommè | Luxhommè",
+  "canonical": "https://luxhomme.store/service",
+  "robots": "index, follow",
+  "ctype": "",
+  "xrobots": ""
+ },
+ "/contacts": {
+  "code": 200,
+  "redirect": "",
+  "title": "Luxhommè — бытовая техника для жизни",
+  "canonical": "",
+  "robots": "index, follow",
+  "ctype": "",
+  "xrobots": ""
+ },
+ "/guarantee": {
+  "code": 200,
+  "redirect": "",
+  "title": "Luxhommè — бытовая техника для жизни",
+  "canonical": "",
+  "robots": "index, follow",
+  "ctype": "",
+  "xrobots": ""
+ },
+ "/garantiya": {
+  "code": 200,
+  "redirect": "",
+  "title": "Luxhommè — бытовая техника для жизни",
+  "canonical": "",
+  "robots": "index, follow",
+  "ctype": "",
+  "xrobots": ""
+ },
+ "/oplata": {
+  "code": 200,
+  "redirect": "",
+  "title": "Luxhommè — бытовая техника для жизни",
+  "canonical": "",
+  "robots": "index, follow",
+  "ctype": "",
+  "xrobots": ""
+ },
+ "mirror http://luxhomme.store/": {
+  "code": 301,
+  "redirect": "https://luxhomme.store/"
+ },
+ "mirror https://www.luxhomme.store/": {
+  "code": 0,
+  "redirect": ""
+ },
+ "mirror http://www.luxhomme.store/": {
+  "code": 0,
+  "redirect": ""
+ },
+ "mirror https://luxhomme.ru/": {
+  "code": 0,
+  "redirect": ""
+ },
+ "mirror https://luxhomme.store/catalog/": {
+  "code": 308,
+  "redirect": "https://luxhomme.store/catalog"
+ },
+ "robots.txt": "HTTP/1.1 200 OK\r\nConnection: close\r\nTransfer-Encoding: chunked\r\nCache-Control: public, max-age=0, must-revalidate\r\nContent-Security-Policy-Report-Only: default-src 'self'; script-src 'self' 'unsafe-inline' 'unsafe-eval' https://www.googletagmanager.com https://mc.yandex.ru https://embed.tawk.to https://pay.yandex.ru https://cdn-ru.bitrix24.ru https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://pay.yandex.ru; img-src 'self' data: blob: https:; font-src 'self' data: https://pay.yandex.ru; connect-src 'self' https://www.google-analytics.com https://mc.yandex.ru https://pay.yandex.ru https://*.bitrix24.ru wss:; frame-src 'self' https://embed.tawk.to https://pay.yandex.ru https://challenges.cloudflare.com; object-src 'none'; base-uri 'self'; form-action 'self'\r\nContent-Type: text/plain\r\nDate: Thu, 03 Dec 2026 08:17:51 GMT\r\nPermissions-Policy: camera=(), microphone=(), geolocation=()\r\nReferrer-Policy: strict-origin-when-cross-origin\r\nServer: Apache/2.4.68 (Debian)\r\nStrict-Transport-Security: max-age=63072000; includeSubDomains; preload\r\nVary: rsc,next-router-state-tree,next-router-prefetch,next-router-segment-prefetch,Accept-Encoding\r\nX-Content-Type-Options: nosniff\r\nX-Dns-Prefetch-Control: on\r\nX-Frame-Options: SAMEORIGIN\r\nX-Nextjs-Cache: HIT\r\n\r\nUser-Agent: *\nAllow: /\nDisallow: /api/\nDisallow: /profile/\nDisallow: /orders/\nDisallow: /loyalty/\nDisallow: /reviews/\nDisallow: /cart/\nDisallow: /checkout/\nDisallow: /search/\nDisallow: /login/\nDisallow: /register/\nDisallow: /forgot-password/\n\nUser-Agent: GPTBot\nAllow: /\n\nUser-Agent: ChatGPT-User\nAllow: /\n\nUser-Agent: ClaudeBot\nAllow: /\n\nUser-Agent: PerplexityBot\nAllow: /\n\nUser-Agent: Google-Extended\nDisallow: /\n\nUser-Agent: Yandex\nAllow: /\nDisallow: /api/\nDisallow: /profile/\nDisallow: /orders/\nDisallow: /loyalty/\nDisallow: /reviews/\nDisallow: /cart/\nDisallow: /checkout/\nDisallow: /search/\nDisallow: /login/\nDisallow: /register/\nDisallow: /forgot-password/\n\nHost: https://luxhomme.store\nSitemap: https://luxhomme.store/sitemap.xml\n",
+ "sitemap": {
+  "count": 35,
+  "blog": 0,
+  "lastmod": 31,
+  "sub": []
+ },
+ "mobile_home_h1": [
+  "Исполняйте желания."
+ ]
+}

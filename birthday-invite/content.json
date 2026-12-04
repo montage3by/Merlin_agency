@@ -16,22 +16,87 @@
     "lead": "Будет торт, шарики, музыка и очень много обнимашек. Без вас — никак."
   },
   "story": [
-    { "photo": "sea", "label": "Лето", "caption": "Первое море и первые камушки" },
-    { "photo": "pumpkin", "label": "Осень", "caption": "Обнимаю тыкву, потому что могу" },
-    { "photo": "godik", "label": "1 год", "caption": "Сел на коня и поехал расти" },
-    { "photo": "piano", "label": "Сейчас", "caption": "Пишу хиты на синтезаторе" }
+    {
+      "photo": "sea",
+      "label": "Лето",
+      "caption": "Первое море и первые камушки"
+    },
+    {
+      "photo": "pumpkin",
+      "label": "Осень",
+      "caption": "Обнимаю тыкву, потому что могу"
+    },
+    {
+      "photo": "godik",
+      "label": "1 год",
+      "caption": "Сел на коня и поехал расти"
+    },
+    {
+      "photo": "piano",
+      "label": "Сейчас",
+      "caption": "Пишу хиты на синтезаторе"
+    }
   ],
   "wishlist": {
     "intro": "Любые подарки приветствуются, а самый главный — вы рядом. Этот список просто для вашего удобства, чтобы был ориентир.",
     "howto": "Если хотите подарить что-то отсюда, нажмите «Я подарю» — подарок пометится как занятый, и никто не принесёт такой же.",
     "items": [
-      { "id": "gift-1", "title": "Подарок №1", "note": "", "price": "", "url": "https://ozon.ru/t/OuC9Wi1", "image": "" },
-      { "id": "gift-2", "title": "Подарок №2", "note": "", "price": "", "url": "https://ozon.ru/t/ovBJUHD", "image": "" },
-      { "id": "gift-3", "title": "Подарок №3", "note": "", "price": "", "url": "https://ozon.ru/t/8LtdEgP", "image": "" },
-      { "id": "gift-4", "title": "Подарок №4", "note": "", "price": "", "url": "https://www.wildberries.ru/catalog/1425929282/detail.aspx?size=2131383796", "image": "" },
-      { "id": "gift-5", "title": "Подарок №5", "note": "", "price": "", "url": "https://ozon.ru/t/1NIgC4r", "image": "" },
-      { "id": "gift-6", "title": "Подарок №6", "note": "", "price": "", "url": "https://ozon.ru/t/t6jG27q", "image": "" },
-      { "id": "gift-7", "title": "Подарок №7", "note": "", "price": "", "url": "https://ozon.ru/t/wfAbPz6", "image": "" }
+      {
+        "id": "gift-1",
+        "title": "Магнитная игра «Чудо-пиццерия»",
+        "note": "",
+        "price": "",
+        "url": "https://ozon.ru/t/OuC9Wi1",
+        "image": ""
+      },
+      {
+        "id": "gift-2",
+        "title": "Подарок №2",
+        "note": "",
+        "price": "",
+        "url": "https://ozon.ru/t/ovBJUHD",
+        "image": ""
+      },
+      {
+        "id": "gift-3",
+        "title": "Mideer «Цветное окно», 115 деталей",
+        "note": "",
+        "price": "",
+        "url": "https://ozon.ru/t/8LtdEgP",
+        "image": ""
+      },
+      {
+        "id": "gift-4",
+        "title": "Подарок №4",
+        "note": "",
+        "price": "",
+        "url": "https://www.wildberries.ru/catalog/1425929282/detail.aspx?size=2131383796",
+        "image": ""
+      },
+      {
+        "id": "gift-5",
+        "title": "Деревянный набор «Город кубиков», 127 деталей",
+        "note": "",
+        "price": "",
+        "url": "https://ozon.ru/t/1NIgC4r",
+        "image": ""
+      },
+      {
+        "id": "gift-6",
+        "title": "Подарок №6",
+        "note": "",
+        "price": "",
+        "url": "https://ozon.ru/t/t6jG27q",
+        "image": ""
+      },
+      {
+        "id": "gift-7",
+        "title": "Крупный конструктор Bauer, 143 кубика",
+        "note": "",
+        "price": "",
+        "url": "https://ozon.ru/t/wfAbPz6",
+        "image": ""
+      }
     ]
   },
   "outro": {

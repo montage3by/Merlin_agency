@@ -1,0 +1,7126 @@
+{
+ "all": [
+  {
+   "area": "Moscow and Moscow Oblast",
+   "city": "Moscow",
+   "m": [
+    1033.0,
+    100.0,
+    934993.0,
+    44.0
+   ]
+  },
+  {
+   "area": "Saint-Petersburg and Leningrad Oblast",
+   "city": "Saint Petersburg",
+   "m": [
+    475.0,
+    29.0,
+    359628.0,
+    15.0
+   ]
+  },
+  {
+   "area": "Not specified",
+   "city": null,
+   "m": [
+    365.0,
+    30.0,
+    276869.0,
+    5.0
+   ]
+  },
+  {
+   "area": "Moscow and Moscow Oblast",
+   "city": null,
+   "m": [
+    174.0,
+    19.0,
+    158507.0,
+    6.0
+   ]
+  },
+  {
+   "area": "Sverdlovsk Oblast",
+   "city": "Yekaterinburg",
+   "m": [
+    163.0,
+    10.0,
+    103672.0,
+    7.0
+   ]
+  },
+  {
+   "area": "Samara Oblast",
+   "city": "Samara",
+   "m": [
+    161.0,
+    13.0,
+    127441.0,
+    4.0
+   ]
+  },
+  {
+   "area": "Nizhny Novgorod Oblast",
+   "city": "Nizhny Novgorod",
+   "m": [
+    147.0,
+    8.0,
+    45031.0,
+    3.0
+   ]
+  },
+  {
+   "area": "Republic of Tatarstan",
+   "city": "Kazan",
+   "m": [
+    129.0,
+    6.0,
+    56835.0,
+    3.0
+   ]
+  },
+  {
+   "area": "Kaliningrad Oblast",
+   "city": "Kaliningrad",
+   "m": [
+    126.0,
+    5.0,
+    74739.0,
+    2.0
+   ]
+  },
+  {
+   "area": "Novosibirsk Oblast",
+   "city": "Novosibirsk",
+   "m": [
+    121.0,
+    16.0,
+    141896.0,
+    3.0
+   ]
+  },
+  {
+   "area": "Chelyabinsk Oblast",
+   "city": "Chelyabinsk",
+   "m": [
+    97.0,
+    4.0,
+    32664.0,
+    2.0
+   ]
+  },
+  {
+   "area": "Krasnodar Krai",
+   "city": "Krasnodar",
+   "m": [
+    97.0,
+    7.0,
+    50742.0,
+    2.0
+   ]
+  },
+  {
+   "area": "Moscow and Moscow Oblast",
+   "city": "Domodedovo",
+   "m": [
+    72.0,
+    5.0,
+    50405.0,
+    7.0
+   ]
+  },
+  {
+   "area": "Volgograd Oblast",
+   "city": "Volgograd",
+   "m": [
+    68.0,
+    4.0,
+    35141.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Voronezh Oblast",
+   "city": "Voronezh",
+   "m": [
+    60.0,
+    11.0,
+    139893.0,
+    2.0
+   ]
+  },
+  {
+   "area": "Krasnoyarsk Krai",
+   "city": "Krasnoyarsk",
+   "m": [
+    59.0,
+    7.0,
+    54220.0,
+    3.0
+   ]
+  },
+  {
+   "area": "Rostov Oblast",
+   "city": "Rostov-na-Donu",
+   "m": [
+    58.0,
+    2.0,
+    15268.0,
+    1.0
+   ]
+  },
+  {
+   "area": "Primorsky Krai",
+   "city": "Vladivostok",
+   "m": [
+    53.0,
+    1.0,
+    15095.0,
+    1.0
+   ]
+  },
+  {
+   "area": "Stavropol Krai",
+   "city": "Stavropol",
+   "m": [
+    53.0,
+    5.0,
+    41421.0,
+    1.0
+   ]
+  },
+  {
+   "area": "Saratov Oblast",
+   "city": "Saratov",
+   "m": [
+    43.0,
+    2.0,
+    30035.0,
+    2.0
+   ]
+  },
+  {
+   "area": "Tver Oblast",
+   "city": "Tver",
+   "m": [
+    43.0,
+    3.0,
+    18246.0,
+    1.0
+   ]
+  },
+  {
+   "area": "Perm Krai",
+   "city": "Perm",
+   "m": [
+    41.0,
+    3.0,
+    14236.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Republic of Bashkortostan",
+   "city": "Ufa",
+   "m": [
+    39.0,
+    1.0,
+    13559.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Khabarovsk Krai",
+   "city": "Khabarovsk",
+   "m": [
+    38.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Kostroma Oblast",
+   "city": "Kostroma",
+   "m": [
+    34.0,
+    6.0,
+    102590.0,
+    3.0
+   ]
+  },
+  {
+   "area": "Sverdlovsk Oblast",
+   "city": "Sysert",
+   "m": [
+    33.0,
+    2.0,
+    32030.0,
+    2.0
+   ]
+  },
+  {
+   "area": "Saint-Petersburg and Leningrad Oblast",
+   "city": null,
+   "m": [
+    32.0,
+    1.0,
+    4333.0,
+    1.0
+   ]
+  },
+  {
+   "area": "Yaroslavl Oblast",
+   "city": "Yaroslavl",
+   "m": [
+    30.0,
+    3.0,
+    16334.0,
+    3.0
+   ]
+  },
+  {
+   "area": "Lipetsk Oblast",
+   "city": "Lipetsk",
+   "m": [
+    28.0,
+    1.0,
+    7286.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Belgorod Oblast",
+   "city": "Belgorod",
+   "m": [
+    24.0,
+    2.0,
+    22711.0,
+    1.0
+   ]
+  },
+  {
+   "area": "Krasnodar Krai",
+   "city": null,
+   "m": [
+    24.0,
+    1.0,
+    6057.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Krasnodar Krai",
+   "city": "Sochi",
+   "m": [
+    24.0,
+    2.0,
+    26259.0,
+    2.0
+   ]
+  },
+  {
+   "area": "Ryazan Oblast",
+   "city": "Ryazan",
+   "m": [
+    24.0,
+    3.0,
+    33243.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Tambov Oblast",
+   "city": "Tambov",
+   "m": [
+    24.0,
+    1.0,
+    11193.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Ulyanovsk Oblast",
+   "city": "Ulyanovsk",
+   "m": [
+    24.0,
+    5.0,
+    23947.0,
+    4.0
+   ]
+  },
+  {
+   "area": "Minsk District",
+   "city": "Minsk",
+   "m": [
+    23.0,
+    1.0,
+    500.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Arkhangel'skaya Oblast'",
+   "city": "Arkhangelsk",
+   "m": [
+    22.0,
+    1.0,
+    10554.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Primorsky Krai",
+   "city": null,
+   "m": [
+    22.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Rostov Oblast",
+   "city": "Taganrog",
+   "m": [
+    22.0,
+    3.0,
+    9680.0,
+    1.0
+   ]
+  },
+  {
+   "area": "Bryansk Oblast",
+   "city": "Bryansk",
+   "m": [
+    21.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Kamchatka Krai",
+   "city": "Petropavlovsk",
+   "m": [
+    21.0,
+    2.0,
+    9400.0,
+    1.0
+   ]
+  },
+  {
+   "area": "Republic of Bashkortostan",
+   "city": null,
+   "m": [
+    21.0,
+    3.0,
+    23743.0,
+    2.0
+   ]
+  },
+  {
+   "area": "Smolensk Oblast",
+   "city": "Smolensk",
+   "m": [
+    21.0,
+    1.0,
+    13716.0,
+    1.0
+   ]
+  },
+  {
+   "area": "Tula Oblast",
+   "city": "Tula",
+   "m": [
+    20.0,
+    2.0,
+    23838.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Sverdlovsk Oblast",
+   "city": null,
+   "m": [
+    18.0,
+    2.0,
+    37683.0,
+    1.0
+   ]
+  },
+  {
+   "area": "Altai Krai",
+   "city": "Barnaul",
+   "m": [
+    17.0,
+    4.0,
+    44912.0,
+    1.0
+   ]
+  },
+  {
+   "area": "Irkutsk Oblast",
+   "city": "Irkutsk",
+   "m": [
+    17.0,
+    1.0,
+    19491.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Moscow and Moscow Oblast",
+   "city": "Balashiha",
+   "m": [
+    17.0,
+    1.0,
+    500.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Omsk Oblast",
+   "city": "Omsk",
+   "m": [
+    17.0,
+    1.0,
+    15944.0,
+    1.0
+   ]
+  },
+  {
+   "area": "Republic of Tatarstan",
+   "city": null,
+   "m": [
+    17.0,
+    1.0,
+    500.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Yaroslavl Oblast",
+   "city": null,
+   "m": [
+    17.0,
+    1.0,
+    4389.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Penza Oblast",
+   "city": "Penza",
+   "m": [
+    16.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Samara Oblast",
+   "city": "Togliatti",
+   "m": [
+    16.0,
+    1.0,
+    13863.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Sverdlovsk Oblast",
+   "city": "Nizhniy Tagil",
+   "m": [
+    16.0,
+    2.0,
+    30408.0,
+    1.0
+   ]
+  },
+  {
+   "area": "Belgorod Oblast",
+   "city": null,
+   "m": [
+    15.0,
+    1.0,
+    11893.0,
+    2.0
+   ]
+  },
+  {
+   "area": "Kursk Oblast",
+   "city": "Kursk",
+   "m": [
+    15.0,
+    1.0,
+    7860.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Tyumen Oblast",
+   "city": "Tyumen",
+   "m": [
+    14.0,
+    1.0,
+    7286.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Udmurt Republic",
+   "city": "Izhevsk",
+   "m": [
+    13.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Voronezh Oblast",
+   "city": null,
+   "m": [
+    13.0,
+    3.0,
+    42104.0,
+    1.0
+   ]
+  },
+  {
+   "area": "Hesse",
+   "city": "Frankfurt am Main",
+   "m": [
+    12.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Kemerovo Oblast",
+   "city": "Kemerovo",
+   "m": [
+    12.0,
+    2.0,
+    9580.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Moscow and Moscow Oblast",
+   "city": "Shelkovo",
+   "m": [
+    12.0,
+    2.0,
+    25290.0,
+    1.0
+   ]
+  },
+  {
+   "area": "Moscow and Moscow Oblast",
+   "city": "Solnechnogorsk",
+   "m": [
+    12.0,
+    2.0,
+    13291.0,
+    1.0
+   ]
+  },
+  {
+   "area": "Republic of Mordovia",
+   "city": "Saransk",
+   "m": [
+    12.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Rostov Oblast",
+   "city": null,
+   "m": [
+    12.0,
+    2.0,
+    26020.0,
+    5.0
+   ]
+  },
+  {
+   "area": "Zabaykalsky Krai",
+   "city": "Chita",
+   "m": [
+    12.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Chuvash Republic",
+   "city": "Cheboksary",
+   "m": [
+    11.0,
+    1.0,
+    11863.0,
+    1.0
+   ]
+  },
+  {
+   "area": "Kaluga Oblast",
+   "city": "Kaluga",
+   "m": [
+    11.0,
+    2.0,
+    13484.0,
+    1.0
+   ]
+  },
+  {
+   "area": "Nizhny Novgorod Oblast",
+   "city": null,
+   "m": [
+    11.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Sakhalin District",
+   "city": "Yuzhno-Sakhalinsk",
+   "m": [
+    11.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Vladimir Oblast",
+   "city": "Vladimir",
+   "m": [
+    11.0,
+    1.0,
+    15228.0,
+    0.0
+   ]
+  },
+  {
+   "area": "District of Columbia",
+   "city": "Washington",
+   "m": [
+    10.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Kaluga Oblast",
+   "city": null,
+   "m": [
+    10.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Khanty-Mansi Autonomous Okrug — Yugra",
+   "city": "Surgut",
+   "m": [
+    10.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Kirov Oblast",
+   "city": "Kirov",
+   "m": [
+    10.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Pskov Oblast",
+   "city": "Pskov",
+   "m": [
+    10.0,
+    1.0,
+    5036.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Republic of Crimea",
+   "city": "Simferopol",
+   "m": [
+    10.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Samara Oblast",
+   "city": null,
+   "m": [
+    10.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Arkhangel'skaya Oblast'",
+   "city": "Severodvinsk",
+   "m": [
+    9.0,
+    1.0,
+    7701.0,
+    1.0
+   ]
+  },
+  {
+   "area": "Brest District",
+   "city": "Brest",
+   "m": [
+    9.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Moscow and Moscow Oblast",
+   "city": "Noginsk",
+   "m": [
+    9.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Murmansk Oblast",
+   "city": "Murmansk",
+   "m": [
+    9.0,
+    1.0,
+    11893.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Noord-Holland",
+   "city": "Amsterdam",
+   "m": [
+    9.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Vologda Oblast",
+   "city": "Cherepovets",
+   "m": [
+    9.0,
+    1.0,
+    15586.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Kemerovo Oblast",
+   "city": "Novokuznetsk",
+   "m": [
+    8.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Moscow and Moscow Oblast",
+   "city": "Himki",
+   "m": [
+    8.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Moscow and Moscow Oblast",
+   "city": "Lubercy",
+   "m": [
+    8.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Moscow and Moscow Oblast",
+   "city": "Odincovo",
+   "m": [
+    8.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Moscow and Moscow Oblast",
+   "city": "Podolsk",
+   "m": [
+    8.0,
+    1.0,
+    500.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Tomsk District",
+   "city": "Tomsk",
+   "m": [
+    8.0,
+    1.0,
+    13559.0,
+    1.0
+   ]
+  },
+  {
+   "area": "Tyumen Oblast",
+   "city": null,
+   "m": [
+    8.0,
+    1.0,
+    5343.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Uusimaa",
+   "city": "Helsinki",
+   "m": [
+    8.0,
+    3.0,
+    44358.0,
+    2.0
+   ]
+  },
+  {
+   "area": "Astrakhan Oblast",
+   "city": "Astrahan",
+   "m": [
+    7.0,
+    1.0,
+    13724.0,
+    1.0
+   ]
+  },
+  {
+   "area": "Chelyabinsk Oblast",
+   "city": "Magnitogorsk",
+   "m": [
+    7.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Lipetsk Oblast",
+   "city": null,
+   "m": [
+    7.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Oryol Oblast",
+   "city": "Orel",
+   "m": [
+    7.0,
+    1.0,
+    500.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Republic of Dagestan",
+   "city": "Makhachkala",
+   "m": [
+    7.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Sverdlovsk Oblast",
+   "city": "Verhnyaya Pyshma",
+   "m": [
+    7.0,
+    1.0,
+    6507.0,
+    1.0
+   ]
+  },
+  {
+   "area": "Vologda Oblast",
+   "city": "Vologda",
+   "m": [
+    7.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Yamalo-Nenets Autonomous Okrug",
+   "city": "Salekhard",
+   "m": [
+    7.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Yaroslavl Oblast",
+   "city": "Rybinsk",
+   "m": [
+    7.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Ararat",
+   "city": "Vedi",
+   "m": [
+    6.0,
+    1.0,
+    4939.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Belgorod Oblast",
+   "city": "Stariy Oskol",
+   "m": [
+    6.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Ivanovo Oblast",
+   "city": "Ivanovo",
+   "m": [
+    6.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Kaluga Oblast",
+   "city": "Obninsk",
+   "m": [
+    6.0,
+    1.0,
+    13391.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Kamchatka Krai",
+   "city": "Elizovo",
+   "m": [
+    6.0,
+    1.0,
+    500.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Kurgan Oblast",
+   "city": "Kurgan",
+   "m": [
+    6.0,
+    1.0,
+    7861.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Masovian Voivodeship",
+   "city": "Warsaw",
+   "m": [
+    6.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Moscow and Moscow Oblast",
+   "city": "Ramenskoe",
+   "m": [
+    6.0,
+    1.0,
+    13480.0,
+    2.0
+   ]
+  },
+  {
+   "area": "Nizhny Novgorod Oblast",
+   "city": "Dzerzhinsk",
+   "m": [
+    6.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Novgorod Oblast",
+   "city": "Veliky Novgorod",
+   "m": [
+    6.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Republic of Crimea",
+   "city": null,
+   "m": [
+    6.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Republic of Crimea",
+   "city": "Sevastopol",
+   "m": [
+    6.0,
+    1.0,
+    4971.0,
+    1.0
+   ]
+  },
+  {
+   "area": "Republic of Karelia",
+   "city": "Petrozavodsk",
+   "m": [
+    6.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Republic of North Ossetia — Alania",
+   "city": "Vladikavkaz",
+   "m": [
+    6.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Republic of Tatarstan",
+   "city": "Naberezhnye Chelny",
+   "m": [
+    6.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Sverdlovsk Oblast",
+   "city": "Kamensk-Uralskiy",
+   "m": [
+    6.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Udmurt Republic",
+   "city": null,
+   "m": [
+    6.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Amur Oblast",
+   "city": "Blagoveshchensk",
+   "m": [
+    5.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Chechen Republic",
+   "city": "Grozniy",
+   "m": [
+    5.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Kemerovo Oblast",
+   "city": null,
+   "m": [
+    5.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Khanty-Mansi Autonomous Okrug — Yugra",
+   "city": "Nizhnevartovsk",
+   "m": [
+    5.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Krasnodar Krai",
+   "city": "Gelendgik",
+   "m": [
+    5.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Moscow and Moscow Oblast",
+   "city": "Fryazino",
+   "m": [
+    5.0,
+    1.0,
+    11429.0,
+    2.0
+   ]
+  },
+  {
+   "area": "Moscow and Moscow Oblast",
+   "city": "Stupino",
+   "m": [
+    5.0,
+    1.0,
+    4843.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Republic of Buryatia",
+   "city": "Ulan-Ude",
+   "m": [
+    5.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Sakha (Yakutia) Republic",
+   "city": null,
+   "m": [
+    5.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Stavropol Krai",
+   "city": null,
+   "m": [
+    5.0,
+    1.0,
+    12970.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Stavropol Krai",
+   "city": "Essentuky",
+   "m": [
+    5.0,
+    3.0,
+    20605.0,
+    1.0
+   ]
+  },
+  {
+   "area": "Sverdlovsk Oblast",
+   "city": "Aramil",
+   "m": [
+    5.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Sverdlovsk Oblast",
+   "city": "Krasnoturinsk",
+   "m": [
+    5.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Arkhangel'skaya Oblast'",
+   "city": null,
+   "m": [
+    4.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Chelyabinsk Oblast",
+   "city": "Kopeysk",
+   "m": [
+    4.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Irkutsk Oblast",
+   "city": null,
+   "m": [
+    4.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Komi Republic",
+   "city": "Syktyvkar",
+   "m": [
+    4.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Krasnoyarsk Krai",
+   "city": null,
+   "m": [
+    4.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Moscow and Moscow Oblast",
+   "city": "Dmitrov",
+   "m": [
+    4.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Moscow and Moscow Oblast",
+   "city": "Istra",
+   "m": [
+    4.0,
+    1.0,
+    7230.0,
+    1.0
+   ]
+  },
+  {
+   "area": "Moscow and Moscow Oblast",
+   "city": "Losino-Petrovsky",
+   "m": [
+    4.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Moscow and Moscow Oblast",
+   "city": "Vidnoe",
+   "m": [
+    4.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Moscow and Moscow Oblast",
+   "city": "Voskresensk",
+   "m": [
+    4.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Novosibirsk Oblast",
+   "city": null,
+   "m": [
+    4.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Pskov Oblast",
+   "city": "Velikie Luky",
+   "m": [
+    4.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Republic of Crimea",
+   "city": "Feodosia",
+   "m": [
+    4.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Republic of Karelia",
+   "city": "Kostomucsha",
+   "m": [
+    4.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Republic of Mordovia",
+   "city": "Kovylkino",
+   "m": [
+    4.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Republic of Tatarstan",
+   "city": "Nizhnekamsk",
+   "m": [
+    4.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Saint-Petersburg and Leningrad Oblast",
+   "city": "Kirovsk",
+   "m": [
+    4.0,
+    2.0,
+    49524.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Smolensk Oblast",
+   "city": null,
+   "m": [
+    4.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Stavropol Krai",
+   "city": "Pyatigorsk",
+   "m": [
+    4.0,
+    1.0,
+    17295.0,
+    0.0
+   ]
+  },
+  {
+   "area": "The Kabardino-Balkar Republic",
+   "city": "Nalchik",
+   "m": [
+    4.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Tver Oblast",
+   "city": "Ostashkov",
+   "m": [
+    4.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Ulyanovsk Oblast",
+   "city": "Dimitrovgrad",
+   "m": [
+    4.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Zabaykalsky Krai",
+   "city": null,
+   "m": [
+    4.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Hong Kong",
+   "city": "Hong Kong",
+   "m": [
+    3.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Irkutsk Oblast",
+   "city": "Angarsk",
+   "m": [
+    3.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Irkutsk Oblast",
+   "city": "Bratsk",
+   "m": [
+    3.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Kaliningrad Oblast",
+   "city": "Pionersky",
+   "m": [
+    3.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Krasnoyarsk Krai",
+   "city": "Norilsk",
+   "m": [
+    3.0,
+    1.0,
+    17656.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Kurgan Oblast",
+   "city": null,
+   "m": [
+    3.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Kursk Oblast",
+   "city": null,
+   "m": [
+    3.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Mari El Republic",
+   "city": "Yoshkar-Ola",
+   "m": [
+    3.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Moscow and Moscow Oblast",
+   "city": "Naro-Fominsk",
+   "m": [
+    3.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Moscow and Moscow Oblast",
+   "city": "Ruza",
+   "m": [
+    3.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Moscow and Moscow Oblast",
+   "city": "Zhukovskiy",
+   "m": [
+    3.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Orenburg Oblast",
+   "city": "Orenburg",
+   "m": [
+    3.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Republic of Bashkortostan",
+   "city": "Sterlitamak",
+   "m": [
+    3.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Republic of Dagestan",
+   "city": null,
+   "m": [
+    3.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Rostov Oblast",
+   "city": "Bataysk",
+   "m": [
+    3.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Rostov Oblast",
+   "city": "Donetsk",
+   "m": [
+    3.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Saint-Petersburg and Leningrad Oblast",
+   "city": "Gatchina",
+   "m": [
+    3.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Saint-Petersburg and Leningrad Oblast",
+   "city": "Kingisepp",
+   "m": [
+    3.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Sakha (Yakutia) Republic",
+   "city": "Yakutsk",
+   "m": [
+    3.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Stockholm County",
+   "city": "Stockholm",
+   "m": [
+    3.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "The Kabardino-Balkar Republic",
+   "city": "Mayskiy",
+   "m": [
+    3.0,
+    2.0,
+    31844.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Tver Oblast",
+   "city": null,
+   "m": [
+    3.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Yaroslavl Oblast",
+   "city": "Danilov",
+   "m": [
+    3.0,
+    1.0,
+    4711.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Область не определена",
+   "city": "Paris",
+   "m": [
+    3.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Altai Krai",
+   "city": null,
+   "m": [
+    2.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Altai Krai",
+   "city": "Biysk",
+   "m": [
+    2.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Amur Oblast",
+   "city": null,
+   "m": [
+    2.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Belgrade District",
+   "city": "Belgrade",
+   "m": [
+    2.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Chelyabinsk Oblast",
+   "city": "Zlatoust",
+   "m": [
+    2.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Chuvash Republic",
+   "city": "Novocheboksarsk",
+   "m": [
+    2.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Commonwealth of Virginia",
+   "city": null,
+   "m": [
+    2.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "County Antrim",
+   "city": "Belfast",
+   "m": [
+    2.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Grodno District",
+   "city": "Grodno",
+   "m": [
+    2.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Kaluga Oblast",
+   "city": "Jukoff",
+   "m": [
+    2.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Khabarovsk Krai",
+   "city": null,
+   "m": [
+    2.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Krasnodar Krai",
+   "city": "Anapa",
+   "m": [
+    2.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Krasnodar Krai",
+   "city": "Timashovsk",
+   "m": [
+    2.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Krasnoyarsk Krai",
+   "city": "Achinsk",
+   "m": [
+    2.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Magadan District",
+   "city": null,
+   "m": [
+    2.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Magadan District",
+   "city": "Magadan",
+   "m": [
+    2.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Moscow and Moscow Oblast",
+   "city": "Beloozerskij",
+   "m": [
+    2.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Moscow and Moscow Oblast",
+   "city": "Dedovsk",
+   "m": [
+    2.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Moscow and Moscow Oblast",
+   "city": "Dolgoprudniy",
+   "m": [
+    2.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Moscow and Moscow Oblast",
+   "city": "Kashira",
+   "m": [
+    2.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Moscow and Moscow Oblast",
+   "city": "Klin",
+   "m": [
+    2.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Moscow and Moscow Oblast",
+   "city": "Korolev",
+   "m": [
+    2.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Moscow and Moscow Oblast",
+   "city": "Krasnoarmeysk",
+   "m": [
+    2.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Moscow and Moscow Oblast",
+   "city": "Orehovo-Zuevo",
+   "m": [
+    2.0,
+    1.0,
+    7193.0,
+    1.0
+   ]
+  },
+  {
+   "area": "Moscow and Moscow Oblast",
+   "city": "Reutov",
+   "m": [
+    2.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Moscow and Moscow Oblast",
+   "city": "Sergiev Posad",
+   "m": [
+    2.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Nizhny Novgorod Oblast",
+   "city": "Kstovo",
+   "m": [
+    2.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Primorsky Krai",
+   "city": "Ussuriysk",
+   "m": [
+    2.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Republic of Adygea",
+   "city": null,
+   "m": [
+    2.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Republic of Bashkortostan",
+   "city": "Oktyabrsky",
+   "m": [
+    2.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Republic of Bashkortostan",
+   "city": "Salavat",
+   "m": [
+    2.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Republic of Dagestan",
+   "city": "Kaspiysk",
+   "m": [
+    2.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Republic of Kalmykia",
+   "city": "Elista",
+   "m": [
+    2.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Republic of North Ossetia — Alania",
+   "city": null,
+   "m": [
+    2.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Republic of Tatarstan",
+   "city": "Almetyevsk",
+   "m": [
+    2.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Rostov Oblast",
+   "city": "Novocherkassk",
+   "m": [
+    2.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Ryazan Oblast",
+   "city": null,
+   "m": [
+    2.0,
+    1.0,
+    5371.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Saint-Petersburg and Leningrad Oblast",
+   "city": "Murino",
+   "m": [
+    2.0,
+    1.0,
+    4989.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Sakha (Yakutia) Republic",
+   "city": "Nerungri",
+   "m": [
+    2.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Sakhalin District",
+   "city": "Nevelsk",
+   "m": [
+    2.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Samara Oblast",
+   "city": "Chapaevsk",
+   "m": [
+    2.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Samara Oblast",
+   "city": "Syzran",
+   "m": [
+    2.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Saratov Oblast",
+   "city": "Balakovo",
+   "m": [
+    2.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Saratov Oblast",
+   "city": "Engels",
+   "m": [
+    2.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "State of Texas",
+   "city": null,
+   "m": [
+    2.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Stavropol Krai",
+   "city": "Georgievsk",
+   "m": [
+    2.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Stavropol Krai",
+   "city": "Mikhaylovsk",
+   "m": [
+    2.0,
+    1.0,
+    7693.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Sverdlovsk Oblast",
+   "city": "Revda",
+   "m": [
+    2.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Sverdlovsk Oblast",
+   "city": "Serov",
+   "m": [
+    2.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Tula Oblast",
+   "city": "Novomoskovsk",
+   "m": [
+    2.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Turkestan District",
+   "city": "Chimkent",
+   "m": [
+    2.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Udmurt Republic",
+   "city": "Glazov",
+   "m": [
+    2.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Vladimir Oblast",
+   "city": null,
+   "m": [
+    2.0,
+    1.0,
+    5432.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Vladimir Oblast",
+   "city": "Kolchugino",
+   "m": [
+    2.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Vladimir Oblast",
+   "city": "Kovrov",
+   "m": [
+    2.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Volgograd Oblast",
+   "city": null,
+   "m": [
+    2.0,
+    1.0,
+    4790.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Yamalo-Nenets Autonomous Okrug",
+   "city": "Noviy Urengoy",
+   "m": [
+    2.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Yamalo-Nenets Autonomous Okrug",
+   "city": "Noyabrsk",
+   "m": [
+    2.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Область не определена",
+   "city": "Bishkek",
+   "m": [
+    2.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Область не определена",
+   "city": "Bucharest",
+   "m": [
+    2.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Область не определена",
+   "city": "Chisinau",
+   "m": [
+    2.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Область не определена",
+   "city": "Singapore",
+   "m": [
+    2.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Область не определена",
+   "city": "Yerevan",
+   "m": [
+    2.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Akmolinsk District",
+   "city": "Astana",
+   "m": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Aland Islands",
+   "city": "Mariehamn",
+   "m": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Alma-Ata District",
+   "city": "Almaty",
+   "m": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Altai Republic",
+   "city": null,
+   "m": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Amur Oblast",
+   "city": "Belogorsk",
+   "m": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Amur Oblast",
+   "city": "Raychihinsk",
+   "m": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Andalusia",
+   "city": "Seville",
+   "m": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Brandenburg",
+   "city": null,
+   "m": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Central District",
+   "city": "Petah Tikva",
+   "m": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Chelyabinsk Oblast",
+   "city": null,
+   "m": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Chelyabinsk Oblast",
+   "city": "Chebarkul",
+   "m": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Chelyabinsk Oblast",
+   "city": "Minyar",
+   "m": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Chelyabinsk Oblast",
+   "city": "Ozersk",
+   "m": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Chelyabinsk Oblast",
+   "city": "Ugnouralsk",
+   "m": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Community of Madrid",
+   "city": "Madrid",
+   "m": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Free State of Bavaria",
+   "city": "Rosenheim",
+   "m": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Gomel District",
+   "city": "Gomel",
+   "m": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Irkutsk Oblast",
+   "city": "Bodaybo",
+   "m": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Irkutsk Oblast",
+   "city": "Sayansk",
+   "m": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Irkutsk Oblast",
+   "city": "Ust-Kut",
+   "m": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Ivanovo Oblast",
+   "city": "Shuya",
+   "m": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Kaliningrad Oblast",
+   "city": "Baltiysk",
+   "m": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Kaliningrad Oblast",
+   "city": "Gvardeysk",
+   "m": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Kaliningrad Oblast",
+   "city": "Zelenogradsk",
+   "m": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Kaluga Oblast",
+   "city": "Byelousovo",
+   "m": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Kaluga Oblast",
+   "city": "Maloyaroslavets",
+   "m": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Kamchatka Krai",
+   "city": null,
+   "m": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Kamchatka Krai",
+   "city": "Viluchinsk",
+   "m": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Karachay-Cherkess Republic",
+   "city": "Cherkessk",
+   "m": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Kemerovo Oblast",
+   "city": "Belovo",
+   "m": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Kemerovo Oblast",
+   "city": "Kiselevsk",
+   "m": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Kemerovo Oblast",
+   "city": "Mezgdurechensk",
+   "m": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Kemerovo Oblast",
+   "city": "Prokopevsk",
+   "m": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Kemerovo Oblast",
+   "city": "Topki",
+   "m": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Khabarovsk Krai",
+   "city": "Amursk",
+   "m": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Khabarovsk Krai",
+   "city": "Bikin",
+   "m": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Khabarovsk Krai",
+   "city": "Komsomolsk-at-Amur",
+   "m": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Khanty-Mansi Autonomous Okrug — Yugra",
+   "city": null,
+   "m": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Khanty-Mansi Autonomous Okrug — Yugra",
+   "city": "Kogalym",
+   "m": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Khanty-Mansi Autonomous Okrug — Yugra",
+   "city": "Megion",
+   "m": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Khanty-Mansi Autonomous Okrug — Yugra",
+   "city": "Nefteugansk",
+   "m": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Khanty-Mansi Autonomous Okrug — Yugra",
+   "city": "Ugorsk",
+   "m": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Kirov Oblast",
+   "city": "Kirovo-Chepetsk",
+   "m": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Kirov Oblast",
+   "city": "Sovetsk",
+   "m": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Kirov Oblast",
+   "city": "Zuevka",
+   "m": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Komi Republic",
+   "city": null,
+   "m": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Komi Republic",
+   "city": "Vorkuta",
+   "m": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Kostroma Oblast",
+   "city": null,
+   "m": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Kotayk",
+   "city": "Abovyan",
+   "m": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Krasnodar Krai",
+   "city": "Abinsk",
+   "m": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Krasnodar Krai",
+   "city": "Gulkevichi",
+   "m": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Krasnodar Krai",
+   "city": "Khadyzhensk",
+   "m": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Krasnodar Krai",
+   "city": "Kropotkin",
+   "m": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Krasnodar Krai",
+   "city": "Novorossiysk",
+   "m": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Krasnodar Krai",
+   "city": "Slavyansk-na-Kubani",
+   "m": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Krasnodar Krai",
+   "city": "Ust-Labinsk",
+   "m": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Krasnoyarsk Krai",
+   "city": "Dudinka",
+   "m": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Krasnoyarsk Krai",
+   "city": "Kansk",
+   "m": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Krasnoyarsk Krai",
+   "city": "Minusinsk",
+   "m": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Krasnoyarsk Krai",
+   "city": "Sharypovo",
+   "m": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Krasnoyarsk Krai",
+   "city": "Zheleznogorsk",
+   "m": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Limassol District",
+   "city": "Limassol",
+   "m": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Minsk District",
+   "city": null,
+   "m": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Moscow and Moscow Oblast",
+   "city": "Aprelevka",
+   "m": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Moscow and Moscow Oblast",
+   "city": "Elektrostal",
+   "m": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Moscow and Moscow Oblast",
+   "city": "Krasnogorsk",
+   "m": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Moscow and Moscow Oblast",
+   "city": "Krasnoznamensk",
+   "m": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Moscow and Moscow Oblast",
+   "city": "Lobnja",
+   "m": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Moscow and Moscow Oblast",
+   "city": "Lytkarino",
+   "m": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Moscow and Moscow Oblast",
+   "city": "Mozhaysk",
+   "m": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Moscow and Moscow Oblast",
+   "city": "Mytischi",
+   "m": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Moscow and Moscow Oblast",
+   "city": "Protvino",
+   "m": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Moscow and Moscow Oblast",
+   "city": "Pushkino",
+   "m": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Moscow and Moscow Oblast",
+   "city": "Roshal'",
+   "m": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Moscow and Moscow Oblast",
+   "city": "Serpuhov",
+   "m": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Moscow and Moscow Oblast",
+   "city": "Taldom",
+   "m": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Moscow and Moscow Oblast",
+   "city": "Zaraysk",
+   "m": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Murmansk Oblast",
+   "city": null,
+   "m": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Murmansk Oblast",
+   "city": "Kandalaksha",
+   "m": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Murmansk Oblast",
+   "city": "Severomorsk",
+   "m": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Murmansk Oblast",
+   "city": "Zapolyarni",
+   "m": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Nizhny Novgorod Oblast",
+   "city": "Balakhna",
+   "m": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Nizhny Novgorod Oblast",
+   "city": "Gorodets",
+   "m": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Nizhny Novgorod Oblast",
+   "city": "Vyksa",
+   "m": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Noord-Brabant",
+   "city": null,
+   "m": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "North Rhine-Westphalia",
+   "city": "Bad Salzuflen",
+   "m": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "North Rhine-Westphalia",
+   "city": "Voerde",
+   "m": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "North Yorkshire County",
+   "city": "Richmond",
+   "m": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Novgorod Oblast",
+   "city": "Borovichy",
+   "m": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Novosibirsk Oblast",
+   "city": "Berdsk",
+   "m": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Novosibirsk Oblast",
+   "city": "Ob",
+   "m": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Omsk Oblast",
+   "city": null,
+   "m": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Omsk Oblast",
+   "city": "Kalachinsk",
+   "m": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Orenburg Oblast",
+   "city": null,
+   "m": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Orenburg Oblast",
+   "city": "Novotroitsk",
+   "m": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Orenburg Oblast",
+   "city": "Orsk",
+   "m": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Penza Oblast",
+   "city": null,
+   "m": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Penza Oblast",
+   "city": "Kamenka",
+   "m": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Perm Krai",
+   "city": null,
+   "m": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Perm Krai",
+   "city": "Chaikovsky",
+   "m": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Perm Krai",
+   "city": "Solikamsk",
+   "m": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Phuket Province",
+   "city": "Phuket",
+   "m": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Primorsky Krai",
+   "city": "Nahodka",
+   "m": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Republic of Adygea",
+   "city": "Maykop",
+   "m": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Republic of Bashkortostan",
+   "city": "Mezhgorye",
+   "m": [
+    1.0,
+    1.0,
+    27791.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Republic of Bashkortostan",
+   "city": "Tuymazy",
+   "m": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Republic of Buryatia",
+   "city": "Kyahta",
+   "m": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Republic of Crimea",
+   "city": "Kerch",
+   "m": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Republic of Crimea",
+   "city": "Yalta",
+   "m": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Republic of Dagestan",
+   "city": "Derbent",
+   "m": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Republic of Ingushetia",
+   "city": "Karabulak",
+   "m": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Republic of Khakassia",
+   "city": null,
+   "m": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Republic of Khakassia",
+   "city": "Sayanogorsk",
+   "m": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Republic of Tatarstan",
+   "city": "Agryz",
+   "m": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Republic of Tatarstan",
+   "city": "Leninogorsk",
+   "m": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Republic of Tatarstan",
+   "city": "Zelenodolsk",
+   "m": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Rostov Oblast",
+   "city": "Aksay",
+   "m": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Rostov Oblast",
+   "city": "Azov",
+   "m": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Rostov Oblast",
+   "city": "Kamensk-Shakhtinsky",
+   "m": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Rostov Oblast",
+   "city": "Konstantinovsk",
+   "m": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Rostov Oblast",
+   "city": "Millerovo",
+   "m": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Rostov Oblast",
+   "city": "Salsk",
+   "m": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Rostov Oblast",
+   "city": "Semikarakorsk",
+   "m": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Rostov Oblast",
+   "city": "Tsimliansk",
+   "m": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Rostov Oblast",
+   "city": "Volgodonsk",
+   "m": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Ryazan Oblast",
+   "city": "Rybnoe",
+   "m": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Saint-Petersburg and Leningrad Oblast",
+   "city": "Luga",
+   "m": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Saint-Petersburg and Leningrad Oblast",
+   "city": "Sertolovo",
+   "m": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Saint-Petersburg and Leningrad Oblast",
+   "city": "Sosnoviy Bor",
+   "m": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Sakhalin District",
+   "city": "Aniva",
+   "m": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Sakhalin District",
+   "city": "Holmsk",
+   "m": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Sakhalin District",
+   "city": "Korsakov",
+   "m": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Saratov Oblast",
+   "city": null,
+   "m": [
+    1.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "area": "Saratov Oblast",
+   "city": "Rtischevo",
+   "m": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Smolensk Oblast",
+   "city": "Safonovo",
+   "m": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "State of California",
+   "city": "Los Angeles",
+   "m": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "State of Delaware",
+   "city": null,
+   "m": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "State of New Jersey",
+   "city": "Trenton",
+   "m": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "State of Wien",
+   "city": "Vienna",
+   "m": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Stavropol Krai",
+   "city": "Mineralniye Vodi",
+   "m": [
+    1.0,
+    1.0,
+    12375.0,
+    1.0
+   ]
+  },
+  {
+   "area": "Surat Thani Province",
+   "city": null,
+   "m": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Sverdlovsk Oblast",
+   "city": "Alapaevsk",
+   "m": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Sverdlovsk Oblast",
+   "city": "Asbest",
+   "m": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Sverdlovsk Oblast",
+   "city": "Kamyshlov",
+   "m": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Sverdlovsk Oblast",
+   "city": "Krasnoufimsk",
+   "m": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Sverdlovsk Oblast",
+   "city": "Novouralsk",
+   "m": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Sverdlovsk Oblast",
+   "city": "Pervouralsk",
+   "m": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Sverdlovsk Oblast",
+   "city": "Tavda",
+   "m": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Tambov Oblast",
+   "city": null,
+   "m": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Tambov Oblast",
+   "city": "Kotovsk",
+   "m": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Tel Aviv District",
+   "city": "Tel Aviv",
+   "m": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Tomsk District",
+   "city": null,
+   "m": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Tver Oblast",
+   "city": "Konakovo",
+   "m": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Tyumen Oblast",
+   "city": "Tobolsk",
+   "m": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Tyumen Oblast",
+   "city": "Zavodoukovsk",
+   "m": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Tyva Republic",
+   "city": "Kyzyl",
+   "m": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Udmurt Republic",
+   "city": "Sarapul",
+   "m": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Uusimaa",
+   "city": null,
+   "m": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Uusimaa",
+   "city": "Vantaa",
+   "m": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Vitebsk District",
+   "city": "Vitebsk",
+   "m": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Vladimir Oblast",
+   "city": "Sobinka",
+   "m": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Volgograd Oblast",
+   "city": "Kamishin",
+   "m": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Vologda Oblast",
+   "city": "Sokol",
+   "m": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Yamalo-Nenets Autonomous Okrug",
+   "city": null,
+   "m": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Yamalo-Nenets Autonomous Okrug",
+   "city": "Gubkinskiy",
+   "m": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Yaroslavl Oblast",
+   "city": "Gavrilov-Yam",
+   "m": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Yaroslavl Oblast",
+   "city": "Tutaev",
+   "m": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Zabaykalsky Krai",
+   "city": "Krasnokamensk",
+   "m": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Zuid-Holland",
+   "city": "The Hague",
+   "m": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Область не определена",
+   "city": "Brussels",
+   "m": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Область не определена",
+   "city": "Da Nang",
+   "m": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Область не определена",
+   "city": "Dushanbe",
+   "m": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Область не определена",
+   "city": "Ho Chi Minh",
+   "m": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Область не определена",
+   "city": "Johannesburg",
+   "m": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Область не определена",
+   "city": "Kuala Lumpur",
+   "m": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Область не определена",
+   "city": "London",
+   "m": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Область не определена",
+   "city": "Rabat",
+   "m": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Область не определена",
+   "city": "Tbilisi",
+   "m": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  }
+ ],
+ "ad": [
+  {
+   "area": "Moscow and Moscow Oblast",
+   "city": "Moscow",
+   "m": [
+    158.0,
+    21.0,
+    224177.0,
+    10.0
+   ]
+  },
+  {
+   "area": "Saint-Petersburg and Leningrad Oblast",
+   "city": "Saint Petersburg",
+   "m": [
+    91.0,
+    7.0,
+    133025.0,
+    4.0
+   ]
+  },
+  {
+   "area": "Krasnoyarsk Krai",
+   "city": "Krasnoyarsk",
+   "m": [
+    31.0,
+    2.0,
+    23780.0,
+    2.0
+   ]
+  },
+  {
+   "area": "Kostroma Oblast",
+   "city": "Kostroma",
+   "m": [
+    28.0,
+    6.0,
+    102590.0,
+    3.0
+   ]
+  },
+  {
+   "area": "Not specified",
+   "city": null,
+   "m": [
+    27.0,
+    2.0,
+    10730.0,
+    1.0
+   ]
+  },
+  {
+   "area": "Moscow and Moscow Oblast",
+   "city": null,
+   "m": [
+    24.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Republic of Tatarstan",
+   "city": "Kazan",
+   "m": [
+    18.0,
+    1.0,
+    13559.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Nizhny Novgorod Oblast",
+   "city": "Nizhny Novgorod",
+   "m": [
+    16.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Sverdlovsk Oblast",
+   "city": "Yekaterinburg",
+   "m": [
+    16.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Novosibirsk Oblast",
+   "city": "Novosibirsk",
+   "m": [
+    14.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Republic of Bashkortostan",
+   "city": "Ufa",
+   "m": [
+    14.0,
+    1.0,
+    13559.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Rostov Oblast",
+   "city": "Rostov-na-Donu",
+   "m": [
+    14.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Krasnodar Krai",
+   "city": "Krasnodar",
+   "m": [
+    13.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Saint-Petersburg and Leningrad Oblast",
+   "city": null,
+   "m": [
+    13.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Voronezh Oblast",
+   "city": "Voronezh",
+   "m": [
+    11.0,
+    2.0,
+    18156.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Arkhangel'skaya Oblast'",
+   "city": "Arkhangelsk",
+   "m": [
+    10.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Chelyabinsk Oblast",
+   "city": "Chelyabinsk",
+   "m": [
+    10.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Kaluga Oblast",
+   "city": null,
+   "m": [
+    9.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Kamchatka Krai",
+   "city": "Petropavlovsk",
+   "m": [
+    9.0,
+    2.0,
+    9400.0,
+    1.0
+   ]
+  },
+  {
+   "area": "Moscow and Moscow Oblast",
+   "city": "Balashiha",
+   "m": [
+    9.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Saratov Oblast",
+   "city": "Saratov",
+   "m": [
+    9.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Altai Krai",
+   "city": "Barnaul",
+   "m": [
+    8.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Krasnodar Krai",
+   "city": null,
+   "m": [
+    8.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Primorsky Krai",
+   "city": "Vladivostok",
+   "m": [
+    8.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Samara Oblast",
+   "city": "Togliatti",
+   "m": [
+    8.0,
+    1.0,
+    13863.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Tula Oblast",
+   "city": "Tula",
+   "m": [
+    8.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Tver Oblast",
+   "city": "Tver",
+   "m": [
+    8.0,
+    2.0,
+    5313.0,
+    1.0
+   ]
+  },
+  {
+   "area": "Volgograd Oblast",
+   "city": "Volgograd",
+   "m": [
+    8.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Yaroslavl Oblast",
+   "city": null,
+   "m": [
+    8.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Kaliningrad Oblast",
+   "city": "Kaliningrad",
+   "m": [
+    7.0,
+    1.0,
+    7861.0,
+    1.0
+   ]
+  },
+  {
+   "area": "Kaluga Oblast",
+   "city": "Kaluga",
+   "m": [
+    7.0,
+    1.0,
+    6075.0,
+    1.0
+   ]
+  },
+  {
+   "area": "Stavropol Krai",
+   "city": "Stavropol",
+   "m": [
+    7.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Tambov Oblast",
+   "city": "Tambov",
+   "m": [
+    7.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Yaroslavl Oblast",
+   "city": "Yaroslavl",
+   "m": [
+    7.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Ivanovo Oblast",
+   "city": "Ivanovo",
+   "m": [
+    6.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Lipetsk Oblast",
+   "city": "Lipetsk",
+   "m": [
+    6.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Moscow and Moscow Oblast",
+   "city": "Himki",
+   "m": [
+    6.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Nizhny Novgorod Oblast",
+   "city": null,
+   "m": [
+    6.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Omsk Oblast",
+   "city": "Omsk",
+   "m": [
+    6.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Primorsky Krai",
+   "city": null,
+   "m": [
+    6.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Rostov Oblast",
+   "city": "Taganrog",
+   "m": [
+    6.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Ryazan Oblast",
+   "city": "Ryazan",
+   "m": [
+    6.0,
+    2.0,
+    25452.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Samara Oblast",
+   "city": "Samara",
+   "m": [
+    6.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Sverdlovsk Oblast",
+   "city": null,
+   "m": [
+    6.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Arkhangel'skaya Oblast'",
+   "city": "Severodvinsk",
+   "m": [
+    5.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Bryansk Oblast",
+   "city": "Bryansk",
+   "m": [
+    5.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Irkutsk Oblast",
+   "city": "Irkutsk",
+   "m": [
+    5.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Kemerovo Oblast",
+   "city": "Kemerovo",
+   "m": [
+    5.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Khanty-Mansi Autonomous Okrug — Yugra",
+   "city": "Surgut",
+   "m": [
+    5.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Penza Oblast",
+   "city": "Penza",
+   "m": [
+    5.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Perm Krai",
+   "city": "Perm",
+   "m": [
+    5.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Sakha (Yakutia) Republic",
+   "city": null,
+   "m": [
+    5.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Samara Oblast",
+   "city": null,
+   "m": [
+    5.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Udmurt Republic",
+   "city": null,
+   "m": [
+    5.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Vladimir Oblast",
+   "city": "Vladimir",
+   "m": [
+    5.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Voronezh Oblast",
+   "city": null,
+   "m": [
+    5.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Arkhangel'skaya Oblast'",
+   "city": null,
+   "m": [
+    4.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Chuvash Republic",
+   "city": "Cheboksary",
+   "m": [
+    4.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Irkutsk Oblast",
+   "city": null,
+   "m": [
+    4.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Kemerovo Oblast",
+   "city": "Novokuznetsk",
+   "m": [
+    4.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Krasnodar Krai",
+   "city": "Gelendgik",
+   "m": [
+    4.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Kurgan Oblast",
+   "city": "Kurgan",
+   "m": [
+    4.0,
+    1.0,
+    7861.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Kursk Oblast",
+   "city": "Kursk",
+   "m": [
+    4.0,
+    1.0,
+    7860.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Republic of Bashkortostan",
+   "city": null,
+   "m": [
+    4.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Republic of Crimea",
+   "city": "Sevastopol",
+   "m": [
+    4.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Republic of Karelia",
+   "city": "Kostomucsha",
+   "m": [
+    4.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Republic of Karelia",
+   "city": "Petrozavodsk",
+   "m": [
+    4.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Republic of Mordovia",
+   "city": "Kovylkino",
+   "m": [
+    4.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Republic of Tatarstan",
+   "city": null,
+   "m": [
+    4.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Republic of Tatarstan",
+   "city": "Nizhnekamsk",
+   "m": [
+    4.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Rostov Oblast",
+   "city": null,
+   "m": [
+    4.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Saint-Petersburg and Leningrad Oblast",
+   "city": "Kirovsk",
+   "m": [
+    4.0,
+    2.0,
+    49524.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Sakhalin District",
+   "city": "Yuzhno-Sakhalinsk",
+   "m": [
+    4.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Smolensk Oblast",
+   "city": "Smolensk",
+   "m": [
+    4.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Sverdlovsk Oblast",
+   "city": "Verhnyaya Pyshma",
+   "m": [
+    4.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Tver Oblast",
+   "city": "Ostashkov",
+   "m": [
+    4.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Tyumen Oblast",
+   "city": "Tyumen",
+   "m": [
+    4.0,
+    1.0,
+    7286.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Vologda Oblast",
+   "city": "Cherepovets",
+   "m": [
+    4.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Yaroslavl Oblast",
+   "city": "Rybinsk",
+   "m": [
+    4.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Zabaykalsky Krai",
+   "city": null,
+   "m": [
+    4.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Astrakhan Oblast",
+   "city": "Astrahan",
+   "m": [
+    3.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Belgorod Oblast",
+   "city": "Belgorod",
+   "m": [
+    3.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Chelyabinsk Oblast",
+   "city": "Magnitogorsk",
+   "m": [
+    3.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Irkutsk Oblast",
+   "city": "Angarsk",
+   "m": [
+    3.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Irkutsk Oblast",
+   "city": "Bratsk",
+   "m": [
+    3.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Kaliningrad Oblast",
+   "city": "Pionersky",
+   "m": [
+    3.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Khabarovsk Krai",
+   "city": "Khabarovsk",
+   "m": [
+    3.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Kirov Oblast",
+   "city": "Kirov",
+   "m": [
+    3.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Krasnoyarsk Krai",
+   "city": null,
+   "m": [
+    3.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Kursk Oblast",
+   "city": null,
+   "m": [
+    3.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Moscow and Moscow Oblast",
+   "city": "Domodedovo",
+   "m": [
+    3.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "area": "Moscow and Moscow Oblast",
+   "city": "Lubercy",
+   "m": [
+    3.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Moscow and Moscow Oblast",
+   "city": "Naro-Fominsk",
+   "m": [
+    3.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Moscow and Moscow Oblast",
+   "city": "Odincovo",
+   "m": [
+    3.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Moscow and Moscow Oblast",
+   "city": "Podolsk",
+   "m": [
+    3.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Moscow and Moscow Oblast",
+   "city": "Shelkovo",
+   "m": [
+    3.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Novosibirsk Oblast",
+   "city": null,
+   "m": [
+    3.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Republic of Bashkortostan",
+   "city": "Sterlitamak",
+   "m": [
+    3.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Republic of Crimea",
+   "city": null,
+   "m": [
+    3.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Rostov Oblast",
+   "city": "Bataysk",
+   "m": [
+    3.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Saint-Petersburg and Leningrad Oblast",
+   "city": "Kingisepp",
+   "m": [
+    3.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Smolensk Oblast",
+   "city": null,
+   "m": [
+    3.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Sverdlovsk Oblast",
+   "city": "Kamensk-Uralskiy",
+   "m": [
+    3.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "The Kabardino-Balkar Republic",
+   "city": "Nalchik",
+   "m": [
+    3.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Tyumen Oblast",
+   "city": null,
+   "m": [
+    3.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Ulyanovsk Oblast",
+   "city": "Dimitrovgrad",
+   "m": [
+    3.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Yamalo-Nenets Autonomous Okrug",
+   "city": "Salekhard",
+   "m": [
+    3.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Altai Krai",
+   "city": null,
+   "m": [
+    2.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Amur Oblast",
+   "city": null,
+   "m": [
+    2.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Amur Oblast",
+   "city": "Blagoveshchensk",
+   "m": [
+    2.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Belgorod Oblast",
+   "city": null,
+   "m": [
+    2.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Chelyabinsk Oblast",
+   "city": "Zlatoust",
+   "m": [
+    2.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Chuvash Republic",
+   "city": "Novocheboksarsk",
+   "m": [
+    2.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Kaluga Oblast",
+   "city": "Jukoff",
+   "m": [
+    2.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Kemerovo Oblast",
+   "city": null,
+   "m": [
+    2.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Khabarovsk Krai",
+   "city": null,
+   "m": [
+    2.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Khanty-Mansi Autonomous Okrug — Yugra",
+   "city": "Nizhnevartovsk",
+   "m": [
+    2.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Komi Republic",
+   "city": "Syktyvkar",
+   "m": [
+    2.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Krasnodar Krai",
+   "city": "Anapa",
+   "m": [
+    2.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Krasnodar Krai",
+   "city": "Sochi",
+   "m": [
+    2.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Krasnodar Krai",
+   "city": "Timashovsk",
+   "m": [
+    2.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Krasnoyarsk Krai",
+   "city": "Achinsk",
+   "m": [
+    2.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Krasnoyarsk Krai",
+   "city": "Norilsk",
+   "m": [
+    2.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Kurgan Oblast",
+   "city": null,
+   "m": [
+    2.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Lipetsk Oblast",
+   "city": null,
+   "m": [
+    2.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Magadan District",
+   "city": null,
+   "m": [
+    2.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Magadan District",
+   "city": "Magadan",
+   "m": [
+    2.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Moscow and Moscow Oblast",
+   "city": "Kashira",
+   "m": [
+    2.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Moscow and Moscow Oblast",
+   "city": "Losino-Petrovsky",
+   "m": [
+    2.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Moscow and Moscow Oblast",
+   "city": "Reutov",
+   "m": [
+    2.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Moscow and Moscow Oblast",
+   "city": "Voskresensk",
+   "m": [
+    2.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Nizhny Novgorod Oblast",
+   "city": "Kstovo",
+   "m": [
+    2.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Noord-Holland",
+   "city": "Amsterdam",
+   "m": [
+    2.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Primorsky Krai",
+   "city": "Ussuriysk",
+   "m": [
+    2.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Republic of Adygea",
+   "city": null,
+   "m": [
+    2.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Republic of Bashkortostan",
+   "city": "Salavat",
+   "m": [
+    2.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Republic of Buryatia",
+   "city": "Ulan-Ude",
+   "m": [
+    2.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Republic of Crimea",
+   "city": "Simferopol",
+   "m": [
+    2.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Republic of Dagestan",
+   "city": null,
+   "m": [
+    2.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Republic of Dagestan",
+   "city": "Makhachkala",
+   "m": [
+    2.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Republic of North Ossetia — Alania",
+   "city": null,
+   "m": [
+    2.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Republic of North Ossetia — Alania",
+   "city": "Vladikavkaz",
+   "m": [
+    2.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Rostov Oblast",
+   "city": "Donetsk",
+   "m": [
+    2.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Ryazan Oblast",
+   "city": null,
+   "m": [
+    2.0,
+    1.0,
+    5371.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Saint-Petersburg and Leningrad Oblast",
+   "city": "Gatchina",
+   "m": [
+    2.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Sakha (Yakutia) Republic",
+   "city": "Nerungri",
+   "m": [
+    2.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Sakhalin District",
+   "city": "Nevelsk",
+   "m": [
+    2.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Samara Oblast",
+   "city": "Chapaevsk",
+   "m": [
+    2.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Samara Oblast",
+   "city": "Syzran",
+   "m": [
+    2.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Saratov Oblast",
+   "city": "Balakovo",
+   "m": [
+    2.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Saratov Oblast",
+   "city": "Engels",
+   "m": [
+    2.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Stavropol Krai",
+   "city": "Essentuky",
+   "m": [
+    2.0,
+    1.0,
+    10979.0,
+    1.0
+   ]
+  },
+  {
+   "area": "Sverdlovsk Oblast",
+   "city": "Nizhniy Tagil",
+   "m": [
+    2.0,
+    1.0,
+    12933.0,
+    1.0
+   ]
+  },
+  {
+   "area": "Tula Oblast",
+   "city": "Novomoskovsk",
+   "m": [
+    2.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Tver Oblast",
+   "city": null,
+   "m": [
+    2.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Volgograd Oblast",
+   "city": null,
+   "m": [
+    2.0,
+    1.0,
+    4790.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Vologda Oblast",
+   "city": "Vologda",
+   "m": [
+    2.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Yamalo-Nenets Autonomous Okrug",
+   "city": "Noviy Urengoy",
+   "m": [
+    2.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Zabaykalsky Krai",
+   "city": "Chita",
+   "m": [
+    2.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Altai Krai",
+   "city": "Biysk",
+   "m": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Altai Republic",
+   "city": null,
+   "m": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Amur Oblast",
+   "city": "Belogorsk",
+   "m": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Amur Oblast",
+   "city": "Raychihinsk",
+   "m": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Belgorod Oblast",
+   "city": "Stariy Oskol",
+   "m": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Chelyabinsk Oblast",
+   "city": null,
+   "m": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Chelyabinsk Oblast",
+   "city": "Chebarkul",
+   "m": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Chelyabinsk Oblast",
+   "city": "Kopeysk",
+   "m": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Chelyabinsk Oblast",
+   "city": "Minyar",
+   "m": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Chelyabinsk Oblast",
+   "city": "Ozersk",
+   "m": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Chelyabinsk Oblast",
+   "city": "Ugnouralsk",
+   "m": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Community of Madrid",
+   "city": "Madrid",
+   "m": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Irkutsk Oblast",
+   "city": "Bodaybo",
+   "m": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Irkutsk Oblast",
+   "city": "Sayansk",
+   "m": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Irkutsk Oblast",
+   "city": "Ust-Kut",
+   "m": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Kaliningrad Oblast",
+   "city": "Baltiysk",
+   "m": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Kaliningrad Oblast",
+   "city": "Gvardeysk",
+   "m": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Kaliningrad Oblast",
+   "city": "Zelenogradsk",
+   "m": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Kaluga Oblast",
+   "city": "Byelousovo",
+   "m": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Kaluga Oblast",
+   "city": "Obninsk",
+   "m": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Kamchatka Krai",
+   "city": "Viluchinsk",
+   "m": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Karachay-Cherkess Republic",
+   "city": "Cherkessk",
+   "m": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Kemerovo Oblast",
+   "city": "Kiselevsk",
+   "m": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Kemerovo Oblast",
+   "city": "Mezgdurechensk",
+   "m": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Kemerovo Oblast",
+   "city": "Topki",
+   "m": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Khabarovsk Krai",
+   "city": "Amursk",
+   "m": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Khabarovsk Krai",
+   "city": "Bikin",
+   "m": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Khabarovsk Krai",
+   "city": "Komsomolsk-at-Amur",
+   "m": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Khanty-Mansi Autonomous Okrug — Yugra",
+   "city": null,
+   "m": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Khanty-Mansi Autonomous Okrug — Yugra",
+   "city": "Nefteugansk",
+   "m": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Khanty-Mansi Autonomous Okrug — Yugra",
+   "city": "Ugorsk",
+   "m": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Kirov Oblast",
+   "city": "Kirovo-Chepetsk",
+   "m": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Kirov Oblast",
+   "city": "Sovetsk",
+   "m": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Komi Republic",
+   "city": null,
+   "m": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Komi Republic",
+   "city": "Vorkuta",
+   "m": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Kostroma Oblast",
+   "city": null,
+   "m": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Krasnodar Krai",
+   "city": "Abinsk",
+   "m": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Krasnodar Krai",
+   "city": "Khadyzhensk",
+   "m": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Krasnodar Krai",
+   "city": "Kropotkin",
+   "m": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Krasnodar Krai",
+   "city": "Novorossiysk",
+   "m": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Krasnodar Krai",
+   "city": "Ust-Labinsk",
+   "m": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Krasnoyarsk Krai",
+   "city": "Kansk",
+   "m": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Krasnoyarsk Krai",
+   "city": "Minusinsk",
+   "m": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Krasnoyarsk Krai",
+   "city": "Sharypovo",
+   "m": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Mari El Republic",
+   "city": "Yoshkar-Ola",
+   "m": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Moscow and Moscow Oblast",
+   "city": "Aprelevka",
+   "m": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Moscow and Moscow Oblast",
+   "city": "Dmitrov",
+   "m": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Moscow and Moscow Oblast",
+   "city": "Dolgoprudniy",
+   "m": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Moscow and Moscow Oblast",
+   "city": "Elektrostal",
+   "m": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Moscow and Moscow Oblast",
+   "city": "Krasnoarmeysk",
+   "m": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Moscow and Moscow Oblast",
+   "city": "Lobnja",
+   "m": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Moscow and Moscow Oblast",
+   "city": "Lytkarino",
+   "m": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Moscow and Moscow Oblast",
+   "city": "Mozhaysk",
+   "m": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Moscow and Moscow Oblast",
+   "city": "Protvino",
+   "m": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Moscow and Moscow Oblast",
+   "city": "Ramenskoe",
+   "m": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Moscow and Moscow Oblast",
+   "city": "Roshal'",
+   "m": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Moscow and Moscow Oblast",
+   "city": "Serpuhov",
+   "m": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Moscow and Moscow Oblast",
+   "city": "Solnechnogorsk",
+   "m": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Moscow and Moscow Oblast",
+   "city": "Taldom",
+   "m": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Moscow and Moscow Oblast",
+   "city": "Vidnoe",
+   "m": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Moscow and Moscow Oblast",
+   "city": "Zaraysk",
+   "m": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Moscow and Moscow Oblast",
+   "city": "Zhukovskiy",
+   "m": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Murmansk Oblast",
+   "city": "Kandalaksha",
+   "m": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Murmansk Oblast",
+   "city": "Murmansk",
+   "m": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Murmansk Oblast",
+   "city": "Severomorsk",
+   "m": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Murmansk Oblast",
+   "city": "Zapolyarni",
+   "m": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Nizhny Novgorod Oblast",
+   "city": "Balakhna",
+   "m": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Nizhny Novgorod Oblast",
+   "city": "Gorodets",
+   "m": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Nizhny Novgorod Oblast",
+   "city": "Vyksa",
+   "m": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Novgorod Oblast",
+   "city": "Veliky Novgorod",
+   "m": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Novosibirsk Oblast",
+   "city": "Ob",
+   "m": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Omsk Oblast",
+   "city": "Kalachinsk",
+   "m": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Orenburg Oblast",
+   "city": "Novotroitsk",
+   "m": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Orenburg Oblast",
+   "city": "Orenburg",
+   "m": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Orenburg Oblast",
+   "city": "Orsk",
+   "m": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Oryol Oblast",
+   "city": "Orel",
+   "m": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Penza Oblast",
+   "city": null,
+   "m": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Penza Oblast",
+   "city": "Kamenka",
+   "m": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Perm Krai",
+   "city": null,
+   "m": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Perm Krai",
+   "city": "Solikamsk",
+   "m": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Primorsky Krai",
+   "city": "Nahodka",
+   "m": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Republic of Bashkortostan",
+   "city": "Mezhgorye",
+   "m": [
+    1.0,
+    1.0,
+    27791.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Republic of Bashkortostan",
+   "city": "Oktyabrsky",
+   "m": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Republic of Buryatia",
+   "city": "Kyahta",
+   "m": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Republic of Crimea",
+   "city": "Kerch",
+   "m": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Republic of Dagestan",
+   "city": "Derbent",
+   "m": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Republic of Dagestan",
+   "city": "Kaspiysk",
+   "m": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Republic of Ingushetia",
+   "city": "Karabulak",
+   "m": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Republic of Kalmykia",
+   "city": "Elista",
+   "m": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Republic of Khakassia",
+   "city": null,
+   "m": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Republic of Khakassia",
+   "city": "Sayanogorsk",
+   "m": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Republic of Tatarstan",
+   "city": "Agryz",
+   "m": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Republic of Tatarstan",
+   "city": "Almetyevsk",
+   "m": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Republic of Tatarstan",
+   "city": "Naberezhnye Chelny",
+   "m": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Republic of Tatarstan",
+   "city": "Zelenodolsk",
+   "m": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Rostov Oblast",
+   "city": "Azov",
+   "m": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Rostov Oblast",
+   "city": "Kamensk-Shakhtinsky",
+   "m": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Rostov Oblast",
+   "city": "Konstantinovsk",
+   "m": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Rostov Oblast",
+   "city": "Millerovo",
+   "m": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Rostov Oblast",
+   "city": "Salsk",
+   "m": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Ryazan Oblast",
+   "city": "Rybnoe",
+   "m": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Saint-Petersburg and Leningrad Oblast",
+   "city": "Sertolovo",
+   "m": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Sakhalin District",
+   "city": "Aniva",
+   "m": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Sakhalin District",
+   "city": "Holmsk",
+   "m": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Sakhalin District",
+   "city": "Korsakov",
+   "m": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Saratov Oblast",
+   "city": "Rtischevo",
+   "m": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Smolensk Oblast",
+   "city": "Safonovo",
+   "m": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Stavropol Krai",
+   "city": null,
+   "m": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Stavropol Krai",
+   "city": "Mikhaylovsk",
+   "m": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Stavropol Krai",
+   "city": "Mineralniye Vodi",
+   "m": [
+    1.0,
+    1.0,
+    12375.0,
+    1.0
+   ]
+  },
+  {
+   "area": "Sverdlovsk Oblast",
+   "city": "Asbest",
+   "m": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Sverdlovsk Oblast",
+   "city": "Kamyshlov",
+   "m": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Sverdlovsk Oblast",
+   "city": "Krasnoufimsk",
+   "m": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Sverdlovsk Oblast",
+   "city": "Novouralsk",
+   "m": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Sverdlovsk Oblast",
+   "city": "Pervouralsk",
+   "m": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Sverdlovsk Oblast",
+   "city": "Serov",
+   "m": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Sverdlovsk Oblast",
+   "city": "Tavda",
+   "m": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Tambov Oblast",
+   "city": null,
+   "m": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Tambov Oblast",
+   "city": "Kotovsk",
+   "m": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Tomsk District",
+   "city": null,
+   "m": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Tomsk District",
+   "city": "Tomsk",
+   "m": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Tver Oblast",
+   "city": "Konakovo",
+   "m": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Tyumen Oblast",
+   "city": "Tobolsk",
+   "m": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Tyumen Oblast",
+   "city": "Zavodoukovsk",
+   "m": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Tyva Republic",
+   "city": "Kyzyl",
+   "m": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Udmurt Republic",
+   "city": "Sarapul",
+   "m": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Ulyanovsk Oblast",
+   "city": "Ulyanovsk",
+   "m": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Vladimir Oblast",
+   "city": null,
+   "m": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Volgograd Oblast",
+   "city": "Kamishin",
+   "m": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Vologda Oblast",
+   "city": "Sokol",
+   "m": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Yamalo-Nenets Autonomous Okrug",
+   "city": "Noyabrsk",
+   "m": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Yaroslavl Oblast",
+   "city": "Gavrilov-Yam",
+   "m": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Yaroslavl Oblast",
+   "city": "Tutaev",
+   "m": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "area": "Zabaykalsky Krai",
+   "city": "Krasnokamensk",
+   "m": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  }
+ ]
+}

@@ -11,6 +11,8 @@ const ROOT = path.dirname(fileURLToPath(import.meta.url));
 const PUBLIC_DIR = path.join(ROOT, 'public');
 const DATA_DIR = process.env.DATA_DIR || path.join(ROOT, 'data');
 const DB_FILE = path.join(DATA_DIR, 'reservations.json');
+const OVERRIDES_FILE = path.join(DATA_DIR, 'overrides.json');
+const UPLOADS_DIR = path.join(DATA_DIR, 'uploads');
 const PORT = Number(process.env.PORT) || 3000;
 const ADMIN_KEY = process.env.ADMIN_KEY || '';
 
@@ -31,7 +33,12 @@ const MIME = {
 
 const content = JSON.parse(readFileSync(path.join(ROOT, 'content.json'), 'utf8'));
 const template = readFileSync(path.join(ROOT, 'index.html'), 'utf8');
-const itemsById = new Map(content.wishlist.items.map((i) => [i.id, i]));
+const adminTemplate = readFileSync(path.join(ROOT, 'admin.html'), 'utf8');
+const itemIds = new Set(content.wishlist.items.map((i) => i.id));
+
+// Правки подарков из админки (название, цена, фото) лежат на томе и накладываются поверх content.json.
+let overrides = {};
+const items = () => content.wishlist.items.map((i) => ({ ...i, ...(overrides[i.id] || {}) }));
 
 const esc = (s) =>
   String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]);
@@ -97,15 +104,15 @@ function renderStory() {
 }
 
 function renderWishlist() {
-  return content.wishlist.items
+  return items()
     .map((item, i) => {
       const store = storeOf(item.url);
       const num = String(i + 1).padStart(2, '0');
       const media = item.image
-        ? `<img src="${esc(item.image)}" alt="" loading="lazy">`
+        ? `<img src="${esc(item.image)}" alt="${esc(item.title)}" loading="lazy">`
         : `<span class="gift__num">${num}</span><svg class="gift__icon" viewBox="0 0 48 48" aria-hidden="true"><rect x="7" y="18" width="34" height="24" rx="3"/><rect x="4" y="12" width="40" height="8" rx="2"/><path d="M24 12v30M24 12c-3-6-12-8-12-2 0 3 6 2 12 2zM24 12c3-6 12-8 12-2 0 3-6 2-12 2z"/></svg>`;
       return `<article class="gift reveal" data-id="${esc(item.id)}" style="--i:${i}">
-          <div class="gift__media gift__media--${i % 5}">
+          <div class="gift__media gift__media--${i % 5}${item.image ? ' gift__media--photo' : ''}">
             ${media}
             <span class="chip chip--${store}">${STORE_NAMES[store]}</span>
             <span class="stamp" aria-hidden="true"></span>
@@ -132,7 +139,7 @@ function renderPage(req) {
   const clientData = {
     event: content.event,
     title: view.title,
-    wishlist: content.wishlist.items.map(({ id, title }) => ({ id, title })),
+    wishlist: items().map(({ id, title }) => ({ id, title })),
   };
   const raw = {
     json: JSON.stringify(clientData).replace(/</g, '\\u003c'),
@@ -159,23 +166,32 @@ async function loadDb() {
     if (err.code !== 'ENOENT') console.error('Не удалось прочитать брони:', err);
     db = {};
   }
+  await mkdir(UPLOADS_DIR, { recursive: true });
+  try {
+    overrides = JSON.parse(await readFile(OVERRIDES_FILE, 'utf8'));
+  } catch (err) {
+    if (err.code !== 'ENOENT') console.error('Не удалось прочитать правки подарков:', err);
+    overrides = {};
+  }
 }
 
-function persist() {
-  const snapshot = JSON.stringify(db, null, 2);
+function saveJson(file, data) {
+  const snapshot = JSON.stringify(data, null, 2);
   writeQueue = writeQueue.then(async () => {
-    const tmp = `${DB_FILE}.${process.pid}.tmp`;
+    const tmp = `${file}.${process.pid}.tmp`;
     await writeFile(tmp, snapshot);
-    await rename(tmp, DB_FILE);
+    await rename(tmp, file);
   });
   return writeQueue;
 }
+
+const persist = () => saveJson(DB_FILE, db);
 
 const hashToken = (t) => crypto.createHash('sha256').update(String(t)).digest('hex');
 
 function publicWishlist(token) {
   const mine = token ? hashToken(token) : null;
-  return content.wishlist.items.map((item) => {
+  return items().map((item) => {
     const r = db[item.id];
     return { id: item.id, reserved: Boolean(r), mine: Boolean(r && mine && r.tokenHash === mine) };
   });
@@ -193,12 +209,12 @@ function send(res, status, body, headers = {}) {
   res.end(isJson ? JSON.stringify(body) : body);
 }
 
-async function readJson(req) {
+async function readJson(req, limit = 10_000) {
   let size = 0;
   const chunks = [];
   for await (const chunk of req) {
     size += chunk.length;
-    if (size > 10_000) throw Object.assign(new Error('too large'), { status: 413 });
+    if (size > limit) throw Object.assign(new Error('too large'), { status: 413 });
     chunks.push(chunk);
   }
   try {
@@ -220,7 +236,7 @@ async function handleApi(req, res, url) {
   if (req.method === 'POST' && url.pathname === '/api/reserve') {
     if (!validToken(token)) return send(res, 400, { error: 'no_token' });
     const { id, name } = await readJson(req);
-    if (!itemsById.has(id)) return send(res, 404, { error: 'not_found' });
+    if (!itemIds.has(id)) return send(res, 404, { error: 'not_found' });
     if (db[id]) return send(res, 409, { error: 'taken', items: publicWishlist(token) });
     db[id] = {
       name: String(name || '').trim().slice(0, 80),
@@ -250,6 +266,32 @@ async function handleApi(req, res, url) {
     return send(res, 200, { ok: true });
   }
 
+  if (req.method === 'POST' && url.pathname === '/api/admin/item') {
+    if (!isAdmin(url)) return send(res, 403, { error: 'forbidden' });
+    const body = await readJson(req, 6_000_000);
+    if (!itemIds.has(body.id)) return send(res, 404, { error: 'not_found' });
+    const next = { ...(overrides[body.id] || {}) };
+    for (const field of ['title', 'price', 'note']) {
+      if (typeof body[field] === 'string') next[field] = body[field].trim().slice(0, 200);
+    }
+    if (typeof body.imageData === 'string') {
+      const m = body.imageData.match(/^data:image\/(jpeg|png|webp);base64,([A-Za-z0-9+/=]+)$/);
+      if (!m) return send(res, 400, { error: 'bad_image' });
+      const buf = Buffer.from(m[2], 'base64');
+      if (buf.length > 4_000_000) return send(res, 413, { error: 'too_large' });
+      const name = `${body.id}-${Date.now()}.${m[1] === 'jpeg' ? 'jpg' : m[1]}`;
+      await writeFile(path.join(UPLOADS_DIR, name), buf);
+      next.image = `/uploads/${name}`;
+    } else if (typeof body.imageUrl === 'string') {
+      const u = body.imageUrl.trim();
+      if (u && !/^https:\/\/\S+$/.test(u)) return send(res, 400, { error: 'bad_url' });
+      next.image = u;
+    }
+    overrides[body.id] = next;
+    await saveJson(OVERRIDES_FILE, overrides);
+    return send(res, 200, { item: items().find((i) => i.id === body.id) });
+  }
+
   return send(res, 404, { error: 'not_found' });
 }
 
@@ -259,27 +301,38 @@ function isAdmin(url) {
   return crypto.timingSafeEqual(Buffer.from(key), Buffer.from(ADMIN_KEY));
 }
 
-function renderAdmin(url) {
-  const rows = content.wishlist.items
-    .map((item) => {
-      const r = db[item.id];
-      const who = r ? esc(r.name || 'без имени') : '—';
-      const when = r ? new Date(r.at).toLocaleString('ru-RU', { timeZone: content.event.timeZone }) : '';
-      const btn = r ? `<button data-id="${esc(item.id)}">Снять бронь</button>` : '';
-      return `<tr class="${r ? 'on' : ''}"><td><a href="${esc(item.url)}" target="_blank" rel="noopener">${esc(item.title)}</a></td><td>${who}</td><td>${when}</td><td>${btn}</td></tr>`;
-    })
-    .join('');
-  const taken = content.wishlist.items.filter((i) => db[i.id]).length;
-  return `<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>Брони подарков</title>
-<style>body{font:15px/1.5 system-ui,sans-serif;margin:0;padding:24px;background:#f6efe6;color:#2a1e17}h1{font-size:22px;margin:0 0 4px}p{margin:0 0 20px;opacity:.7}
-table{width:100%;border-collapse:collapse;background:#fff;border-radius:16px;overflow:hidden}td,th{padding:12px 14px;text-align:left;border-bottom:1px solid #eee;vertical-align:top}
-tr.on td{background:#fff6e0}a{color:inherit}button{font:inherit;border:0;background:#2a1e17;color:#fff;border-radius:999px;padding:6px 14px;cursor:pointer}
-@media(max-width:600px){th:nth-child(3),td:nth-child(3){display:none}}</style></head><body>
-<h1>Брони подарков</h1><p>Забронировано ${taken} из ${content.wishlist.items.length}. Эта страница видна только по секретной ссылке.</p>
-<table><thead><tr><th>Подарок</th><th>Кто дарит</th><th>Когда</th><th></th></tr></thead><tbody>${rows}</tbody></table>
-<script>document.querySelectorAll('button[data-id]').forEach(b=>b.onclick=async()=>{if(!confirm('Снять бронь?'))return;
-await fetch('/api/admin/release'+location.search,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({id:b.dataset.id})});location.reload()})</script>
-</body></html>`;
+function renderAdmin() {
+  const data = items().map((item) => {
+    const r = db[item.id];
+    return {
+      id: item.id,
+      title: item.title,
+      price: item.price || '',
+      note: item.note || '',
+      url: item.url,
+      image: item.image || '',
+      reservedBy: r ? r.name || 'без имени' : null,
+      reservedAt: r ? new Date(r.at).toLocaleString('ru-RU', { timeZone: content.event.timeZone }) : null,
+    };
+  });
+  return adminTemplate.replace('{{json}}', () => JSON.stringify(data).replace(/</g, '\\u003c'));
+}
+
+async function serveUpload(req, res, name) {
+  if (!/^[\w-]+\.(jpg|png|webp)$/.test(name)) return send(res, 404, 'Not found');
+  const file = path.join(UPLOADS_DIR, name);
+  try {
+    const st = await stat(file);
+    res.writeHead(200, {
+      'Content-Type': MIME[path.extname(name)],
+      'Content-Length': st.size,
+      'Cache-Control': 'public, max-age=31536000, immutable',
+    });
+    if (req.method === 'HEAD') return res.end();
+    createReadStream(file).pipe(res);
+  } catch {
+    send(res, 404, 'Not found');
+  }
 }
 
 function renderIcs(req) {
@@ -352,8 +405,9 @@ const server = http.createServer(async (req, res) => {
     }
     if (url.pathname === '/admin') {
       if (!isAdmin(url)) return send(res, 404, 'Not found');
-      return send(res, 200, renderAdmin(url), { 'Content-Type': MIME['.html'] });
+      return send(res, 200, renderAdmin(), { 'Content-Type': MIME['.html'] });
     }
+    if (url.pathname.startsWith('/uploads/')) return await serveUpload(req, res, url.pathname.slice(9));
     if (url.pathname === '/healthz') return send(res, 200, 'ok');
     return await serveStatic(req, res, url);
   } catch (err) {

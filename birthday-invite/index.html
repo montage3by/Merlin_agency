@@ -1,0 +1,205 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>{{title}}</title>
+  <meta name="description" content="{{description}}">
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#F7F0E6">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="{{title}}">
+  <meta property="og:description" content="{{description}}">
+  <meta property="og:image" content="{{origin}}/img/og.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="/fonts/unbounded-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/fonts/manrope-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/fonts/fonts.css">
+  <link rel="stylesheet" href="/styles.css">
+  <script>document.documentElement.classList.add("js")</script>
+</head>
+<body>
+  <main>
+    <!-- HERO -->
+    <section class="hero" id="top">
+      <div class="hero__blob hero__blob--a" aria-hidden="true"></div>
+      <div class="hero__blob hero__blob--b" aria-hidden="true"></div>
+
+      <div class="hero__text">
+        <p class="kicker reveal"><span class="kicker__dot"></span>{{kicker}}</p>
+        <h1 class="hero__title reveal">
+          <span class="hero__me">Мне</span>
+          <span class="hero__age">{{age}}<span class="hero__bang">!</span></span>
+        </h1>
+        <p class="hero__lead reveal">{{lead}}</p>
+
+        <div class="when reveal">
+          <div class="when__day">
+            <span class="when__num">{{day}}</span>
+            <span class="when__month">{{month}}</span>
+          </div>
+          <div class="when__rest">
+            <span class="when__weekday">{{weekday}}</span>
+            <span class="when__time">в {{time}}</span>
+          </div>
+        </div>
+
+        <div class="hero__cta reveal">
+          <a class="btn btn--primary" href="#wishlist">
+            Вишлист
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12l7 7 7-7"/></svg>
+          </a>
+          <a class="btn btn--ghost js-calendar" href="/invite.ics">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15" rx="3"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg>
+            В календарь
+          </a>
+        </div>
+      </div>
+
+      <div class="hero__visual reveal">
+        <div class="arch">
+          <picture>
+            <source srcset="/img/pumpkin.webp" type="image/webp">
+            <img src="/img/pumpkin.jpg" width="854" height="1280" alt="Именинник обнимает плюшевую тыкву" fetchpriority="high">
+          </picture>
+        </div>
+
+        <div class="badge" aria-hidden="true">
+          <svg class="badge__ring" viewBox="0 0 200 200">
+            <defs><path id="ring" d="M100,100 m-74,0 a74,74 0 1,1 148,0 a74,74 0 1,1 -148,0"/></defs>
+            <text><textPath href="#ring">с днём рождения · с днём рождения · с днём рождения ·</textPath></text>
+          </svg>
+          <span class="badge__center">{{age}}</span>
+        </div>
+
+        <svg class="sticker sticker--star" viewBox="0 0 100 100" aria-hidden="true">
+          <path d="M50 4l12 30 32 4-24 21 7 33-27-17-27 17 7-33L6 38l32-4z"/>
+        </svg>
+        <svg class="sticker sticker--squiggle" viewBox="0 0 120 40" aria-hidden="true">
+          <path d="M4 20c10-14 20-14 28 0s18 14 28 0 18-14 28 0 18 14 28 0"/>
+        </svg>
+        <span class="sticker sticker--note" aria-hidden="true">♪</span>
+      </div>
+    </section>
+
+    <!-- MARQUEE -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee__track">
+        <span>торт</span><i>✦</i><span>шарики</span><i>✦</i><span>музыка</span><i>✦</i><span>друзья</span><i>✦</i><span>подарки</span><i>✦</i><span>обнимашки</span><i>✦</i>
+        <span>торт</span><i>✦</i><span>шарики</span><i>✦</i><span>музыка</span><i>✦</i><span>друзья</span><i>✦</i><span>подарки</span><i>✦</i><span>обнимашки</span><i>✦</i>
+      </div>
+    </div>
+
+    <!-- COUNTDOWN + DETAILS -->
+    <section class="section details">
+      <div class="countdown reveal" id="countdown">
+        <p class="eyebrow">До праздника осталось</p>
+        <div class="countdown__grid">
+          <div class="tile tile--coral"><span data-cd="days">00</span><small data-cd-label="days">дней</small></div>
+          <div class="tile tile--butter"><span data-cd="hours">00</span><small data-cd-label="hours">часов</small></div>
+          <div class="tile tile--sky"><span data-cd="minutes">00</span><small data-cd-label="minutes">минут</small></div>
+          <div class="tile tile--sage"><span data-cd="seconds">00</span><small data-cd-label="seconds">секунд</small></div>
+        </div>
+        <p class="countdown__done" hidden>Праздник уже начался! 🎉</p>
+      </div>
+
+      <div class="cards">
+        <article class="card reveal">
+          <span class="card__icon card__icon--coral">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></svg>
+          </span>
+          <h3>Когда</h3>
+          <p class="card__big">{{day}} {{month}}</p>
+          <p class="card__sub">{{weekday}}, начало в {{time}}</p>
+          <a class="link js-calendar" href="/invite.ics">Добавить в календарь →</a>
+        </article>
+        <article class="card reveal">
+          <span class="card__icon card__icon--sky">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-6.5-6-6.5-11a6.5 6.5 0 0113 0c0 5-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.3"/></svg>
+          </span>
+          <h3>Где</h3>
+          <p class="card__big">{{place}}</p>
+          <p class="card__sub">{{address}}</p>
+          <a class="link js-map" href="{{mapUrl}}" target="_blank" rel="noopener">Открыть в картах →</a>
+        </article>
+      </div>
+    </section>
+
+    <!-- STORY -->
+    <section class="section story">
+      <div class="section__head reveal">
+        <p class="eyebrow">Немного истории</p>
+        <h2>Как я рос</h2>
+      </div>
+      <div class="story__track">
+        {{storyHtml}}
+      </div>
+    </section>
+
+    <!-- WISHLIST -->
+    <section class="section wishlist" id="wishlist">
+      <div class="section__head reveal">
+        <p class="eyebrow">Подарки</p>
+        <h2>Вишлист</h2>
+      </div>
+
+      <div class="note reveal">
+        <span class="note__icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24"><path d="M12 20s-7.5-4.6-7.5-10.2A4.3 4.3 0 0112 7.3a4.3 4.3 0 017.5 2.5C19.5 15.4 12 20 12 20z"/></svg>
+        </span>
+        <div>
+          <p class="note__main">{{wishIntro}}</p>
+          <p class="note__sub">{{wishHowto}}</p>
+        </div>
+      </div>
+
+      <div class="gifts" id="gifts">
+        {{wishlistHtml}}
+      </div>
+    </section>
+
+    <!-- OUTRO -->
+    <section class="outro">
+      <div class="outro__photo reveal">
+        <picture>
+          <source srcset="/img/piano.webp" type="image/webp">
+          <img src="/img/piano.jpg" width="591" height="1200" alt="Именинник играет на синтезаторе" loading="lazy">
+        </picture>
+      </div>
+      <div class="outro__text reveal">
+        <h2>{{outroTitle}}</h2>
+        <p>{{outroText}}</p>
+        <p class="outro__date">{{dateShort}}</p>
+      </div>
+    </section>
+  </main>
+
+  <!-- Бронирование подарка -->
+  <dialog class="sheet" id="reserveDialog" aria-labelledby="reserveTitle">
+    <form method="dialog" class="sheet__inner" id="reserveForm">
+      <span class="sheet__grip" aria-hidden="true"></span>
+      <p class="eyebrow">Бронь подарка</p>
+      <h3 id="reserveTitle" class="sheet__title"></h3>
+      <label class="field">
+        <span>Как вас зовут?</span>
+        <input type="text" name="name" maxlength="80" autocomplete="name" placeholder="Например, тётя Маша">
+        <small>Имя увидят только родители, гостям покажем просто «уже выбрали».</small>
+      </label>
+      <p class="sheet__error" hidden></p>
+      <div class="sheet__actions">
+        <button type="submit" class="btn btn--primary" value="confirm">Я подарю</button>
+        <button type="button" class="btn btn--ghost" data-close>Отмена</button>
+      </div>
+    </form>
+  </dialog>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <canvas class="confetti" id="confetti" aria-hidden="true"></canvas>
+
+  <script>window.__INVITE__ = {{json}};</script>
+  <script src="/app.js" defer></script>
+</body>
+</html>

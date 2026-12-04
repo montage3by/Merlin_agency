@@ -12,6 +12,8 @@ const eslintConfig = defineConfig([
     "out/**",
     "build/**",
     "next-env.d.ts",
+    // Отдельное приложение-приглашение, не часть Next.js-сайта.
+    "birthday-invite/**",
   ]),
 ]);
 

@@ -1,0 +1,12 @@
+{
+  "name": "birthday-invite",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Приглашение на день рождения с вишлистом и бронированием подарков",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  }
+}

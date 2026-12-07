@@ -37,6 +37,7 @@
 | **Яндекс Метрика: цели main (корзина, заказ создан, заказ оплачен), старые цели, ограничения** | `metrika/README.md` |
 | Открытые вопросы и расхождения в данных | `open-questions.md` |
 | Интервью с покупателями, ЦА и CJM, семантика | `research/README.md` |
+| **График SEO-статей на декабрь 07.12: 100 статей (07.12 пять, 08–30.12 по 4, 31.12 три), ВЧ-кластеры Wordstat, рейтинги с 11.12, отзывы с 10.12** | `seo/blog-plan-2026-12/README.md`, PDF `seo/blog-plan-2026-12/Luxhomme_grafik-SEO-statej_dekabr-2026.pdf`, таблица `seo/blog-plan-2026-12/Luxhomme_plan-SEO-statej_2026-12.xlsx` |
 | План SEO-статей блога: День матери и Новый год, вт и чт 24.11–28.01 (20 статей) | `seo/blog-plan/README.md`, таблица `seo/blog-plan/Luxhomme_plan-statej-blog_2026-11.xlsx` |
 | **ТЗ разработчику по техническому SEO/GEO (25.11, 16 задач с приёмкой)**, SEO-тексты (мета-теги, H1, сниппеты бренда, «О бренде»), llms.txt | `seo/tz-seo-razrabotchik-2026-11.md`, `seo/seo-teksty-2026-11.md`, `seo/llms.txt`; Google Drive: папка «Claude» → «Luxhommè: SEO и GEO (ноябрь 2026)» |
 | **SEO и GEO-чек живого сайта 26.11**: статус 16 задач ТЗ, новые находки, план для позиций и видимости в ИИ | `seo/seo-geo-check-2026-11-26.md` |

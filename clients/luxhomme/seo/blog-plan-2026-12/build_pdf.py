@@ -23,6 +23,8 @@ def need(r):
     t = r["typ"]
     if r["status"].startswith("Черновик"):
         return "черновик готов"
+    if r["status"].startswith("Текст готов"):
+        return "текст готов, ждёт команды"
     if t == "Рейтинг":
         return "нужны модели конкурентов"
     if t == "Отзывы":

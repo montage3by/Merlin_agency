@@ -1,6 +1,6 @@
 """Письмо «Розыгрыш 100 000 ₽ на Ozon» по базе сайта (Битрикс24, отправка 08.12 или 10.12.2026).
-Шаблон и стиль: письма Чёрной пятницы 27.11 и 30.11. Условия: https://luxhomme.store/rozygrysh-pravila (сняты 07.12).
-Картинки призов уже в медиатеке WP (загружены для писем 27.11 и 30.11), новых загрузок на сайт нет.
+Вёрстка как в письмах Чёрной пятницы 27.11 и 30.11. Цвета и логотип по гайдлайну (решение 07.12): зелёный #6B743F и текст #2A2A2A с сайта, «Luxhommè» без капса, новый логотип PNG. Условия: https://luxhomme.store/rozygrysh-pravila (сняты 07.12).
+Картинки призов уже в медиатеке WP (загружены для писем 27.11 и 30.11). Логотип images/luxhomme-email-logo-white.png нужно загрузить (WP или Битрикс24) и поставить его адрес в LOGO_URL.
 
 usage: python3 -I build_email.py   -> email-bitrix24.html и Luxhomme_email_preview.html (картинки внутри)"""
 import base64, html as H, os
@@ -9,7 +9,9 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
 SITE = "https://luxhomme.store"
 CAMPAIGN = "rozygrysh_ozon_2026_12"
-INK, BG, OUTER, MUTED, LIME, BEIGE = "#161616", "#EFEEEB", "#E1DFDA", "#78746A", "#DAE54B", "#E8E4DA"
+INK, BG, OUTER, MUTED, GREEN, SAND, BEIGE = "#2A2A2A", "#EFEEEB", "#E1DFDA", "#78746A", "#6B743F", "#DDD7C1", "#E8E4DA"
+LOGO_URL = SITE + "/wp-content/uploads/2026/12/luxhomme-email-logo-white.png"  # загрузить файл до отправки
+LOGO_FILE = "luxhomme-email-logo-white.png"
 RULES = SITE + "/rozygrysh-pravila"
 TG = "https://t.me/Luxhomme"
 
@@ -44,7 +46,7 @@ def prize_card(place, slug, name, text, img):
     return (f'<td class="half" width="50%" valign="top" style="padding:7px;"><table role="presentation" width="100%" cellspacing="0" cellpadding="0" border="0" bgcolor="#FFFFFF" style="table-layout:fixed;border-radius:14px;">'
             f'<tr><td height="286" style="height:286px;line-height:0;"><a href="{link}"><img src="{img}" width="258" height="286" alt="{H.escape(H.unescape(name))} Luxhommè, приз розыгрыша" style="display:block;width:100%;height:286px;object-fit:cover;border-radius:14px 14px 0 0;"></a></td></tr>'
             f'<tr><td style="padding:18px;"><table role="presentation" width="100%" cellspacing="0" cellpadding="0" border="0" style="table-layout:fixed;">'
-            f'<tr><td height="22" valign="top" style="height:22px;font-size:12px;line-height:17px;letter-spacing:1px;color:{MUTED};">{place.upper()}</td></tr>'
+            f'<tr><td height="22" valign="top" style="height:22px;font-size:12px;line-height:17px;color:{MUTED};">{place}</td></tr>'
             f'<tr><td height="54" valign="top" style="height:54px;font-size:19px;line-height:25px;font-weight:bold;">{name}</td></tr>'
             f'<tr><td height="88" valign="top" style="height:88px;font-size:14px;line-height:21px;">{text}</td></tr>'
             f'<tr><td height="25" valign="bottom" style="height:25px;"><a href="{link}" style="font-size:15px;line-height:22px;font-weight:bold;color:{INK};text-decoration:underline;">Смотреть на сайте →</a></td></tr>'
@@ -52,7 +54,7 @@ def prize_card(place, slug, name, text, img):
 
 
 def step(n, title, text):
-    return (f'<tr><td width="44" valign="top" style="padding:0 0 18px;"><table role="presentation" cellspacing="0" cellpadding="0" border="0"><tr><td width="32" height="32" align="center" bgcolor="{INK}" style="width:32px;height:32px;border-radius:16px;color:{LIME};font-size:15px;line-height:32px;font-weight:bold;">{n}</td></tr></table></td>'
+    return (f'<tr><td width="44" valign="top" style="padding:0 0 18px;"><table role="presentation" cellspacing="0" cellpadding="0" border="0"><tr><td width="32" height="32" align="center" bgcolor="{GREEN}" style="width:32px;height:32px;border-radius:16px;color:#FFFFFF;font-size:15px;line-height:32px;font-weight:bold;">{n}</td></tr></table></td>'
             f'<td valign="top" style="padding:4px 0 18px;"><p style="margin:0 0 4px;font-size:17px;line-height:24px;font-weight:bold;">{title}</p><p style="margin:0;font-size:15px;line-height:23px;">{text}</p></td></tr>')
 
 
@@ -75,12 +77,13 @@ def build():
 <body><div style="display:none;font-size:1px;line-height:1px;max-height:0;max-width:0;overflow:hidden;mso-hide:all;">{PREHEADER}</div>
 <table role="presentation" width="100%" cellspacing="0" cellpadding="0" border="0" bgcolor="{OUTER}"><tr><td align="center" style="padding:16px 8px;">
 <table class="wrap" role="presentation" width="600" cellspacing="0" cellpadding="0" border="0" bgcolor="{BG}" style="width:600px;max-width:600px;">
-<tr><td class="pad" bgcolor="{INK}" style="padding:40px 36px 38px;color:#FFFFFF;">
-<p style="margin:0 0 26px;font-size:12px;line-height:18px;letter-spacing:2px;color:{LIME};">LUXHOMMÈ · РОЗЫГРЫШ ДЛЯ ПОКУПАТЕЛЕЙ</p>
-<p class="big" style="margin:0 0 6px;font-size:76px;line-height:80px;font-weight:bold;color:{LIME};">100&nbsp;000&nbsp;₽</p>
+<tr><td class="pad" bgcolor="{GREEN}" style="padding:32px 36px 38px;color:#FFFFFF;">
+<a href="{utm("/", "logo")}"><img src="{LOGO_URL}" width="160" height="26" alt="Luxhommè" style="display:block;width:160px;height:26px;margin:0 0 30px;"></a>
+<p style="margin:0 0 14px;font-size:15px;line-height:21px;color:{SAND};">Розыгрыш для покупателей сайта</p>
+<p class="big" style="margin:0 0 6px;font-size:76px;line-height:80px;font-weight:bold;color:#FFFFFF;">100&nbsp;000&nbsp;₽</p>
 <p style="margin:0 0 24px;font-size:24px;line-height:31px;font-weight:bold;">подарочный сертификат на Ozon</p>
 <p style="margin:0 0 28px;font-size:16px;line-height:25px;color:{BG};">Участвуют все заказы на luxhomme.store с&nbsp;9&nbsp;ноября по&nbsp;14&nbsp;декабря. Ещё разыграем аэрогриль и пылесос. Итоги 21&nbsp;декабря.</p>
-{button(utm("/catalog", "hero"), "Выбрать технику", LIME, INK)}
+{button(utm("/catalog", "hero"), "Выбрать технику", BG, INK)}
 </td></tr>
 <tr><td class="pad" style="padding:34px 36px 30px;">
 <h1 class="headline" style="margin:0 0 18px;font-size:38px;line-height:44px;font-weight:bold;">Готовим дом к празднику и&nbsp;дарим призы</h1>
@@ -91,32 +94,34 @@ def build():
 </tr></table>
 </td></tr>
 <tr><td class="pad" style="padding:6px 23px 30px;"><h2 style="margin:0 7px 16px;font-size:27px;line-height:33px;">Три приза</h2>
-<table role="presentation" width="100%" cellspacing="0" cellpadding="0" border="0" style="table-layout:fixed;"><tr><td style="padding:7px;"><table role="presentation" width="100%" cellspacing="0" cellpadding="0" border="0" bgcolor="{LIME}" style="border-radius:14px;"><tr><td style="padding:24px 22px;">
-<p style="margin:0 0 6px;font-size:12px;line-height:17px;letter-spacing:1px;color:{INK};">1 МЕСТО</p>
+<table role="presentation" width="100%" cellspacing="0" cellpadding="0" border="0" style="table-layout:fixed;"><tr><td style="padding:7px;"><table role="presentation" width="100%" cellspacing="0" cellpadding="0" border="0" bgcolor="{GREEN}" style="border-radius:14px;color:#FFFFFF;"><tr><td style="padding:24px 22px;color:#FFFFFF;">
+<p style="margin:0 0 6px;font-size:14px;line-height:20px;color:{SAND};">1 место</p>
 <p style="margin:0 0 6px;font-size:40px;line-height:46px;font-weight:bold;">100&nbsp;000&nbsp;₽</p>
 <p style="margin:0;font-size:16px;line-height:24px;">Электронный подарочный сертификат на Ozon. Условия использования по правилам Ozon.</p>
 </td></tr></table></td></tr></table>
 <table role="presentation" width="100%" cellspacing="0" cellpadding="0" border="0" style="table-layout:fixed;"><tr>{cards}</tr></table></td></tr>
-<tr><td class="pad" bgcolor="{BEIGE}" style="padding:30px 36px 14px;"><p style="margin:0 0 10px;font-size:12px;line-height:18px;letter-spacing:2px;color:#696658;">КАК УЧАСТВОВАТЬ</p><h2 style="margin:0 0 20px;font-size:25px;line-height:31px;">Три шага</h2>
+<tr><td class="pad" bgcolor="{BEIGE}" style="padding:30px 36px 14px;"><p style="margin:0 0 10px;font-size:14px;line-height:20px;color:#696658;">Как участвовать</p><h2 style="margin:0 0 20px;font-size:25px;line-height:31px;">Три шага</h2>
 <table role="presentation" width="100%" cellspacing="0" cellpadding="0" border="0">{steps}</table>
 <table role="presentation" width="100%" cellspacing="0" cellpadding="0" border="0" style="table-layout:fixed;margin:4px 0 18px;"><tr>{date_tile("14", "декабря", "последний день заказов")}{date_tile("21", "декабря", "получить заказ и итоги")}</tr></table>
 </td></tr>
 <tr><td class="pad" bgcolor="{INK}" style="padding:30px 36px;color:#FFFFFF;">
-<p style="margin:0 0 10px;font-size:13px;line-height:20px;letter-spacing:1px;color:{LIME};">ПОДАРКИ К НОВОМУ ГОДУ</p>
+<p style="margin:0 0 10px;font-size:14px;line-height:20px;color:{SAND};">Подарки к Новому году</p>
 <p style="margin:0 0 20px;font-size:26px;line-height:33px;font-weight:bold;">Скидка 20% на весь заказ</p>
 <table role="presentation" cellspacing="0" cellpadding="0" border="0" style="margin:0 0 20px;"><tr><td bgcolor="{BG}" style="padding:14px 22px;border-radius:10px;color:{INK};"><span style="font-size:12px;line-height:18px;">Промокод</span><br><strong style="font-size:29px;line-height:36px;letter-spacing:2px;">NEWYEAR20</strong></td></tr></table>
 <p style="margin:0 0 22px;font-size:15px;line-height:23px;color:{BG};">Действует на luxhomme.store до 31 декабря. Заказ с промокодом тоже участвует в розыгрыше, если оформлен до&nbsp;14&nbsp;декабря.</p>
-{button(utm("/catalog", "promo"), "Перейти в каталог", LIME, INK)}
+{button(utm("/catalog", "promo"), "Перейти в каталог", GREEN)}
 </td></tr>
-<tr><td class="pad" bgcolor="{LIME}" style="padding:30px 36px;"><h2 style="margin:0 0 12px;font-size:26px;line-height:32px;">Заказы для розыгрыша принимаем до&nbsp;14&nbsp;декабря</h2><p style="margin:0 0 22px;font-size:16px;line-height:24px;">Оформите заранее: заказ нужно получить до 21 декабря, чтобы он участвовал.</p>{button(utm("/catalog", "bottom"), "Выбрать технику")}
+<tr><td class="pad" bgcolor="{SAND}" style="padding:30px 36px;"><h2 style="margin:0 0 12px;font-size:26px;line-height:32px;">Заказы для розыгрыша принимаем до&nbsp;14&nbsp;декабря</h2><p style="margin:0 0 22px;font-size:16px;line-height:24px;">Оформите заранее: заказ нужно получить до 21 декабря, чтобы он участвовал.</p>{button(utm("/catalog", "bottom"), "Выбрать технику", GREEN)}
 <p style="margin:18px 0 0;font-size:14px;line-height:21px;"><a href="{RULES}?utm_source=crm&amp;utm_medium=email&amp;utm_campaign={CAMPAIGN}&amp;utm_content=rules" style="color:{INK};text-decoration:underline;">Полные правила розыгрыша</a></p></td></tr>
 <tr><td style="padding:24px 30px 30px;font-size:12px;line-height:18px;color:#66665D;"><p style="margin:0 0 12px;">Акция «Готовим дом к празднику». Покупки для участия: с 00:00 9 ноября по 23:59 14 декабря 2026 года (мск) на сайте luxhomme.store, заказ нужно получить до 23:59 21 декабря 2026 года (мск). Победители определяются 21 декабря 2026 года. Участвуют покупатели старше 18 лет. Призы: подарочный сертификат Ozon на 100&nbsp;000&nbsp;₽, аэрогриль AirChef Dual Pro, пылесос Aerlyn; вручение до 21 января 2027 года, доставка по России или самовывоз в Казани. Стоимость приза облагается НДФЛ 35% (необлагаемая сумма 4&nbsp;000&nbsp;₽), налог победитель уплачивает сам по уведомлению налоговой.</p><p style="margin:0 0 16px;">Информация об организаторе, правилах, количестве призов, сроках, месте и порядке их получения: <a href="{RULES}" style="color:#66665D;text-decoration:underline;">luxhomme.store/rozygrysh-pravila</a></p><p style="margin:0 0 16px;">Поможем с выбором: <a href="mailto:care@luxhomme.store" style="color:{INK};">care@luxhomme.store</a></p><p style="margin:0 0 12px;">Вы получили это письмо, потому что подписались на рассылку Luxhommè.<br><a href="#UNSUBSCRIBE_LINK#" style="color:#66665D;text-decoration:underline;">Отписаться от рассылки</a></p><p style="margin:0;font-size:10px;line-height:15px;">ООО «САУДАГАР Е-КОМ», ИНН 1686050910<br>420061, Казань, ул. Николая Ершова, дом 62, помещение 10</p></td></tr>
 </table></td></tr></table></body></html>
 """
     assert "—" not in body, "длинное тире"
+    assert "LUXHOMM" not in body and "#DAE54B" not in body, "бренд капсом или старый салатовый"
     assert "премиал" not in body.lower() and "премиум" not in body.lower()
     open(os.path.join(ROOT, "email-bitrix24.html"), "w", encoding="utf-8").write(body)
     prev = body
+    prev = prev.replace(LOGO_URL, "data:image/png;base64," + base64.b64encode(open(os.path.join(ROOT, "images", LOGO_FILE), "rb").read()).decode())
     for *_, url, fn in PRIZES:
         prev = prev.replace(url, "data:image/jpeg;base64," + base64.b64encode(open(os.path.join(ROOT, "images", fn), "rb").read()).decode())
     open(os.path.join(ROOT, "Luxhomme_email_preview.html"), "w", encoding="utf-8").write(prev)

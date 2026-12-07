@@ -1,0 +1,1115 @@
+{
+ "query": {
+  "ids": [
+   103914820
+  ],
+  "dimensions": [
+   "ym:s:date",
+   "ym:s:lastsignTrafficSource"
+  ],
+  "metrics": [
+   "ym:s:visits",
+   "ym:s:goal570909880reaches",
+   "ym:s:goal570909880revenue",
+   "ym:s:goal577003030reaches",
+   "ym:s:goal577003156reaches",
+   "ym:s:goal703386212reaches",
+   "ym:s:bounceRate"
+  ],
+  "sort": [
+   "-ym:s:visits"
+  ],
+  "date1": "2026-11-30",
+  "date2": "2026-12-06",
+  "limit": 2000,
+  "offset": 1,
+  "group": "Week",
+  "benchmarks_version": "1795392000000",
+  "benchmarks_sub_industry": "false",
+  "auto_group_size": "1",
+  "exp_bucket_size": "100",
+  "attr_name": "",
+  "funnel_window": "",
+  "benchmarks_quantile": "50",
+  "time_interval": "1SECOND",
+  "intervals": "1",
+  "quantile": "50",
+  "offline_window": "21",
+  "attribution": "CROSS_DEVICE_LAST_SIGNIFICANT",
+  "currency": "RUB",
+  "benchmarks_attribution": "Automatic",
+  "adfox_event_id": "0",
+  "funnel_pattern": ""
+ },
+ "data": [
+  {
+   "dimensions": [
+    {
+     "name": "2026-12-06"
+    },
+    {
+     "icon_id": "2",
+     "icon_type": "traffic-source",
+     "name": "Search engine traffic",
+     "id": "organic"
+    }
+   ],
+   "metrics": [
+    704.0,
+    69.0,
+    1591716.0,
+    0.0,
+    186.0,
+    3.0,
+    9.80113636
+   ]
+  },
+  {
+   "dimensions": [
+    {
+     "name": "2026-12-06"
+    },
+    {
+     "icon_id": "0",
+     "icon_type": "traffic-source",
+     "name": "Direct traffic",
+     "id": "direct"
+    }
+   ],
+   "metrics": [
+    375.0,
+    45.0,
+    1070351.0,
+    1.0,
+    108.0,
+    2.0,
+    17.33333333
+   ]
+  },
+  {
+   "dimensions": [
+    {
+     "name": "2026-12-06"
+    },
+    {
+     "icon_id": "3",
+     "icon_type": "traffic-source",
+     "name": "Ad traffic",
+     "id": "ad"
+    }
+   ],
+   "metrics": [
+    159.0,
+    15.0,
+    355553.0,
+    0.0,
+    38.0,
+    1.0,
+    15.72327044
+   ]
+  },
+  {
+   "dimensions": [
+    {
+     "name": "2026-11-30"
+    },
+    {
+     "icon_id": "3",
+     "icon_type": "traffic-source",
+     "name": "Ad traffic",
+     "id": "ad"
+    }
+   ],
+   "metrics": [
+    120.0,
+    11.0,
+    130376.0,
+    3.0,
+    17.0,
+    8.0,
+    20.0
+   ]
+  },
+  {
+   "dimensions": [
+    {
+     "name": "2026-12-02"
+    },
+    {
+     "icon_id": "1",
+     "icon_type": "traffic-source",
+     "name": "Link traffic",
+     "id": "referral"
+    }
+   ],
+   "metrics": [
+    71.0,
+    5.0,
+    30632.0,
+    1.0,
+    11.0,
+    3.0,
+    21.12676056
+   ]
+  },
+  {
+   "dimensions": [
+    {
+     "name": "2026-12-05"
+    },
+    {
+     "icon_id": "3",
+     "icon_type": "traffic-source",
+     "name": "Ad traffic",
+     "id": "ad"
+    }
+   ],
+   "metrics": [
+    70.0,
+    1.0,
+    15390.0,
+    0.0,
+    4.0,
+    1.0,
+    22.85714286
+   ]
+  },
+  {
+   "dimensions": [
+    {
+     "name": "2026-12-01"
+    },
+    {
+     "icon_id": "1",
+     "icon_type": "traffic-source",
+     "name": "Link traffic",
+     "id": "referral"
+    }
+   ],
+   "metrics": [
+    63.0,
+    0.0,
+    0.0,
+    1.0,
+    6.0,
+    0.0,
+    11.11111111
+   ]
+  },
+  {
+   "dimensions": [
+    {
+     "name": "2026-12-02"
+    },
+    {
+     "icon_id": "3",
+     "icon_type": "traffic-source",
+     "name": "Ad traffic",
+     "id": "ad"
+    }
+   ],
+   "metrics": [
+    61.0,
+    4.0,
+    47799.0,
+    2.0,
+    4.0,
+    2.0,
+    11.47540984
+   ]
+  },
+  {
+   "dimensions": [
+    {
+     "name": "2026-12-04"
+    },
+    {
+     "icon_id": "3",
+     "icon_type": "traffic-source",
+     "name": "Ad traffic",
+     "id": "ad"
+    }
+   ],
+   "metrics": [
+    60.0,
+    5.0,
+    80370.0,
+    3.0,
+    8.0,
+    2.0,
+    20.0
+   ]
+  },
+  {
+   "dimensions": [
+    {
+     "name": "2026-12-01"
+    },
+    {
+     "icon_id": "3",
+     "icon_type": "traffic-source",
+     "name": "Ad traffic",
+     "id": "ad"
+    }
+   ],
+   "metrics": [
+    57.0,
+    2.0,
+    28291.0,
+    0.0,
+    4.0,
+    0.0,
+    12.28070175
+   ]
+  },
+  {
+   "dimensions": [
+    {
+     "name": "2026-12-06"
+    },
+    {
+     "icon_id": "1",
+     "icon_type": "traffic-source",
+     "name": "Link traffic",
+     "id": "referral"
+    }
+   ],
+   "metrics": [
+    57.0,
+    5.0,
+    81205.0,
+    0.0,
+    2.0,
+    1.0,
+    7.01754386
+   ]
+  },
+  {
+   "dimensions": [
+    {
+     "name": "2026-11-30"
+    },
+    {
+     "icon_id": "2",
+     "icon_type": "traffic-source",
+     "name": "Search engine traffic",
+     "id": "organic"
+    }
+   ],
+   "metrics": [
+    54.0,
+    0.0,
+    0.0,
+    0.0,
+    8.0,
+    0.0,
+    16.66666667
+   ]
+  },
+  {
+   "dimensions": [
+    {
+     "name": "2026-12-02"
+    },
+    {
+     "icon_id": "2",
+     "icon_type": "traffic-source",
+     "name": "Search engine traffic",
+     "id": "organic"
+    }
+   ],
+   "metrics": [
+    52.0,
+    2.0,
+    8448.0,
+    0.0,
+    4.0,
+    1.0,
+    21.15384615
+   ]
+  },
+  {
+   "dimensions": [
+    {
+     "name": "2026-12-03"
+    },
+    {
+     "icon_id": "3",
+     "icon_type": "traffic-source",
+     "name": "Ad traffic",
+     "id": "ad"
+    }
+   ],
+   "metrics": [
+    51.0,
+    12.0,
+    173579.0,
+    2.0,
+    7.0,
+    6.0,
+    19.60784314
+   ]
+  },
+  {
+   "dimensions": [
+    {
+     "name": "2026-12-01"
+    },
+    {
+     "icon_id": "2",
+     "icon_type": "traffic-source",
+     "name": "Search engine traffic",
+     "id": "organic"
+    }
+   ],
+   "metrics": [
+    49.0,
+    8.0,
+    96247.0,
+    0.0,
+    7.0,
+    5.0,
+    14.28571429
+   ]
+  },
+  {
+   "dimensions": [
+    {
+     "name": "2026-12-01"
+    },
+    {
+     "icon_id": "0",
+     "icon_type": "traffic-source",
+     "name": "Direct traffic",
+     "id": "direct"
+    }
+   ],
+   "metrics": [
+    48.0,
+    7.0,
+    41452.0,
+    1.0,
+    8.0,
+    6.0,
+    14.58333333
+   ]
+  },
+  {
+   "dimensions": [
+    {
+     "name": "2026-12-05"
+    },
+    {
+     "icon_id": "2",
+     "icon_type": "traffic-source",
+     "name": "Search engine traffic",
+     "id": "organic"
+    }
+   ],
+   "metrics": [
+    46.0,
+    4.0,
+    42982.0,
+    0.0,
+    3.0,
+    1.0,
+    10.86956522
+   ]
+  },
+  {
+   "dimensions": [
+    {
+     "name": "2026-12-03"
+    },
+    {
+     "icon_id": "2",
+     "icon_type": "traffic-source",
+     "name": "Search engine traffic",
+     "id": "organic"
+    }
+   ],
+   "metrics": [
+    44.0,
+    3.0,
+    51146.0,
+    0.0,
+    5.0,
+    2.0,
+    9.09090909
+   ]
+  },
+  {
+   "dimensions": [
+    {
+     "name": "2026-11-30"
+    },
+    {
+     "icon_id": "1",
+     "icon_type": "traffic-source",
+     "name": "Link traffic",
+     "id": "referral"
+    }
+   ],
+   "metrics": [
+    41.0,
+    3.0,
+    8722.0,
+    1.0,
+    8.0,
+    3.0,
+    4.87804878
+   ]
+  },
+  {
+   "dimensions": [
+    {
+     "name": "2026-12-04"
+    },
+    {
+     "icon_id": "2",
+     "icon_type": "traffic-source",
+     "name": "Search engine traffic",
+     "id": "organic"
+    }
+   ],
+   "metrics": [
+    37.0,
+    2.0,
+    26742.0,
+    2.0,
+    4.0,
+    2.0,
+    18.91891892
+   ]
+  },
+  {
+   "dimensions": [
+    {
+     "name": "2026-12-03"
+    },
+    {
+     "icon_id": "1",
+     "icon_type": "traffic-source",
+     "name": "Link traffic",
+     "id": "referral"
+    }
+   ],
+   "metrics": [
+    33.0,
+    1.0,
+    5074.0,
+    0.0,
+    4.0,
+    0.0,
+    18.18181818
+   ]
+  },
+  {
+   "dimensions": [
+    {
+     "name": "2026-12-04"
+    },
+    {
+     "icon_id": "1",
+     "icon_type": "traffic-source",
+     "name": "Link traffic",
+     "id": "referral"
+    }
+   ],
+   "metrics": [
+    32.0,
+    1.0,
+    4313.0,
+    0.0,
+    3.0,
+    0.0,
+    18.75
+   ]
+  },
+  {
+   "dimensions": [
+    {
+     "name": "2026-12-06"
+    },
+    {
+     "icon_id": "-1",
+     "icon_type": "traffic-source",
+     "name": "Internal traffic",
+     "id": "internal"
+    }
+   ],
+   "metrics": [
+    32.0,
+    3.0,
+    68899.0,
+    0.0,
+    8.0,
+    0.0,
+    21.875
+   ]
+  },
+  {
+   "dimensions": [
+    {
+     "name": "2026-12-02"
+    },
+    {
+     "icon_id": "0",
+     "icon_type": "traffic-source",
+     "name": "Direct traffic",
+     "id": "direct"
+    }
+   ],
+   "metrics": [
+    31.0,
+    8.0,
+    68674.0,
+    2.0,
+    6.0,
+    7.0,
+    19.35483871
+   ]
+  },
+  {
+   "dimensions": [
+    {
+     "name": "2026-12-05"
+    },
+    {
+     "icon_id": "1",
+     "icon_type": "traffic-source",
+     "name": "Link traffic",
+     "id": "referral"
+    }
+   ],
+   "metrics": [
+    27.0,
+    1.0,
+    4313.0,
+    0.0,
+    2.0,
+    1.0,
+    33.33333333
+   ]
+  },
+  {
+   "dimensions": [
+    {
+     "name": "2026-11-30"
+    },
+    {
+     "icon_id": "0",
+     "icon_type": "traffic-source",
+     "name": "Direct traffic",
+     "id": "direct"
+    }
+   ],
+   "metrics": [
+    21.0,
+    0.0,
+    0.0,
+    0.0,
+    3.0,
+    0.0,
+    19.04761905
+   ]
+  },
+  {
+   "dimensions": [
+    {
+     "name": "2026-12-03"
+    },
+    {
+     "icon_id": "0",
+     "icon_type": "traffic-source",
+     "name": "Direct traffic",
+     "id": "direct"
+    }
+   ],
+   "metrics": [
+    19.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    31.57894737
+   ]
+  },
+  {
+   "dimensions": [
+    {
+     "name": "2026-12-04"
+    },
+    {
+     "icon_id": "0",
+     "icon_type": "traffic-source",
+     "name": "Direct traffic",
+     "id": "direct"
+    }
+   ],
+   "metrics": [
+    19.0,
+    6.0,
+    56552.0,
+    2.0,
+    3.0,
+    6.0,
+    36.84210526
+   ]
+  },
+  {
+   "dimensions": [
+    {
+     "name": "2026-12-06"
+    },
+    {
+     "icon_id": "8",
+     "icon_type": "traffic-source",
+     "name": "Social network traffic",
+     "id": "social"
+    }
+   ],
+   "metrics": [
+    17.0,
+    1.0,
+    4790.0,
+    0.0,
+    8.0,
+    0.0,
+    11.76470588
+   ]
+  },
+  {
+   "dimensions": [
+    {
+     "name": "2026-12-05"
+    },
+    {
+     "icon_id": "0",
+     "icon_type": "traffic-source",
+     "name": "Direct traffic",
+     "id": "direct"
+    }
+   ],
+   "metrics": [
+    11.0,
+    2.0,
+    8985.0,
+    1.0,
+    2.0,
+    2.0,
+    18.18181818
+   ]
+  },
+  {
+   "dimensions": [
+    {
+     "name": "2026-12-01"
+    },
+    {
+     "icon_id": "-1",
+     "icon_type": "traffic-source",
+     "name": "Internal traffic",
+     "id": "internal"
+    }
+   ],
+   "metrics": [
+    8.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    25.0
+   ]
+  },
+  {
+   "dimensions": [
+    {
+     "name": "2026-12-04"
+    },
+    {
+     "icon_id": "-1",
+     "icon_type": "traffic-source",
+     "name": "Internal traffic",
+     "id": "internal"
+    }
+   ],
+   "metrics": [
+    7.0,
+    2.0,
+    23868.0,
+    1.0,
+    0.0,
+    1.0,
+    14.28571429
+   ]
+  },
+  {
+   "dimensions": [
+    {
+     "name": "2026-12-05"
+    },
+    {
+     "icon_id": "-1",
+     "icon_type": "traffic-source",
+     "name": "Internal traffic",
+     "id": "internal"
+    }
+   ],
+   "metrics": [
+    5.0,
+    1.0,
+    13853.0,
+    0.0,
+    0.0,
+    0.0,
+    20.0
+   ]
+  },
+  {
+   "dimensions": [
+    {
+     "name": "2026-11-30"
+    },
+    {
+     "icon_id": "8",
+     "icon_type": "traffic-source",
+     "name": "Social network traffic",
+     "id": "social"
+    }
+   ],
+   "metrics": [
+    4.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "dimensions": [
+    {
+     "name": "2026-11-30"
+    },
+    {
+     "icon_id": "-1",
+     "icon_type": "traffic-source",
+     "name": "Internal traffic",
+     "id": "internal"
+    }
+   ],
+   "metrics": [
+    3.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    33.33333333
+   ]
+  },
+  {
+   "dimensions": [
+    {
+     "name": "2026-12-01"
+    },
+    {
+     "icon_id": "8",
+     "icon_type": "traffic-source",
+     "name": "Social network traffic",
+     "id": "social"
+    }
+   ],
+   "metrics": [
+    3.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "dimensions": [
+    {
+     "name": "2026-12-02"
+    },
+    {
+     "icon_id": "-1",
+     "icon_type": "traffic-source",
+     "name": "Internal traffic",
+     "id": "internal"
+    }
+   ],
+   "metrics": [
+    3.0,
+    0.0,
+    0.0,
+    0.0,
+    2.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "dimensions": [
+    {
+     "name": "2026-12-03"
+    },
+    {
+     "icon_id": "8",
+     "icon_type": "traffic-source",
+     "name": "Social network traffic",
+     "id": "social"
+    }
+   ],
+   "metrics": [
+    3.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    33.33333333
+   ]
+  },
+  {
+   "dimensions": [
+    {
+     "name": "2026-11-30"
+    },
+    {
+     "icon_id": "7",
+     "icon_type": "traffic-source",
+     "name": "Mailing traffic",
+     "id": "email"
+    }
+   ],
+   "metrics": [
+    2.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "dimensions": [
+    {
+     "name": "2026-12-02"
+    },
+    {
+     "icon_id": "8",
+     "icon_type": "traffic-source",
+     "name": "Social network traffic",
+     "id": "social"
+    }
+   ],
+   "metrics": [
+    2.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    50.0
+   ]
+  },
+  {
+   "dimensions": [
+    {
+     "name": "2026-12-04"
+    },
+    {
+     "icon_id": "9",
+     "icon_type": "traffic-source",
+     "name": "Recommendation system traffic",
+     "id": "recommend"
+    }
+   ],
+   "metrics": [
+    2.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "dimensions": [
+    {
+     "name": "2026-12-03"
+    },
+    {
+     "icon_id": "-1",
+     "icon_type": "traffic-source",
+     "name": "Internal traffic",
+     "id": "internal"
+    }
+   ],
+   "metrics": [
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "dimensions": [
+    {
+     "name": "2026-12-03"
+    },
+    {
+     "icon_id": "7",
+     "icon_type": "traffic-source",
+     "name": "Mailing traffic",
+     "id": "email"
+    }
+   ],
+   "metrics": [
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "dimensions": [
+    {
+     "name": "2026-12-04"
+    },
+    {
+     "icon_id": "7",
+     "icon_type": "traffic-source",
+     "name": "Mailing traffic",
+     "id": "email"
+    }
+   ],
+   "metrics": [
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "dimensions": [
+    {
+     "name": "2026-12-04"
+    },
+    {
+     "icon_id": "8",
+     "icon_type": "traffic-source",
+     "name": "Social network traffic",
+     "id": "social"
+    }
+   ],
+   "metrics": [
+    1.0,
+    1.0,
+    4790.0,
+    0.0,
+    1.0,
+    1.0,
+    0.0
+   ]
+  },
+  {
+   "dimensions": [
+    {
+     "name": "2026-12-04"
+    },
+    {
+     "icon_id": "10",
+     "icon_type": "traffic-source",
+     "name": "Messenger traffic",
+     "id": "messenger"
+    }
+   ],
+   "metrics": [
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "dimensions": [
+    {
+     "name": "2026-12-06"
+    },
+    {
+     "icon_id": "9",
+     "icon_type": "traffic-source",
+     "name": "Recommendation system traffic",
+     "id": "recommend"
+    }
+   ],
+   "metrics": [
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    100.0
+   ]
+  }
+ ],
+ "total_rows": 47,
+ "total_rows_rounded": false,
+ "sampled": false,
+ "contains_sensitive_data": false,
+ "sample_share": 1.0,
+ "sample_size": 2509,
+ "sample_space": 2509,
+ "data_lag": 0,
+ "totals": [
+  2509.0,
+  230.0,
+  4145112.0,
+  23.0,
+  486.0,
+  67.0,
+  14.98605022
+ ],
+ "min": [
+  1.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0
+ ],
+ "max": [
+  704.0,
+  69.0,
+  1591716.0,
+  3.0,
+  186.0,
+  8.0,
+  100.0
+ ]
+}

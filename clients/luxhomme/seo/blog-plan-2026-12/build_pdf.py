@@ -21,6 +21,8 @@ num = lambda n: "" if n in (None, "") else f"{n:,}".replace(",", " ")
 def need(r):
     """короткое условие для графика"""
     t = r["typ"]
+    if r["status"].startswith("Опубликована"):
+        return "опубликована"
     if r["status"].startswith("Черновик"):
         return "черновик готов"
     if r["status"].startswith("Текст готов"):

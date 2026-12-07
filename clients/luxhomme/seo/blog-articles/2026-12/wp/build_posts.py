@@ -41,8 +41,8 @@ P.update({
           "горячие и холодные напитки, 4 режима.",
           "пьёт эспрессо и американо", P[COF][3]),
     AIR: ("Аэрогриль AirChef 5,5 л",
-          "12 автоматических программ, температура от 35 до 200 °C, таймер от 1 до 60 минут, готовит без предварительного нагрева. "
-          "Чаша на 5,5 литра рассчитана на 2–4 человека.",
+          "12 автоматических программ, мощность 1 500 Вт, готовит без предварительного нагрева. "
+          "Чаша на 5,5 литра рассчитана на 2–4 человека.",  # температуру и таймер не пишем: описание и характеристики карточки расходятся
           "готовит на двоих, троих или четверых", P[AIR][3]),
     DUAL: ("Аэрогриль AirChef Dual Pro",
            "Две независимые чаши на 7 и 5 литров: горячее и гарнир одновременно. 18 программ, от 30 до 220 °C, "
@@ -204,7 +204,8 @@ def build(n, cat, promo=True):
     low = content.lower()
     assert "премиал" not in low and "премиум" not in low and "LUXHOMM" not in content
     assert "Цена на 07.12" not in content
-    post = {"title": title, "slug": c["slug"], "content": content, "excerpt": excerpt, "featured_media": c.get("cover", 0)}
+    covers = json.load(open(os.path.join(HERE, "covers.json"))) if os.path.exists(os.path.join(HERE, "covers.json")) else {}
+    post = {"title": title, "slug": c["slug"], "content": content, "excerpt": excerpt, "featured_media": covers.get(str(n), {}).get("id", 0)}
     json.dump(post, open(os.path.join(HERE, f"post_{n:02d}.json"), "w"), ensure_ascii=False)
     print(f"{n:02d} {title} | {len(content)} символов | description {len(excerpt)} | цены:",
           {s: cat[s] for s in c["price_cols"]}, "| без строк:", dropped or "-")

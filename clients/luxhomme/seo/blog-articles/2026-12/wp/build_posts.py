@@ -1,0 +1,222 @@
+"""Вёрстка статей декабря в WordPress: HTML-исходник статьи (../0X_*.html) -> блоки lux_blog в фирменном стиле, как статьи ноября.
+Служебная таблица исходника не публикуется. Цены в таблицах («Цена ...») и в блоке «Если коротко» берутся из каталога в момент сборки.
+Строка про NEWYEAR20 превращается в тёмный блок с промокодом перед «Частыми вопросами»: 01.01 убрать (promo=False) и пересобрать.
+Строки таблиц с пустой ячейкой не выводятся (нет данных на сайте).
+
+usage: python3 -I build_posts.py <1-5|all> [--draft]
+Без --draft только собирает post_0X.json. С --draft создаёт или обновляет черновик (status draft). Никогда не публикует."""
+import html as H
+import json
+import os
+import re
+import sys
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+SRC = os.path.dirname(HERE)
+sys.path.insert(0, os.path.join(SRC, "..", "2026-11", "wp"))
+from lux_blog import Doc, P, S, INK, catalog, rub, save_draft, check  # noqa: E402
+
+AER, AQV = "vertikalnyj-suhoj-pylesos-aerlyn", "vertikalnyj-moyushhij-pylesos-aqvion-pro"
+ECO, SC = "ecosteam-pro", "sc-100"
+S2, PRO, D3 = "ufit-2d", "ufit-2d-ems", "vibroplatforma-dlya-pohudeniya-3d-c-ems-tokami-i-nagrevom-do-150-kg"
+COF, CAF = "coffee", "caffio-professional"
+AIR, DUAL = "airgrill", "airgrill-dual-pro"
+
+# Тексты карточек сверены с описаниями товаров на сайте 07.12 и с текстами статей.
+P.update({
+    AER: ("Вертикальный пылесос Aerlyn",
+          "Беспроводной, всасывание до 35 кПа, до 60 минут работы, режимы ECO, FLOOR, CARPET, TURBO и авторежим. "
+          "Дисплей показывает заряд и оставшееся время, хранится на настенной зарядке.",
+          "убирает каждый день и держит питомцев", P[AER][3]),
+    AQV: ("Моющий пылесос Aqvion Pro",
+          "Беспроводной: пылесосит и моет пол за один проход. Аккумулятор 5 000 мА·ч, до 60 минут работы, "
+          "раздельные баки для чистой и грязной воды, самоочистка и сушка щётки на базе.",
+          "хочет чистые полы без ведра и тряпки", P[AQV][3]),
+    SC: ("Паровая швабра SC-100 Max",
+         "Подача пара меняется вместе с насадкой: деликатно для нежных поверхностей, сильнее для стойкой грязи. "
+         "Моет линолеум, ламинат, паркет и кварцвинил, справляется с окнами и кухней.",
+         "дома разные полы", P[SC][3]),
+    COF: ("Кофемашина CoffeeMaker Classic",
+          "Капсулы Nespresso и Dolce Gusto, чалды ESE и молотый кофе. Помпа 19 бар, встроенный капучинатор, "
+          "горячие и холодные напитки, 4 режима.",
+          "пьёт эспрессо и американо", P[COF][3]),
+    AIR: ("Аэрогриль AirChef 5,5 л",
+          "12 автоматических программ, температура от 35 до 200 °C, таймер от 1 до 60 минут, готовит без предварительного нагрева. "
+          "Чаша на 5,5 литра рассчитана на 2–4 человека.",
+          "готовит на двоих, троих или четверых", P[AIR][3]),
+    DUAL: ("Аэрогриль AirChef Dual Pro",
+           "Две независимые чаши на 7 и 5 литров: горячее и гарнир одновременно. 18 программ, от 30 до 220 °C, "
+           "таймер до 8 часов, мощность 3 200 Вт.",
+           "готовит на всю семью", P[DUAL][3]),
+})
+
+A = {
+    1: dict(src="01_besprovodnoj-vertikalnyj-pylesos-batareya.html",
+            slug="besprovodnoj-vertikalnyj-pylesos-kak-vybrat-po-bataree",
+            anchors=["skolko-minut", "cifry", "rezhimy", "moyushhij", "semnyj-akkumulyator", "prodlit", "sravnenie", "faq"],
+            summary=("«До 60 минут» в характеристиках обычно про самый экономичный режим. Выбирайте по тому, как вы убираете, режимам мощности и индикации заряда",
+                     [("Сухая уборка, 2 200 мА·ч", "Aerlyn", AER, "sravnenie"), ("Моет и пылесосит, 5 000 мА·ч", "Aqvion Pro", AQV, "sravnenie")]),
+            price_cols=[AER, AQV], cards=("sravnenie", [AER, AQV])),
+    2: dict(src="02_parovaya-shvabra-polza-i-vred.html",
+            slug="parovaya-shvabra-polza-i-vred",
+            anchors=["kak-rabotaet", "polza", "vred", "komu-podojdet", "komu-ne-podojdet", "ogranicheniya", "sravnenie", "faq"],
+            summary=("Паровая швабра отмывает плитку, швы и жирные пятна без бытовой химии. Но пар подходит не всем покрытиям, а крошки и шерсть он не соберёт",
+                     [("Готова через 30 секунд, 22 насадки", "EcoSteam Pro", ECO, "sravnenie"), ("Пар под каждую насадку", "SC-100 Max", SC, "sravnenie")]),
+            price_cols=[ECO, SC], cards=("sravnenie", [ECO, SC])),
+    3: dict(src="03_vibroplatforma-dlya-pohudeniya.html",
+            slug="vibroplatforma-dlya-pohudeniya",
+            anchors=["kak-rabotaet", "issledovaniya", "kak-zanimatsya", "chego-ne-zhdat", "vrach", "modeli", "faq", "istochniki"],
+            summary=("Сама по себе виброплатформа вес не снимает. Она добавляет нагрузку к упражнениям, а результат дают регулярные занятия, питание и активность в течение дня",
+                     [("Чтобы начать", "uFit 2D Standard", S2, "modeli"), ("EMS и подогрев", "uFit 2D Pro", PRO, "modeli"),
+                      ("3D, EMS и нагрев", "Виброплатформа 3D", D3, "modeli")]),
+            price_cols=[S2, PRO, D3], cards=("modeli", [S2, PRO, D3])),
+    4: dict(src="04_kofemashina-dlya-kapsul-nespresso-dolce-gusto-chald.html",
+            slug="kofemashina-dlya-kapsul-nespresso-dolce-gusto-chald",
+            anchors=["formaty", "odna-ili-neskolko", "kofemashiny", "privychki", "stoimost-chashki", "proverit", "faq"],
+            summary=("Капсулы разных систем не взаимозаменяемы. Выбирайте машину под кофе, который пьёте, или ту, что работает сразу с несколькими форматами",
+                     [("Капсулы, чалды и молотый", "CoffeeMaker Classic", COF, "kofemashiny"),
+                      ("Рожковая, автокапучинатор", "Caffio Professional", CAF, "kofemashiny")]),
+            price_cols=[COF, CAF], cards=("kofemashiny", [COF, CAF])),
+    5: dict(src="05_chto-takoe-aerogril.html",
+            slug="chto-takoe-aerogril",
+            anchors=["ustrojstvo", "chto-gotovit", "plyusy", "minusy", "sravnenie", "faq"],
+            summary=("Аэрогриль готовит горячим воздухом: продукты румянятся, как при жарке, а масла нужно намного меньше. Минусы: ограниченный объём и место на столе",
+                     [("Одна чаша, 5,5 л", "AirChef", AIR, "sravnenie"), ("Две чаши, 7 и 5 л", "AirChef Dual Pro", DUAL, "sravnenie")]),
+            price_cols=[AIR, DUAL], cards=("sravnenie", [AIR, DUAL])),
+}
+
+LINK = f"color:{INK};"
+EXT = ("https://luxhomme.store",)
+
+
+def style_links(h):
+    """Ссылкам цвет текста; внешним (исследования) новая вкладка и nofollow не ставим, только noopener."""
+    def f(m):
+        href = m.group(1)
+        ext = "" if href.startswith(EXT) else ' target="_blank" rel="noopener"'
+        return f'<a href="{href}" style="{LINK}"{ext}>'
+    return re.sub(r'<a href="([^"]+)">', f, h)
+
+
+def nbsp(h):
+    """Неразрывный пробел в числах вида 5 000 и 12 481 (только в тексте, не в атрибутах): число не рвётся на две строки."""
+    return re.sub(r">([^<]+)<", lambda m: ">" + re.sub(r"(?<=\d) (?=\d{3}(?!\d))", "\u00a0", m.group(1)) + "<", h)
+
+
+def text(h):
+    return re.sub(r"\s+", " ", H.unescape(re.sub(r"<[^>]+>", "", h))).strip()
+
+
+def parse(src):
+    s = open(os.path.join(SRC, src), encoding="utf-8").read()
+    serv = dict((text(a), text(b)) for a, b in re.findall(r"<tr><td><b>(.*?)</b></td><td>(.*?)</td></tr>", s[:s.index("<h1>")]))
+    body = s[s.index("</h1>") + 5:s.index("</body>")]
+    title = text(re.search(r"<h1>(.*?)</h1>", s, re.S).group(1))
+    els = [(m.group(1), m.group(2).strip()) for m in re.finditer(r"<(h2|h3|p|ul|ol|table)\b[^>]*>(.*?)</\1>", body, re.S)]
+    return title, serv, els
+
+
+def build(n, cat, promo=True):
+    c = A[n]
+    title, serv, els = parse(c["src"])
+    excerpt = serv["Отрывок (description)"]
+    assert serv["URL"] == f"/blog/{c['slug']}", serv["URL"]
+    price = lambda s: cat[s][0]
+    for s in c["price_cols"]:
+        assert s in cat, s
+
+    h2s = [text(x) for t, x in els if t == "h2"]
+    assert len(h2s) == len(c["anchors"]), (h2s, c["anchors"])
+    anchor = dict(zip(h2s, c["anchors"]))
+
+    d = Doc()
+    lead, rest = els[0], els[1:]
+    assert lead[0] == "p"
+    d.para(style_links(lead[1]), "font-size:19px;line-height:1.6;margin-bottom:28px;")
+    st, cards = c["summary"]
+    d.summary("Если коротко", st, [(x, nm, rub(price(s)), a) for x, nm, s, a in cards if cat[s][1]])
+    d.toc([(anchor[h], h) for h in h2s])
+
+    promo_html = None
+    sec, num, faq = None, 0, []
+    dropped = []
+
+    def close_section():
+        if faq:
+            d.faq(faq.copy())
+            faq.clear()
+        if sec == c["cards"][0]:
+            for s in c["cards"][1]:
+                if cat[s][1]:
+                    d.card(s, price(s), "Для тех, кто")
+
+    i = 0
+    while i < len(rest):
+        t, x = rest[i]
+        if t == "h2":
+            close_section()
+            h = text(x)
+            sec = anchor[h]
+            if sec == "faq" and promo:
+                d.dark("До 31 декабря", "−20%", "на весь заказ на сайте",
+                       "Введите промокод при оформлении заказа. Он действует до 31 декабря.",
+                       "Выбрать технику →", f"{S}/catalog", code="NEWYEAR20")
+            num += 1
+            d.h2(f"{num:02d}", h, sec)
+        elif sec == "faq" and t == "h3":
+            q = text(x)
+            assert rest[i + 1][0] == "p", q
+            faq.append((q, style_links(rest[i + 1][1])))
+            i += 1
+        elif t == "h3":
+            d.raw(f'<h3 style="font-size:21px;line-height:1.3;font-weight:600;margin:32px 0 10px;">{text(x)}</h3>')
+        elif t == "p":
+            if "NEWYEAR20" in x:
+                promo_html = x
+            else:
+                d.para(style_links(x))
+        elif t in ("ul", "ol"):
+            items = re.findall(r"<li>(.*?)</li>", x, re.S)
+            tag = t
+            small = "font-size:15px;" if sec == "istochniki" else "font-size:17px;"
+            d.raw(f'<{tag} style="list-style:{"disc" if tag == "ul" else "decimal"} outside;padding-left:1.25em;margin:0 0 22px;">' + "".join(
+                f'<li style="display:list-item;{small}line-height:1.6;margin:0 0 8px;padding-left:4px;">{style_links(li.strip())}</li>' for li in items) + f"</{tag}>")
+        elif t == "table":
+            rows = [re.findall(r"<td>(.*?)</td>", r, re.S) for r in re.findall(r"<tr>(.*?)</tr>", x, re.S)]
+            head = [text(v) for v in rows[0]]
+            body = []
+            for r in rows[1:]:
+                first = text(r[0])
+                if first.startswith("Цена"):
+                    assert len(r) - 1 == len(c["price_cols"]), (first, c["price_cols"])
+                    r = ["Цена"] + [rub(price(s)) for s in c["price_cols"]]
+                if any(not text(v) for v in r):
+                    dropped.append(first)
+                    continue
+                body.append([(style_links(v.strip()), "font-weight:700;" if j == 0 else "") for j, v in enumerate(r)])
+            d.table(head, body, min_width=520 if len(head) > 2 else 0)
+        i += 1
+    close_section()
+    assert promo_html is not None, "нет строки с промокодом"
+
+    content = nbsp(d.html())
+    check(title, excerpt, content)
+    low = content.lower()
+    assert "премиал" not in low and "премиум" not in low and "LUXHOMM" not in content
+    assert "Цена на 07.12" not in content
+    post = {"title": title, "slug": c["slug"], "content": content, "excerpt": excerpt, "featured_media": c.get("cover", 0)}
+    json.dump(post, open(os.path.join(HERE, f"post_{n:02d}.json"), "w"), ensure_ascii=False)
+    print(f"{n:02d} {title} | {len(content)} символов | description {len(excerpt)} | цены:",
+          {s: cat[s] for s in c["price_cols"]}, "| без строк:", dropped or "-")
+    return post
+
+
+if __name__ == "__main__":
+    which = sys.argv[1] if len(sys.argv) > 1 else "all"
+    ns = list(A) if which == "all" else [int(which)]
+    cat = catalog()
+    for n in ns:
+        p = build(n, cat)
+        if "--draft" in sys.argv:
+            r = save_draft(os.path.join(HERE, f"draft_{n:02d}.json"), p["title"], p["slug"], p["content"], p["excerpt"], p["featured_media"])
+            print("   черновик:", r["id"], r["status"], f"https://luxhomme.store/wp-admin/post.php?post={r['id']}&action=edit")

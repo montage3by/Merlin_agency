@@ -43,28 +43,28 @@ R("Паровая швабра", "Паровая швабра: польза и �
   "EcoSteam Pro, SC-100 Max",
   "kak-vybrat-parovuyu-shvabru-dlya-kvartiry-i-chastnogo-doma; parovaya-shvabra-chto-mozhno-chistit; luchshie-parovye-shvabry-dlya-doma-rejting-modelej-luxhomm",
   "Выбор и поверхности уже есть в блоге, здесь польза, ограничения и кому не подходит. Про бактерии только со ссылкой на источник.",
-  fixed=D(7), status="Текст готов 07.12")
+  fixed=D(7), status="Черновик в WP 07.12, ждёт обложку")
 R("Кофемашина", "Кофемашина для капсул Nespresso, Dolce Gusto и чалд", "Как выбрать",
   "кофемашина для капсул nespresso", 3341, 23, "А", "caps",
   "кофемашина для чалд 1 635 / 2; кофемашина для капсул dolce gusto 1 486 / 3; для капсул и молотого кофе 558 / 36; универсальная капсульная 239 / 21; для nespresso и dolce gusto 183 / 1",
   "CoffeeMaker Classic, Caffio Professional",
   "kofemashina-4-v-1; kapsulnaya-kofemashina-dlya-doma; novye-kofemashiny-luxhomme",
   "В kofemashina-4-v-1 про одну машину, здесь выбор по формату капсул: совместимость, цена чашки, какую машину брать. Ссылка на новинки (novye-kofemashiny-luxhomme, задача Битрикс 39369).",
-  fixed=D(7), status="Текст готов 07.12")
+  fixed=D(7), status="Черновик в WP 07.12, ждёт обложку")
 R("Пылесос", "Беспроводной вертикальный пылесос: как выбрать по батарее", "Как выбрать",
   "беспроводной вертикальный пылесос", 127570, 7338, "А", "vac",
   "аккумуляторный вертикальный пылесос 4 210 / 171; моющий пылесос до 60 минут 252; вертикальный пылесос до 60 минут работы 78",
   "Aerlyn, Aqvion Pro",
   "kakoy-vertikalnyy-pylesos-vybrat; kakoj-vertikalnyj-pylesos-vybrat-dlya-kvartiry; luchshie-vertikalnye-pylesosy-dlya-doma-kak-vybrat-podhodyashhuyu-model",
   "Ёмкость и время работы только из карточек (Aerlyn 2200 мА·ч), без округлений.",
-  fixed=D(7), status="Текст готов 07.12")
+  fixed=D(7), status="Черновик в WP 07.12, ждёт обложку")
 R("Аэрогриль", "Что такое аэрогриль и как он работает: плюсы и минусы", "Гид",
   "что такое аэрогриль; как работает аэрогриль", None, None, "—", "aero",
   "аэрогриль для дома 63 649 / 123 (в блоге есть kak-vybrat-aerogril-dlya-doma, ссылкой)",
   "AirChef, AirChef Dual Pro",
   "kak-vybrat-aerogril-dlya-doma; aerogril-ili-duhovka-chto-luchshe-vybrat-dlya-doma; aerogril-bez-masla",
   "Вход в самый большой кластер сайта. Выбор не повторять, ссылкой на kak-vybrat-aerogril-dlya-doma.",
-  fixed=D(7), status="Текст готов 07.12")
+  fixed=D(7), status="Черновик в WP 07.12, ждёт обложку")
 R("Виброплатформа", "Виброплатформа uFit: как включить, режимы и музыка", "Инструкция",
   "виброплатформа luxhomme", 149, 9, "А", "vib",
   "виброплатформа с пультом 53 / 1 (позиция 31); с bluetooth 42 / 1; с музыкой 32 / 1 (позиция 67); 180 скоростей 29; 5 программ 14 (позиция 67)",
@@ -435,7 +435,7 @@ R("Виброплатформа", "Виброплатформа для поху�
   "виброплатформа для похудения", 19400, 1901, "А", "vib", "",
   "uFit 2D Standard, uFit 2D Pro, 3D с EMS и нагревом",
   "kak-pravilno-zanimatsya-na-vibroplatforme-novichku-uprazhneniya-i-rekomendatsii; vibroplatforma-ili-begovaya-dorozhka-chto-luchshe-dlya-domashnih-trenirovok",
-  "Без обещаний похудения, выводы со ссылками на исследования.", fixed=D(7), status="Текст готов 07.12")
+  "Без обещаний похудения, выводы со ссылками на исследования.", fixed=D(7), status="Черновик в WP 07.12, ждёт обложку")
 R("Виброплатформа", "Виброплатформа: отзывы покупателей, плюсы и минусы", "Отзывы",
   "виброплатформа отзывы", 7406, 1570, "А", "vib", "",
   "uFit 2D Standard, uFit 2D Pro, 3D с EMS и нагревом", "kak-vybrat-vibroplatformu-dlya-doma",

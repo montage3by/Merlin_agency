@@ -1,0 +1,405 @@
+{
+ "campaigns": {
+  "Campaigns": [
+   {
+    "Id": 716703308,
+    "Name": "ЕПК | Сайт | Бренд широкие | Luxhommè",
+    "Status": "ACCEPTED",
+    "State": "ON",
+    "NegativeKeywords": {
+     "Items": [
+      "!в !чем отличия",
+      "!в !чем разница",
+      "!в ереване",
+      "!для новичка",
+      "!если",
+      "!или",
+      "!как",
+      "!как пользоваться",
+      "!как правильно",
+      "!как разобрать",
+      "!на !что",
+      "!на какие",
+      "!не нагревает",
+      "!при аллергии",
+      "!при артрозе",
+      "!с заменой",
+      "!так ли",
+      "!чей",
+      "!что !за",
+      "!что !такое",
+      "!это !что",
+      "al ko",
+      "bearglow",
+      "carbon",
+      "deerma",
+      "dns",
+      "garlyn",
+      "gezatone",
+      "gfgril",
+      "honey",
+      "jindodo",
+      "laikonic",
+      "libhof",
+      "luxmon",
+      "noxlab",
+      "robicus",
+      "ruttenkraft",
+      "weissgauff",
+      "wishmaster",
+      "yamaguchi",
+      "авито",
+      "бу",
+      "вакансии",
+      "веста",
+      "видео",
+      "вред",
+      "вредна",
+      "гаджеты",
+      "галилео",
+      "гесс",
+      "деймен",
+      "детям",
+      "джиндодо",
+      "днс",
+      "дхшхв",
+      "зажевало",
+      "заклинило",
+      "запчасти",
+      "зачем",
+      "зерновой кофе",
+      "инструкция",
+      "какую",
+      "капсулы",
+      "леон",
+      "лучший",
+      "мвидео",
+      "мега техник",
+      "мегамаркет",
+      "медтехнике",
+      "можно ли",
+      "молотый кофе",
+      "насадки",
+      "неисправности",
+      "нельзя",
+      "обзор",
+      "оргазм",
+      "остеоартрозе",
+      "отзывы",
+      "отличается",
+      "ошибка",
+      "плата",
+      "плюсы !и минусы",
+      "позвоночник",
+      "полезна ли",
+      "поликистоз",
+      "польза",
+      "помогает ли",
+      "почему",
+      "пошибник",
+      "преимущества",
+      "производитель",
+      "противопоказана виброплатформа",
+      "работа",
+      "разморозка",
+      "реально ли",
+      "реванш",
+      "редмонд",
+      "резюме",
+      "рейтинг",
+      "ремонт",
+      "рецепты",
+      "сахарном диабете",
+      "сервисный центр",
+      "ситилинк",
+      "скинуть",
+      "сколько раз",
+      "спортмасокр",
+      "спортмастер",
+      "сравнение",
+      "сравни",
+      "стим люкс",
+      "стоит ли брать",
+      "сток центр",
+      "тweissgauff",
+      "толк",
+      "топ",
+      "тряпки",
+      "упражнения",
+      "установка",
+      "форум",
+      "хайпепфит",
+      "хупервайб",
+      "чаша",
+      "чижик",
+      "чита",
+      "шилова",
+      "шнур",
+      "экспандеры",
+      "эксперт",
+      "эльдорадо",
+      "эспандер",
+      "эффект",
+      "ямагучи"
+     ]
+    },
+    "UnifiedCampaign": {
+     "BiddingStrategy": {
+      "Search": {
+       "BiddingStrategyType": "AVERAGE_CPA_MULTIPLE_GOALS",
+       "AverageCpaMultipleGoals": {
+        "WeeklySpendLimit": 15000000000,
+        "BudgetType": "WEEKLY_BUDGET",
+        "ExplorationBudget": {
+         "MinimumExplorationBudget": 14000000000,
+         "IsMinimumExplorationBudgetCustom": "NO"
+        },
+        "BidCeiling": null
+       }
+      },
+      "Network": {
+       "BiddingStrategyType": "SERVING_OFF"
+      }
+     },
+     "Settings": [
+      {
+       "Option": "CHECKOUT_ENABLED",
+       "Value": "NO"
+      },
+      {
+       "Option": "ADD_METRICA_TAG",
+       "Value": "YES"
+      },
+      {
+       "Option": "ADD_TO_FAVORITES",
+       "Value": "NO"
+      },
+      {
+       "Option": "CAMPAIGN_EXACT_PHRASE_MATCHING_ENABLED",
+       "Value": "NO"
+      },
+      {
+       "Option": "ALTERNATIVE_TEXTS_ENABLED",
+       "Value": "YES"
+      },
+      {
+       "Option": "AUTO_ASSETS_ENABLED",
+       "Value": "NO"
+      },
+      {
+       "Option": "ENABLE_AREA_OF_INTEREST_TARGETING",
+       "Value": "YES"
+      },
+      {
+       "Option": "ENABLE_COMPANY_INFO",
+       "Value": "YES"
+      },
+      {
+       "Option": "ENABLE_SITE_MONITORING",
+       "Value": "YES"
+      },
+      {
+       "Option": "REQUIRE_SERVICING",
+       "Value": "YES"
+      },
+      {
+       "Option": "SHARED_ACCOUNT_ENABLED",
+       "Value": "YES"
+      }
+     ],
+     "TrackingParams": "utm_source=yandex&utm_medium=cpc&utm_campaign=lux_brand_{campaign_id}&utm_content={ad_id}_{source_type}&utm_term={keyword}",
+     "PriorityGoals": {
+      "Items": [
+       {
+        "GoalId": 579826240,
+        "Value": 2000000000,
+        "IsMetrikaSourceOfValue": "NO"
+       },
+       {
+        "GoalId": 577003156,
+        "Value": 300000000,
+        "IsMetrikaSourceOfValue": "NO"
+       },
+       {
+        "GoalId": 577003030,
+        "Value": 2000000000,
+        "IsMetrikaSourceOfValue": "NO"
+       },
+       {
+        "GoalId": 570909880,
+        "Value": 1500000000,
+        "IsMetrikaSourceOfValue": "NO"
+       }
+      ]
+     },
+     "CounterIds": {
+      "Items": [
+       103914820
+      ]
+     }
+    }
+   },
+   {
+    "Id": 716703431,
+    "Name": "ЕПК | Сайт | Товарная фид | NEWYEAR20 | 6 SKU",
+    "Status": "MODERATION",
+    "State": "SUSPENDED",
+    "NegativeKeywords": {
+     "Items": [
+      "!для !чего",
+      "!или",
+      "!как",
+      "!какая",
+      "!какие",
+      "!какое",
+      "!какой",
+      "!какую",
+      "!не работает",
+      "!своими руками",
+      "!чем",
+      "!что !лучше",
+      "!что !такое",
+      "!что !это",
+      "dns",
+      "ozon",
+      "wildberries",
+      "авито",
+      "бу",
+      "вайлдберриз",
+      "вакансии",
+      "видео",
+      "вред",
+      "вредный",
+      "днс",
+      "запчасти",
+      "зачем",
+      "инструкция",
+      "м видео",
+      "мвидео",
+      "мегамаркет",
+      "можно ли",
+      "насадки",
+      "обзор",
+      "озон",
+      "отзывы",
+      "отличие",
+      "ошибка",
+      "польза",
+      "почему",
+      "работа",
+      "разница",
+      "резюме",
+      "рейтинг",
+      "ремонт",
+      "рецепт",
+      "руководство",
+      "сервисный центр",
+      "ситилинк",
+      "сравнение",
+      "схема",
+      "топ",
+      "форум",
+      "эльдорадо",
+      "яндекс маркет"
+     ]
+    },
+    "UnifiedCampaign": {
+     "BiddingStrategy": {
+      "Search": {
+       "BiddingStrategyType": "PAY_FOR_CONVERSION",
+       "PayForConversion": {
+        "Cpa": 1300000000,
+        "GoalId": 703386212,
+        "WeeklySpendLimit": 7000000000,
+        "BudgetType": "WEEKLY_BUDGET"
+       }
+      },
+      "Network": {
+       "BiddingStrategyType": "NETWORK_DEFAULT"
+      }
+     },
+     "Settings": [
+      {
+       "Option": "CHECKOUT_ENABLED",
+       "Value": "NO"
+      },
+      {
+       "Option": "ADD_METRICA_TAG",
+       "Value": "YES"
+      },
+      {
+       "Option": "ADD_TO_FAVORITES",
+       "Value": "NO"
+      },
+      {
+       "Option": "CAMPAIGN_EXACT_PHRASE_MATCHING_ENABLED",
+       "Value": "NO"
+      },
+      {
+       "Option": "ALTERNATIVE_TEXTS_ENABLED",
+       "Value": "YES"
+      },
+      {
+       "Option": "AUTO_ASSETS_ENABLED",
+       "Value": "NO"
+      },
+      {
+       "Option": "ENABLE_AREA_OF_INTEREST_TARGETING",
+       "Value": "YES"
+      },
+      {
+       "Option": "ENABLE_COMPANY_INFO",
+       "Value": "YES"
+      },
+      {
+       "Option": "ENABLE_SITE_MONITORING",
+       "Value": "YES"
+      },
+      {
+       "Option": "REQUIRE_SERVICING",
+       "Value": "YES"
+      },
+      {
+       "Option": "SHARED_ACCOUNT_ENABLED",
+       "Value": "YES"
+      }
+     ],
+     "TrackingParams": "utm_source=yandex&utm_medium=cpc&utm_campaign=lux_feed_ny20_{campaign_id}&utm_content={ad_id}_{source_type}&utm_term={keyword}",
+     "PriorityGoals": null,
+     "CounterIds": {
+      "Items": [
+       103914820
+      ]
+     }
+    }
+   }
+  ]
+ },
+ "adgroups": {
+  "AdGroups": [
+   {
+    "Id": 5831926111,
+    "Name": "6 SKU: кофемашины, AirChef Dual Pro, Aerlyn, Cleneo Pro",
+    "RegionIds": [
+     225
+    ],
+    "NegativeKeywords": null,
+    "TrackingParams": ""
+   }
+  ]
+ },
+ "ads": null,
+ "feeds": {
+  "Feeds": [
+   {
+    "Id": 4127969,
+    "Name": "Luxhommè сайт: товарная NEWYEAR20, 6 SKU (файл из каталога)",
+    "SourceType": "FILE",
+    "FilterSchema": "PerformanceDefault",
+    "UpdatedAt": "2026-12-08T02:39:54",
+    "NumberOfItems": 6,
+    "Status": "DONE"
+   }
+  ]
+ }
+}

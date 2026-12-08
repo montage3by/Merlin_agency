@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<yml_catalog date="2026-12-08 09:35">
+<shop>
+<name>Luxhommè</name>
+<company>ООО «САУДАГАР Е-КОМ»</company>
+<url>https://luxhomme.store</url>
+<currencies><currency id="RUR" rate="1"/></currencies>
+<categories>
+<category id="1">Техника для уборки</category>
+<category id="2">Техника для кухни</category>
+<category id="3">Техника для занятий спортом</category>
+</categories>
+<offers>
+<offer id="5676356" available="true">
+<url>https://luxhomme.store/products/airgrill-dual-pro</url>
+<price>14393</price>
+<oldprice>16990</oldprice>
+<currencyId>RUR</currencyId>
+<categoryId>2</categoryId>
+<picture>https://luxhomme.store/wp-content/uploads/2026/07/aerogril-14-1.png</picture>
+<picture>https://luxhomme.store/wp-content/uploads/2026/07/aerogril-12.3-1.png</picture>
+<picture>https://luxhomme.store/wp-content/uploads/2026/07/aerogril-14-3.png</picture>
+<picture>https://luxhomme.store/wp-content/uploads/2026/07/oblozhka-3-5.png</picture>
+<picture>https://luxhomme.store/wp-content/uploads/2026/07/Sloj-2-kopiya-2-3.png</picture>
+<name>Аэрогриль с двумя чашами Luxhommè AirChef Dual Pro</name>
+<vendor>Luxhommè</vendor>
+<model>AirChef Dual Pro</model>
+<typePrefix>Аэрогриль с двумя чашами</typePrefix>
+<description>Аэрогриль Luxhommè AirChef Dual Pro — это две независимые камеры в одном корпусе. Верхняя чаша на 7 литров и нижняя на 5 работают как отдельные приборы: у каждой свой нагреватель, своя программа и своя температура. Готовьте мясо и гарнир, горячее и выпечку одновременно, без смешивания запахов и вкусов. Мощность 3200 Вт (два ТЭНа по 1600 Вт) и циркуляция горячего воздуха Rapid Air — корочка снаружи, сочность внутри, почти без масла. Две чаши: 7 л сверху и 5 л снизу, независимое управление каждой. 18 автоматических программ: картофель фри, крылышки, рёбрышки, стейки, рыба, овощи, выпечка, йогурт</description>
+<sales_notes>Скидка 20% на весь заказ по промокоду NEWYEAR20</sales_notes>
+<delivery>true</delivery>
+<vendorCode>AEROGRIL2CHASHI</vendorCode>
+</offer>
+</offers>
+</shop>
+</yml_catalog>

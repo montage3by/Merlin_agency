@@ -1,4 +1,4 @@
-"""Загружает обложки статей 07.12 в медиатеку WP (alt и название) и пишет covers.json {номер статьи: {id, url}}.
+"""Загружает обложки статей декабря (01–05 от 07.12, 06–10 от 08.12) в медиатеку WP (alt и название) и пишет covers.json {номер статьи: {id, url}}.
 Уже загруженные (есть в covers.json) пропускает. usage: python3 -I upload_covers.py"""
 import json
 import os
@@ -18,12 +18,22 @@ C = {
            "Кофемашины CoffeeMaker Classic и Caffio Professional, капсулы, чалды и молотый кофе"),
     "05": ("luxhomme-blog-chto-takoe-aerogril-cover.jpg",
            "Аэрогриль AirChef с выдвинутой чашей и аэрогриль AirChef Dual Pro с двумя чашами"),
+    "06": ("luxhomme-blog-kak-myt-poly-moyushhim-pylesosom-cover.jpg",
+           "Моющий пылесос Aqvion Pro моет плиточный пол на светлой кухне"),
+    "07": ("luxhomme-blog-cena-kofemashiny-cover.jpg",
+           "Кофемашины CoffeeMaker Classic и Caffio Professional на столешнице, эспрессо и капучино"),
+    "08": ("luxhomme-blog-chto-podarit-zhene-cover.jpg",
+           "Кофемашина Caffio Professional и аэрогриль AirChef Dual Pro среди новогодних подарков"),
+    "09": ("luxhomme-blog-besprovodnoj-moyushhij-pylesos-cover.jpg",
+           "Моющий пылесос Aqvion Pro на зарядной базе и моющий пылесос Cleneo Pro в гостиной"),
+    "10": ("luxhomme-blog-cena-aerogrilya-cover.jpg",
+           "Аэрогрили AirChef и AirChef Dual Pro с готовой едой на кухонном острове"),
 }
 state_f = os.path.join(HERE, "covers.json")
 state = json.load(open(state_f)) if os.path.exists(state_f) else {}
 for n, (fn, alt) in C.items():
-    if n in state:
-        continue
+    if str(int(n)) in state or not os.path.exists(os.path.join(COV, fn)):
+        continue  # уже загружена или файла обложки ещё нет
     data = open(os.path.join(COV, fn), "rb").read()
     req = urllib.request.Request(API, method="POST", data=data, headers={
         "Content-Type": "image/jpeg", "Content-Disposition": f'attachment; filename="{fn}"'})

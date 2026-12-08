@@ -3,7 +3,7 @@
 Строка про NEWYEAR20 превращается в тёмный блок с промокодом перед «Частыми вопросами»: 01.01 убрать (promo=False) и пересобрать.
 Строки таблиц с пустой ячейкой не выводятся (нет данных на сайте).
 
-usage: python3 -I build_posts.py <1-5|all> [--draft]
+usage: python3 -I build_posts.py <1-10|all> [--draft]
 Без --draft только собирает post_0X.json. С --draft создаёт или обновляет черновик (status draft). Никогда не публикует."""
 import html as H
 import json
@@ -14,13 +14,14 @@ import sys
 HERE = os.path.dirname(os.path.abspath(__file__))
 SRC = os.path.dirname(HERE)
 sys.path.insert(0, os.path.join(SRC, "..", "2026-11", "wp"))
-from lux_blog import Doc, P, S, INK, catalog, rub, save_draft, check  # noqa: E402
+from lux_blog import Doc, P, S, INK, NY, catalog, rub, save_draft, check  # noqa: E402
 
 AER, AQV = "vertikalnyj-suhoj-pylesos-aerlyn", "vertikalnyj-moyushhij-pylesos-aqvion-pro"
 ECO, SC = "ecosteam-pro", "sc-100"
 S2, PRO, D3 = "ufit-2d", "ufit-2d-ems", "vibroplatforma-dlya-pohudeniya-3d-c-ems-tokami-i-nagrevom-do-150-kg"
 COF, CAF = "coffee", "caffio-professional"
 AIR, DUAL = "airgrill", "airgrill-dual-pro"
+CLN = "kompaktnyj-moyushhij-pylesos-cleneo-pro"
 
 # Тексты карточек сверены с описаниями товаров на сайте 07.12 и с текстами статей.
 P.update({
@@ -83,6 +84,38 @@ A = {
             summary=("Аэрогриль готовит горячим воздухом: продукты румянятся, как при жарке, а масла нужно намного меньше. Минусы: ограниченный объём и место на столе",
                      [("Одна чаша, 5,5 л", "AirChef", AIR, "sravnenie"), ("Две чаши, 7 и 5 л", "AirChef Dual Pro", DUAL, "sravnenie")]),
             price_cols=[AIR, DUAL], cards=("sravnenie", [AIR, DUAL])),
+    # 08.12–09.12: план №6, 7, 9, 10, 11 (№8 uFit уже черновик 5683614 с 30.11)
+    6: dict(src="06_kak-myt-poly-moyushhim-pylesosom.html",
+            slug="kak-myt-poly-moyushhim-pylesosom",
+            anchors=["podgotovka", "poryadok", "rezhimy", "pokrytiya", "oshibki", "uhod", "faq"],
+            summary=("Мойте от дальней комнаты к выходу тёплой водой до 60 °C и без лишнего средства. После уборки запустите самоочистку и вымойте бак грязной воды",
+                     [("Моет и пылесосит за один проход", "Aqvion Pro", AQV, "rezhimy")]),
+            price_cols=[AQV], cards=("rezhimy", [AQV])),
+    7: dict(src="07_cena-kofemashiny-dlya-doma.html",
+            slug="cena-kofemashiny-dlya-doma",
+            anchors=["ot-chego", "tipy", "za-chto-platit", "rashody", "sravnenie", "faq"],
+            summary=("Цену определяют тип машины, капучинатор и удобство. Для эспрессо хватит капсульной 4 в 1, для капучино каждый день стоит доплатить за автоматический капучинатор",
+                     [("Капсулы, чалды и молотый", "CoffeeMaker Classic", COF, "sravnenie"), ("Автоматический капучинатор", "Caffio Professional", CAF, "sravnenie")]),
+            price_cols=[COF, CAF], cards=("sravnenie", [COF, CAF])),
+    8: dict(src="08_chto-podarit-zhene-na-novyj-god.html",
+            slug="chto-podarit-zhene-na-novyj-god",
+            anchors=["kak-vybrat", "kofe", "kuhnya", "uborka", "zdorove", "do-10000", "sertifikat", "faq"],
+            summary=("Выбирайте технику под её привычки: кофе по утрам, готовка, уборка или домашние тренировки. Не уверены, что угадаете, подарите сертификат",
+                     [("Капучино одной кнопкой", "Caffio Professional", CAF, "kofe"), ("Две чаши, 7 и 5 л", "AirChef Dual Pro", DUAL, "kuhnya"),
+                      ("Полы без ведра и тряпки", "Aqvion Pro", AQV, "uborka"), ("3D, EMS и нагрев", "uFit 3D Max", D3, "zdorove")]),
+            price_cols=[CAF, DUAL, AQV, CLN, D3], cards={"kofe": [CAF], "kuhnya": [DUAL], "uborka": [AQV, CLN], "zdorove": [D3]}, theme=NY),
+    9: dict(src="09_besprovodnoj-moyushhij-pylesos-plyusy-i-minusy.html",
+            slug="besprovodnoj-moyushhij-pylesos-plyusy-i-minusy",
+            anchors=["kak-rabotaet", "plyusy", "minusy", "komu", "sravnenie", "faq"],
+            summary=("Моет и пылесосит за один проход и сам чистит щётку. Минусы: вес, время работы от аккумулятора и уход за баками после каждой уборки",
+                     [("Беспроводной, моет полы", "Aqvion Pro", AQV, "sravnenie"), ("От сети, пар и мебель", "Cleneo Pro", CLN, "sravnenie")]),
+            price_cols=[AQV, CLN], cards=("sravnenie", [AQV, CLN])),
+    10: dict(src="10_cena-aerogrilya.html",
+             slug="cena-aerogrilya",
+             anchors=["ot-chego", "platit", "sekonomit", "sravnenie", "proverit", "faq"],
+             summary=("Цену определяют объём, число чаш и мощность. Платите за объём под семью и за вторую чашу, если готовите ужин целиком",
+                      [("Одна чаша, 5,5 л", "AirChef", AIR, "sravnenie"), ("Две чаши, 7 и 5 л", "AirChef Dual Pro", DUAL, "sravnenie")]),
+             price_cols=[AIR, DUAL], cards=("sravnenie", [AIR, DUAL])),
 }
 
 LINK = f"color:{INK};"
@@ -129,7 +162,7 @@ def build(n, cat, promo=True):
     assert len(h2s) == len(c["anchors"]), (h2s, c["anchors"])
     anchor = dict(zip(h2s, c["anchors"]))
 
-    d = Doc()
+    d = Doc(c.get("theme"))
     lead, rest = els[0], els[1:]
     assert lead[0] == "p"
     d.para(style_links(lead[1]), "font-size:19px;line-height:1.6;margin-bottom:28px;")
@@ -145,10 +178,10 @@ def build(n, cat, promo=True):
         if faq:
             d.faq(faq.copy())
             faq.clear()
-        if sec == c["cards"][0]:
-            for s in c["cards"][1]:
-                if cat[s][1]:
-                    d.card(s, price(s), "Для тех, кто")
+        cmap = c["cards"] if isinstance(c["cards"], dict) else {c["cards"][0]: c["cards"][1]}
+        for s in cmap.get(sec, []):
+            if cat[s][1]:
+                d.card(s, price(s), "Для тех, кто")
 
     i = 0
     while i < len(rest):

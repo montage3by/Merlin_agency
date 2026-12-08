@@ -79,7 +79,7 @@ R("Подарки", "Что подарить жене на Новый год: п
   "подарок жене на новый год; подарок девушке на новый год",
   "Caffio Professional, Cleneo Pro, 3D с EMS и нагревом, AirChef Dual Pro",
   "chto-podarit-na-novyj-god-tehnika-dlya-doma; podarok-mame-po-byudzhetu",
-  "Из плана ноября. CremaX на 07.12 нет в наличии: в подборку не ставить.", fixed=D(8))
+  "Из плана ноября. CremaX на 07.12 нет в наличии: в подборку не ставить.", fixed=D(8), status="Черновик в WP 08.12 (пост 5683856)")
 R("Паровая швабра", "Паровая швабра EcoSteam Pro и SC-100 Max: сборка и насадки", "Инструкция",
   "паровая швабра с насадками", 2091, 153, "А", "steam",
   "luxhomme ecosteam pro насадки 62; luxhomme sc 100 max насадки 43; многофункциональная паровая швабра 163 / 12; паровая швабра 3 в 1 125 / 6",
@@ -141,7 +141,7 @@ R("Аэрогриль", "Цена аэрогриля: сколько стоит 
   "аэрогриль цена", 21252, 1251, "А", "aero", "аэрогриль до 5000 рублей 117 / 5",
   "AirChef, AirChef Dual Pro",
   "kak-vybrat-aerogril-dlya-doma",
-  "Цены сайта на день публикации, рыночные диапазоны из открытых источников с датой.")
+  "Цены сайта на день публикации, рыночные диапазоны из открытых источников с датой.", status="Черновик в WP 08.12 (пост 5683858)")
 R("Аэрогриль", "Программы аэрогриля: что значит каждая и когда нужна ручная", "Гид",
   "аэрогриль с программами", 7012, 2, "А", "aero",
   "аэрогриль 12 программ 4 409 / 16 (позиция 9)",
@@ -216,7 +216,7 @@ R("Кофемашина", "Цена кофемашины для дома: ско
   "кофемашина цена", 17250, 342, "А", "cof", "",
   "CoffeeMaker Classic, Caffio Professional",
   "kakuyu-kofemashinu-vybrat-dlya-doma-sovety-i-rekomendatsii; kapsulnaya-ili-zernovaya-kofemashina-chto-luchshe-dlya-doma",
-  "Цены сайта на день публикации.")
+  "Цены сайта на день публикации.", status="Черновик в WP 08.12 (пост 5683855)")
 R("Кофемашина", "Кофемашина для офиса: какую выбрать на 5–15 человек", "Как выбрать",
   "кофемашина для офиса", 3318, 639, "А", "cof", "",
   "Caffio Professional, CoffeeMaker Classic", "kapsulnaya-ili-zernovaya-kofemashina-chto-luchshe-dlya-doma",
@@ -264,11 +264,11 @@ R("Кофемашина", "Новогодние кофейные напитки:
 R("Пылесос", "Как мыть полы моющим пылесосом: порядок и 7 ошибок", "Инструкция",
   "моющий пылесос для дома", 58922, 7020, "А", "wash",
   "как мыть полы вертикальным пылесосом 293 (И)",
-  "Aqvion Pro", "moyushhij-ili-obychnyj-vertikalnyj-pylesos-chto-luchshe-vybrat; pylesos-dlya-laminata-i-plitki", "")
+  "Aqvion Pro", "moyushhij-ili-obychnyj-vertikalnyj-pylesos-chto-luchshe-vybrat; pylesos-dlya-laminata-i-plitki", "", status="Черновик в WP 08.12 (пост 5683854)")
 R("Пылесос", "Беспроводной моющий пылесос: плюсы и минусы для квартиры", "Гид",
   "беспроводной моющий пылесос", 49460, 907, "А", "wash",
   "аккумуляторный моющий пылесос 1 662 / 153",
-  "Aqvion Pro", "vertikalnyj-moyushhij-i-kompaktnyj-pylesos-v-chyom-raznitsa-i-kak-vybrat", "")
+  "Aqvion Pro", "vertikalnyj-moyushhij-i-kompaktnyj-pylesos-v-chyom-raznitsa-i-kak-vybrat", "", status="Черновик в WP 08.12 (пост 5683857)")
 R("Пылесос", "Вертикальный пылесос или обычный: заменит ли он старый", "Сравнение",
   "вертикальный пылесос для дома", 38055, 369, "А", "vac", "",
   "Aerlyn, Aqvion Pro", "luchshie-vertikalnye-pylesosy-dlya-doma-kak-vybrat-podhodyashhuyu-model; kakoj-vertikalnyj-pylesos-vybrat-dlya-kvartiry",

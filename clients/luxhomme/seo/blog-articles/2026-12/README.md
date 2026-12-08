@@ -66,3 +66,22 @@ Google Drive: папка «Luxhommè: статьи блога (декабрь 20
 - AirChef 5,5 л: в описании 35–200 °C и таймер 1–60 минут, в таблице характеристик 30–220 °C и до 8 часов (1–480 мин). Опубликованные статьи «Подарок маме по бюджету» (5683486) и «Что подарить на Новый год 2027» (5683487) пишут по таблице характеристик (30–220 °C, 8 часов). В статье «Что такое аэрогриль» температура и таймер AirChef не указаны до подтверждения.
 - Aerlyn: в описании «резервуар для воды 0,8 л», в характеристиках пылесборник 0,8 л и бак чистой воды 330 мл.
 - EcoSteam Pro: в описании «30 г/мин», в характеристиках 18–20 г/мин (базовая) и 25–30 (усиленная).
+
+## 08.12: пять статей черновиками (не опубликованы)
+
+Взяты №6, 7, 9 (08.12) и №10, 11 (09.12) из плана. №8 «Виброплатформа uFit: как включить, режимы и музыка» уже лежит черновиком 5683614 и ждёт раздела о Bluetooth, поэтому её не трогал.
+
+| № плана | Файл | URL | Черновик WP | Превью |
+|---|---|---|---|---|
+| 6 | `06_kak-myt-poly-moyushhim-pylesosom.html` | /blog/kak-myt-poly-moyushhim-pylesosom | 5683854: https://luxhomme.store/wp-admin/post.php?post=5683854&action=edit | `previews/preview_06_*` |
+| 7 | `07_cena-kofemashiny-dlya-doma.html` | /blog/cena-kofemashiny-dlya-doma | 5683855: https://luxhomme.store/wp-admin/post.php?post=5683855&action=edit | `previews/preview_07_*` |
+| 9 | `08_chto-podarit-zhene-na-novyj-god.html` | /blog/chto-podarit-zhene-na-novyj-god | 5683856: https://luxhomme.store/wp-admin/post.php?post=5683856&action=edit | `previews/preview_08_*` |
+| 10 | `09_besprovodnoj-moyushhij-pylesos-plyusy-i-minusy.html` | /blog/besprovodnoj-moyushhij-pylesos-plyusy-i-minusy | 5683857: https://luxhomme.store/wp-admin/post.php?post=5683857&action=edit | `previews/preview_09_*` |
+| 11 | `10_cena-aerogrilya.html` | /blog/cena-aerogrilya | 5683858: https://luxhomme.store/wp-admin/post.php?post=5683858&action=edit | `previews/preview_10_*` |
+
+- Факты сверены 08.12 с таблицами характеристик и FAQ на карточках товаров, для Aqvion Pro ещё с руководством (PDF на карточке). Что именно сверено, в служебной таблице каждого файла.
+- Сборка: `python3 -I wp/build_posts.py <6-10|all> [--draft]`. В статье 08 новогоднее оформление (`theme=NY`) и карточки товаров в 4 разделах.
+- Рыночных диапазонов цен в статьях 07 и 10 нет: поиск 08.12 не дал надёжных данных с датой. Сравнение только по моделям сайта, цены из каталога при сборке.
+- AirChef: температура, таймер и управление с телефона не указаны (расхождение на карточке, см. ниже).
+- Обложки: промпты `covers/PROMPTS_2026-12-08.md`, фото товаров для ChatGPT в архиве `luxhomme-covers-refs-0812.zip` (передан в чат). Загрузка: `wp/upload_covers.py` (имена файлов и alt 06–10 уже прописаны, загружает только те обложки, что лежат в `covers/`).
+- Перед публикацией: обложки, пересборка цен с `--draft`, публикация по команде. В статью 09 после публикации 06 добавить ссылку на «Как мыть полы моющим пылесосом». После публикации отправить URL на переобход в Вебмастере. 01.01 убрать блок NEWYEAR20.

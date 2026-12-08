@@ -1,0 +1,13 @@
+{
+ "saved": "2026-12-08, до перевода ретаргетинга на цель «Заказ оплачен»",
+ "campaign": 716705252,
+ "State": "SUSPENDED (остановлена вручную 08.12)",
+ "BiddingStrategy": {
+  "Search": {"BiddingStrategyType": "SERVING_OFF"},
+  "Network": {"BiddingStrategyType": "PAY_FOR_CONVERSION",
+              "PayForConversion": {"Cpa": 1300, "GoalId": 703386212, "WeeklySpendLimit": 5000, "BudgetType": "WEEKLY_BUDGET"}}
+ },
+ "PriorityGoals": null,
+ "CounterIds": [103914820],
+ "AttributionModel": "AUTO"
+}

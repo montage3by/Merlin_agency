@@ -20,7 +20,7 @@ Google Drive, папка «Luxhommè: статьи блога (ДМ и НГ 2026
 |---|---|---|---|
 | Подарок маме по бюджету: до 5 000, 10 000 и 20 000 ₽ (`/blog/podarok-mame-po-byudzhetu`) | 5683486: https://luxhomme.store/wp-admin/post.php?post=5683486&action=edit | `wp/build_post_02.py` | `wp/preview_02_*.jpg` |
 | Что подарить на Новый год 2027: техника по бюджету (`/blog/chto-podarit-na-novyj-god-tehnika-dlya-doma`), опубликована 30.11 в 12:35 | 5683487: https://luxhomme.store/wp-admin/post.php?post=5683487&action=edit | `wp/build_post_03.py` | `wp/preview_03_*.jpg` |
-| Виброплатформа uFit: как включить, режимы и музыка (`/blog/vibroplatforma-ufit-kak-vklyuchit-rezhimy-skorost-muzyka`), черновик 30.11 | 5683614: https://luxhomme.store/wp-admin/post.php?post=5683614&action=edit | `wp/build_post_04.py` | `wp/preview_04_*.jpg` |
+| Виброплатформа uFit: как включить, режимы и музыка (`/blog/vibroplatforma-ufit-kak-vklyuchit-rezhimy-skorost-muzyka`), опубликована 08.12 в 09:16 | 5683614: https://luxhomme.store/wp-admin/post.php?post=5683614&action=edit | `wp/build_post_04.py` | `wp/preview_04_*.jpg` |
 
 - Вёрстка в фирменном стиле, как у статьи ко Дню матери; общие блоки в `wp/lux_blog.py`.
 - Цены, наличие и группы по бюджету берутся из каталога в момент сборки. Пересобрать и обновить черновик: `python3 -I wp/build_post_0X.py --draft` (публикации нет, только черновик). Статью на 01.12 пересобрать утром 01.12: после Чёрной пятницы цены и группы изменятся.
@@ -32,8 +32,8 @@ Google Drive, папка «Luxhommè: статьи блога (ДМ и НГ 2026
 
 ## Статья 04 «Виброплатформа uFit» (30.11)
 
-- Черновик в WP 5683614 (не опубликован). Текст из `04_vibroplatforma-ufit-kak-vklyuchit-rezhimy.html`, вёрстка блоками `lux_blog.py`.
-- Раздела о подключении телефона по Bluetooth нет: в PDF-инструкциях его нет. Вместо него плашка «скоро добавим» и контакты службы заботы. Дописать по Word-инструкции клиента.
+- Запись 5683614, опубликована 08.12 в 09:16 по команде «сделай сам то что осталось». Текст из `04_vibroplatforma-ufit-kak-vklyuchit-rezhimy.html`, вёрстка блоками `lux_blog.py`. Проверено на витрине: 200, title, H1, canonical, `index, follow`, 24 ссылки отвечают 200.
+- Bluetooth (08.12): Word-инструкции клиента на Drive нет. Шаги взяты из PDF-инструкции 3D (стр. 17 «Функция BLUETOOTH», `Rukovodstvo-Vibro-3D-1-_compressed.pdf`): выбрать «LUXHOMME uFit 3D», голосовые сообщения при подключении и отключении. В инструкциях 2D и 2D Pro порядок подключения и имя устройства не указаны: в статье так и написано, плюс контакты службы заботы. Если клиент пришлёт имя 2D в списке Bluetooth, дописать и обновить через `update_published`.
 - uFit 3D Max в каталоге называется «Виброплатформа 3D с EMS и нагревом»: в статье дана пометка под таблицей моделей.
 - Статья 03 опубликована вручную 30.11 в 12:35, а не 01.12. Пересборка `build_post_03.py --draft` теперь не сработает (save_draft не трогает опубликованные записи): цены обновлять по команде.
 

@@ -71,7 +71,7 @@ Google Drive: папка «Luxhommè: статьи блога (декабрь 20
 
 Взяты №6, 7, 9 (08.12) и №10, 11 (09.12) из плана. №8 «Виброплатформа uFit: как включить, режимы и музыка» уже лежит черновиком 5683614 и ждёт раздела о Bluetooth, поэтому её не трогал.
 
-| № плана | Файл | URL | Черновик WP | Превью |
+| № плана | Файл | URL | Запись WP | Превью |
 |---|---|---|---|---|
 | 6 | `06_kak-myt-poly-moyushhim-pylesosom.html` | /blog/kak-myt-poly-moyushhim-pylesosom | 5683854: https://luxhomme.store/wp-admin/post.php?post=5683854&action=edit | `previews/preview_06_*` |
 | 7 | `07_cena-kofemashiny-dlya-doma.html` | /blog/cena-kofemashiny-dlya-doma | 5683855: https://luxhomme.store/wp-admin/post.php?post=5683855&action=edit | `previews/preview_07_*` |
@@ -108,17 +108,17 @@ Google Drive: папка «Luxhommè: статьи блога (декабрь 20
 - В `/sitemap.xml` 08.12 16 адресов, товаров 0 (07.12 было 35, из них 19 товаров), статей 0. Задача разработчику, подробности в той же задаче для виджета.
 - Снятие NEWYEAR20: `wp/remove_promo.py`. Без ключей проверяет, что все опубликованные статьи декабря пересобираются без промокода (прогон 08.12: 10 из 10, на сайте блок есть во всех 10). С `--apply` обновляет записи, раньше 01.01.2027 по МСК не запускается. Новые статьи с 09.12 попадут в список сами, если опубликованы через `publish.py`.
 
-## 09.12: пять статей (черновики, не опубликованы)
+## 09.12: пять статей (опубликованы 09.12)
 
 Взяты №12, 13, 15, 17 и 19 из плана. Статьи-отзывы №14 и 16 пропущены: нужна выгрузка реальных отзывов.
 
-| № плана | Файл | URL | Черновик WP | Превью |
+| № плана | Файл | URL | Запись WP | Превью |
 |---|---|---|---|---|
-| 12 | `11_kofemashina-dlya-ofisa.html` | /blog/kofemashina-dlya-ofisa | 5683883: https://luxhomme.store/wp-admin/post.php?post=5683883&action=edit | `previews/preview_11_*` |
-| 13 | `12_paroochistitel-ili-parovaya-shvabra.html` | /blog/paroochistitel-ili-parovaya-shvabra | 5683884: https://luxhomme.store/wp-admin/post.php?post=5683884&action=edit | `previews/preview_12_*` |
-| 15 | `13_vertikalnyj-pylesos-ili-obychnyj.html` | /blog/vertikalnyj-pylesos-ili-obychnyj | 5683885: https://luxhomme.store/wp-admin/post.php?post=5683885&action=edit | `previews/preview_13_*` |
-| 17 | `14_parovaya-shvabra-sborka-i-nasadki.html` | /blog/parovaya-shvabra-sborka-i-nasadki | 5683886: https://luxhomme.store/wp-admin/post.php?post=5683886&action=edit | `previews/preview_14_*` |
-| 19 | `15_programmy-aerogrilya.html` | /blog/programmy-aerogrilya | 5683887: https://luxhomme.store/wp-admin/post.php?post=5683887&action=edit | `previews/preview_15_*` |
+| 12 | `11_kofemashina-dlya-ofisa.html` | https://luxhomme.store/blog/kofemashina-dlya-ofisa | 5683883 | `previews/preview_11_*` |
+| 13 | `12_paroochistitel-ili-parovaya-shvabra.html` | https://luxhomme.store/blog/paroochistitel-ili-parovaya-shvabra | 5683884 | `previews/preview_12_*` |
+| 15 | `13_vertikalnyj-pylesos-ili-obychnyj.html` | https://luxhomme.store/blog/vertikalnyj-pylesos-ili-obychnyj | 5683885 | `previews/preview_13_*` |
+| 17 | `14_parovaya-shvabra-sborka-i-nasadki.html` | https://luxhomme.store/blog/parovaya-shvabra-sborka-i-nasadki | 5683886 | `previews/preview_14_*` |
+| 19 | `15_programmy-aerogrilya.html` | https://luxhomme.store/blog/programmy-aerogrilya | 5683887 | `previews/preview_15_*` |
 
 - Факты сверены 09.12 с таблицами характеристик и FAQ на карточках, сборка, режимы и насадки швабр и программы аэрогрилей ещё и с руководствами (PDF на карточках; у Dual Pro и Caffio PDF из картинок, прочитаны по страницам). Что именно сверено, в служебной таблице каждого файла.
 - Гарантию в новых статьях не упоминаем: на карточках 3 года, в руководствах CoffeeMaker, SC-100 Max и Dual Pro базовая гарантия 1 год (открытый вопрос о гарантии).
@@ -126,7 +126,9 @@ Google Drive: папка «Luxhommè: статьи блога (декабрь 20
 - Сборка: `python3 -I wp/build_posts.py <11-15> [--draft]`. 36 внутренних ссылок на статьи и товары отдают 200 (09.12).
 - Тексты карточек товаров в `wp/build_posts.py` поправлены 09.12: CoffeeMaker Classic (было «встроенный капучинатор, 4 режима», на карточке ручной капучинатор и 2 режима), SC-100 Max (было «подача пара меняется вместе с насадкой», на карточке 2 режима кнопкой), AirChef (убрано «без предварительного нагрева»: руководство советует разогрев), AirChef Dual Pro (убраны 30–220 °C и 8 часов: в руководстве 60–200 °C). Опубликованные статьи от этого не меняются; при снятии NEWYEAR20 01.01 (`remove_promo.py --apply`) в статьях 02, 04, 05, 07, 08, 10 обновятся и эти тексты карточек.
 - Обложки: промпты `covers/PROMPTS_2026-12-09.md`, фото товаров для ChatGPT в архиве `luxhomme-covers-refs-0912.zip` (передан в чат 09.12, в репозиторий не кладём). Имена файлов и alt 11–15 прописаны в `wp/upload_covers.py`.
-- Перед публикацией: обложки, пересборка цен с `--draft`, публикация по команде, после публикации переобход в Вебмастере. 01.01 снять NEWYEAR20.
+- Обложки получены 09.12, обрезка 1536×640 из 1536×1024 (сдвиг по высоте под технику) и увеличение до 2400×1000, JPG 231–397 КБ, медиатека 5683888–5683892 (`wp/covers.json`). Размыты искаженные надписи: «MILK» на молочнике Caffio (обложка 11), логотип на передней панели и на панели управления Dual Pro (обложка 15). Техника сверена с фото товаров на сайте. На ПК шапка режет верх экрана Caffio (11), ручки и площадки швабр (12), верх Dual Pro (15); на телефоне видно целиком.
+- Опубликованы 09.12 по команде Ираклия (`wp/publish.py 11…15`). Проверено на витрине: код 200, title, H1, обложка, блок NEWYEAR20, canonical на себя, `index, follow`, все 5 в списке /blog. Статья 14 первые секунды после публикации отдавала шаблон главной (кэш витрины), через минуту открылась нормально.
+- Переобход: 5 адресов добавлены в задачу виджету `seo/reindex-2026-12-08/widget-pereobhod-statej.md`. 01.01 снять NEWYEAR20 (`remove_promo.py` подхватит 11–15 сам).
 
 ## Расхождения, найденные 09.12 (уточнить у клиента)
 

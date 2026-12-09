@@ -63,3 +63,15 @@
 - Через 5–7 дней проверить статьи в поиске Яндекса и Google (статус URL, показы в Вебмастере и Search Console).
 - Сначала исправить sitemap: товары вернуть, статьи добавить (п. 2 ТЗ от 25.11). После выкладки перечитать sitemap в Вебмастере и Search Console.
 - Новые статьи с 09.12 отправлять на переобход в день публикации, пока статей нет в sitemap.
+
+## 09.12: еще 5 статей
+
+Опубликованы 09.12, все отдают 200, canonical на себя, `index, follow`. В `/sitemap.xml` на 09.12 по-прежнему 16 адресов: статей 0, товаров 0. Если промпт выше еще не запускали, добавьте эти 5 адресов в его список после №11 (в Search Console лимит 10 запросов в день: адреса сверх лимита отправить на следующий день). Если уже запускали, отправьте тем же промптом только эти 5, шаги 2 и 4 можно пропустить.
+
+```
+13. https://luxhomme.store/blog/kofemashina-dlya-ofisa
+14. https://luxhomme.store/blog/programmy-aerogrilya
+15. https://luxhomme.store/blog/vertikalnyj-pylesos-ili-obychnyj
+16. https://luxhomme.store/blog/paroochistitel-ili-parovaya-shvabra
+17. https://luxhomme.store/blog/parovaya-shvabra-sborka-i-nasadki
+```

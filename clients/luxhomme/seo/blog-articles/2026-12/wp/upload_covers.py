@@ -1,4 +1,4 @@
-"""Загружает обложки статей декабря (01–05 от 07.12, 06–10 от 08.12) в медиатеку WP (alt и название) и пишет covers.json {номер статьи: {id, url}}.
+"""Загружает обложки статей декабря (01–05 от 07.12, 06–10 от 08.12, 11–15 от 09.12) в медиатеку WP (alt и название) и пишет covers.json {номер статьи: {id, url}}.
 Уже загруженные (есть в covers.json) пропускает. usage: python3 -I upload_covers.py"""
 import json
 import os
@@ -28,6 +28,16 @@ C = {
            "Моющий пылесос Aqvion Pro на зарядной базе и моющий пылесос Cleneo Pro в гостиной"),
     "10": ("luxhomme-blog-cena-aerogrilya-cover.jpg",
            "Аэрогрили AirChef и AirChef Dual Pro с готовой едой на кухонном острове"),
+    "11": ("luxhomme-blog-kofemashina-dlya-ofisa-cover.jpg",
+           "Кофемашины Caffio Professional и CoffeeMaker Classic на кухне в офисе, рядом кружки"),
+    "12": ("luxhomme-blog-paroochistitel-ili-parovaya-shvabra-cover.jpg",
+           "Паровые швабры EcoSteam Pro и SC-100 Max в светлой ванной с плиткой"),
+    "13": ("luxhomme-blog-vertikalnyj-ili-obychnyj-pylesos-cover.jpg",
+           "Беспроводной вертикальный пылесос Aerlyn в гостиной у дивана"),
+    "14": ("luxhomme-blog-parovaya-shvabra-sborka-i-nasadki-cover.jpg",
+           "Паровая швабра EcoSteam Pro в разобранном виде и насадки, разложенные на полу"),
+    "15": ("luxhomme-blog-programmy-aerogrilya-cover.jpg",
+           "Аэрогриль AirChef Dual Pro и блюда по программам: картофель, крылышки, рыба, овощи, выпечка"),
 }
 state_f = os.path.join(HERE, "covers.json")
 state = json.load(open(state_f)) if os.path.exists(state_f) else {}

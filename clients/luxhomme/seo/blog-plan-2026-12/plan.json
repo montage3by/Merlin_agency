@@ -235,7 +235,7 @@
   "fixed": null,
   "earliest": null,
   "latest": null,
-  "status": "Не начата",
+  "status": "Черновик 09.12, WP 5683883",
   "date": "2026-12-09",
   "n": 12
  },
@@ -251,11 +251,11 @@
   "extra": "паровая швабра с ручным пароочистителем 43; ручная и напольная паровая швабра 8",
   "products": "EcoSteam Pro, SC-100 Max",
   "links": "kak-vybrat-parovuyu-shvabru",
-  "comment": "Есть ли ручной режим у EcoSteam Pro и SC-100 Max, проверить.",
+  "comment": "Ручной режим есть у обеих (снимаются ручка и трубка), проверено 09.12 по FAQ и руководствам.",
   "fixed": null,
   "earliest": null,
   "latest": null,
-  "status": "Не начата",
+  "status": "Черновик 09.12, WP 5683884",
   "date": "2026-12-09",
   "n": 13
  },
@@ -295,7 +295,7 @@
   "fixed": null,
   "earliest": null,
   "latest": null,
-  "status": "Не начата",
+  "status": "Черновик 09.12, WP 5683885",
   "date": "2026-12-10",
   "n": 15
  },
@@ -335,7 +335,7 @@
   "fixed": "2026-12-10",
   "earliest": null,
   "latest": null,
-  "status": "Не начата",
+  "status": "Черновик 09.12, WP 5683886",
   "date": "2026-12-10",
   "n": 17
  },
@@ -375,7 +375,7 @@
   "fixed": null,
   "earliest": null,
   "latest": null,
-  "status": "Не начата",
+  "status": "Черновик 09.12, WP 5683887",
   "date": "2026-12-11",
   "n": 19
  },

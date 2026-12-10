@@ -8,7 +8,8 @@
 двойной щелчок на компьютере выделяют его целиком. Сайт не применяет промокод из ссылки (?promo= проверено 10.12).
 
 Картинки товаров уже в медиатеке WP (письма 27.11 и 30.11). Логотип images/luxhomme-email-logo-white.png в медиатеке
-не найден (404 на 10.12): загрузить в WP или в Битрикс24 и поставить адрес в LOGO_URL.
+не найден (404 на 10.12): загрузить в WP или в Битрикс24 и поставить адрес в LOGO_URL. Обложку images/luxhomme-email-2026-12-10-podarki-hero.jpg
+(10.12) тоже: адрес в HERO_URL.
 
 usage: python3 -I scripts/build_email.py
   -> email-bitrix24.html, Luxhomme_email_preview.html (картинки внутри)
@@ -23,6 +24,9 @@ CAMPAIGN = "podarki_vyhodnye_2026_12_10"
 INK, BG, OUTER, MUTED, GREEN, SAND, BEIGE = "#2A2A2A", "#EFEEEB", "#E1DFDA", "#78746A", "#6B743F", "#DDD7C1", "#E8E4DA"
 LOGO_URL = UP + "2026/12/luxhomme-email-logo-white.png"  # загрузить файл до отправки
 LOGO_FILE = "luxhomme-email-logo-white.png"
+HERO_FILE = "luxhomme-email-2026-12-10-podarki-hero.jpg"  # обложка из ChatGPT по PROMPT_oblozhka.md, 1200×800, 147 КБ
+HERO_URL = UP + "2026/12/" + HERO_FILE  # загрузить файл до отправки
+HERO_ALT = "Кофемашина Caffio Professional и аэрогриль AirChef Dual Pro Luxhommè с лентами к Новому году"
 RULES = SITE + "/rozygrysh-pravila"
 CODE = "NEWYEAR20"
 
@@ -115,8 +119,9 @@ def build():
 <body><div style="display:none;font-size:1px;line-height:1px;max-height:0;max-width:0;overflow:hidden;mso-hide:all;">{PREHEADER}</div>
 <table role="presentation" width="100%" cellspacing="0" cellpadding="0" border="0" bgcolor="{OUTER}"><tr><td align="center" style="padding:16px 8px;">
 <table class="wrap" role="presentation" width="600" cellspacing="0" cellpadding="0" border="0" bgcolor="{BG}" style="width:600px;max-width:600px;">
-<tr><td class="pad" bgcolor="{GREEN}" style="padding:32px 36px 36px;color:#FFFFFF;">
-<a href="{utm("/", "logo")}"><img src="{LOGO_URL}" width="160" height="26" alt="Luxhommè" style="display:block;width:160px;height:26px;margin:0 0 30px;"></a>
+<tr><td class="pad" bgcolor="{GREEN}" style="padding:26px 36px 24px;"><a href="{utm("/", "logo")}"><img src="{LOGO_URL}" width="160" height="26" alt="Luxhommè" style="display:block;width:160px;height:26px;"></a></td></tr>
+<tr><td bgcolor="{GREEN}" style="font-size:0;line-height:0;"><a href="{utm("/catalog", "cover")}"><img src="{HERO_URL}" width="600" height="400" alt="{HERO_ALT}" style="display:block;width:100%;max-width:600px;height:auto;"></a></td></tr>
+<tr><td class="pad" bgcolor="{GREEN}" style="padding:30px 36px 36px;color:#FFFFFF;">
 <p style="margin:0 0 14px;font-size:15px;line-height:21px;color:{SAND};">Подарки к Новому году</p>
 <h1 class="headline" style="margin:0 0 18px;font-size:46px;line-height:51px;font-weight:bold;color:#FFFFFF;">Последние выходные на&nbsp;подарки</h1>
 <p style="margin:0 0 26px;font-size:17px;line-height:26px;color:{BG};">Соберите список за выходные: скидка 20% на весь заказ по промокоду. А заказы до 14&nbsp;декабря ещё и участвуют в розыгрыше 100&nbsp;000&nbsp;₽ на Ozon.</p>
@@ -158,7 +163,7 @@ def build():
 
     def b64(fn, mime):
         return f"data:{mime};base64," + base64.b64encode(open(os.path.join(ROOT, "images", fn), "rb").read()).decode()
-    prev = body.replace(LOGO_URL, b64(LOGO_FILE, "image/png"))
+    prev = body.replace(LOGO_URL, b64(LOGO_FILE, "image/png")).replace(HERO_URL, b64(HERO_FILE, "image/jpeg"))
     for *_, fn in GIFTS:
         prev = prev.replace(f"{UP}2026/11/{fn}", b64(fn, "image/jpeg"))
     open(os.path.join(ROOT, "Luxhomme_email_preview.html"), "w", encoding="utf-8").write(prev)

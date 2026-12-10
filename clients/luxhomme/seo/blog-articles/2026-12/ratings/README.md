@@ -6,8 +6,8 @@
 
 | № | Файл | URL | Наша модель | Сегмент Ozon, ₽ | Статус 10.12 |
 |---|---|---|---|---|---|
-| 16 | `../16_luchshie-kapsulnye-kofemashiny-rejting.html` | /blog/luchshie-kapsulnye-kofemashiny-rejting | CoffeeMaker Classic | 5 000–12 000 | черновик WP 5683914 с обложкой 5683912, данные Ozon 10.12 |
-| 17 | `../17_luchshie-rozhkovye-kofemashiny-rejting.html` | /blog/luchshie-rozhkovye-kofemashiny-rejting | Caffio Professional | 12 000–25 000 | черновик WP 5683915 с обложкой 5683913, данные Ozon 10.12 |
+| 16 | `../16_luchshie-kapsulnye-kofemashiny-rejting.html` | /blog/luchshie-kapsulnye-kofemashiny-rejting | CoffeeMaker Classic | 5 000–12 000 | опубликована 10.12, запись 5683914, обложка 5683912 |
+| 17 | `../17_luchshie-rozhkovye-kofemashiny-rejting.html` | /blog/luchshie-rozhkovye-kofemashiny-rejting | Caffio Professional | 12 000–25 000 | опубликована 10.12, запись 5683915, обложка 5683913 |
 | 18 | `../18_kofemashiny-s-kofemolkoj-rejting.html` | /blog/kofemashiny-s-kofemolkoj-rejting | CremaX | 20 000–35 000 | черновик, ждет данных Ozon |
 | 19 | `../19_moyushhie-pylesosy-dlya-mebeli-rejting.html` | /blog/moyushhie-pylesosy-dlya-mebeli-rejting | Cleneo Pro | 10 000–20 000 | черновик, ждет данных Ozon |
 | 20 | `../20_parovye-shvabry-rejting-obnovlenie.html` | /blog/luchshie-parovye-shvabry-dlya-doma-rejting-modelej-luxhomm (тот же адрес) | EcoSteam Pro, SC-100 Max, AirSteam Pro | 4 000–12 000 | черновик обновления записи 5677728, ждет данных Ozon |
@@ -63,7 +63,7 @@
 - Широкие таблицы (9–10 столбцов) в плотном режиме: `wide=True` в конфиге `wp/build_posts.py`, `Doc.table(dense=True)` в `../../2026-11/wp/lux_blog.py`. Ширина 820 px: на ПК помещается в колонку статьи, на телефоне прокрутка вбок. Строка «Наша» с песочным фоном. Длинные пояснения в ячейках вынесены в сноски ¹ ² ³ под таблицей, полные названия карточек без бренда в «Коротко о каждой модели».
 - В блоке «Если коротко» и карточке товара цена сайта из каталога (CoffeeMaker 8 592 ₽, Caffio 17 322 ₽ на 10.12), в таблице цена Ozon. В тексте и FAQ это объяснено.
 - Превью: `../previews/preview_16_kapsulnye-rejting_*.jpg`, `../previews/preview_17_rozhkovye-rejting_*.jpg`.
-- Перекрестные ссылки 16 и 17 друг на друга заработают, когда опубликованы обе.
+- 16 и 17 опубликованы 10.12 по команде Ираклия, перекрестные ссылки работают. Переобход: `../../../reindex-2026-12-10/pereobhod-rejtingi-kofemashin-2026-12-10.md`.
 
 ## Открытые вопросы
 

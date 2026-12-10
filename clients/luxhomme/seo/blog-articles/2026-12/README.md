@@ -146,7 +146,7 @@ Google Drive: папка «Luxhommè: статьи блога (декабрь 20
 
 | № | Исходник | Адрес после публикации | Черновик WP | Превью |
 |---|---|---|---|---|
-| 16 | `16_luchshie-kapsulnye-kofemashiny-rejting.html` | https://luxhomme.store/blog/luchshie-kapsulnye-kofemashiny-rejting | 5683914 (обложка 5683912) | `previews/preview_16_kapsulnye-rejting_*` |
-| 17 | `17_luchshie-rozhkovye-kofemashiny-rejting.html` | https://luxhomme.store/blog/luchshie-rozhkovye-kofemashiny-rejting | 5683915 (обложка 5683913) | `previews/preview_17_rozhkovye-rejting_*` |
+| 16 | `16_luchshie-kapsulnye-kofemashiny-rejting.html` | https://luxhomme.store/blog/luchshie-kapsulnye-kofemashiny-rejting | 5683914 (обложка 5683912), опубликована 10.12 | `previews/preview_16_kapsulnye-rejting_*` |
+| 17 | `17_luchshie-rozhkovye-kofemashiny-rejting.html` | https://luxhomme.store/blog/luchshie-rozhkovye-kofemashiny-rejting | 5683915 (обложка 5683913), опубликована 10.12 | `previews/preview_17_rozhkovye-rejting_*` |
 
-16 и 17 заполнены по данным Ozon 10.12 (`ratings/ozon-data-2026-12-10_kategorii-1-2.md`) и собраны черновиками, не опубликованы. 18–20 ждут данных Ozon по категориям 3–5.
+16 и 17 заполнены по данным Ozon 10.12 (`ratings/ozon-data-2026-12-10_kategorii-1-2.md`), переделаны по замечаниям Ираклия (наша модель на 1-м месте по 5 функциям, о конкурентах нейтрально) и опубликованы 10.12 по его команде. Проверено на витрине: 200, canonical на себя, `index, follow`, есть в /blog; в sitemap статей нет. Переобход: `../../reindex-2026-12-10/pereobhod-rejtingi-kofemashin-2026-12-10.md`. 18–20 ждут данных Ozon по категориям 3–5.

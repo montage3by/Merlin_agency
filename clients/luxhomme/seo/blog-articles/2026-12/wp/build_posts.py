@@ -147,18 +147,19 @@ A = {
              summary=("Программа задаёт температуру и время под обычную порцию, их можно поправить. Свой рецепт, большая порция и разогрев на AirChef лучше в ручном режиме",
                       [("12 программ", "AirChef", AIR, "spisok"), ("18 программ, две чаши", "AirChef Dual Pro", DUAL, "spisok")]),
              price_cols=[AIR, DUAL], cards=("spisok", [AIR, DUAL])),
-    # 10.12: рейтинги по данным Ozon (ratings/ozon-data-2026-12-10_kategorii-1-2.md), широкие таблицы в плотном режиме
+    # 10.12: рейтинги по данным Ozon (ratings/ozon-data-2026-12-10_kategorii-1-2.md), широкие таблицы в плотном режиме.
+    # Место по числу функций из 5, при равенстве по отзывам. В строке нашей модели ячейка ЦЕНА_САЙТА = цена сайта при сборке.
     16: dict(src="16_luchshie-kapsulnye-kofemashiny-rejting.html",
              slug="luchshie-kapsulnye-kofemashiny-rejting",
-             anchors=["metodika", "tablica", "modeli", "na-chto-smotret", "coffeemaker-classic", "kakuyu-vybrat", "faq"],
-             summary=("Почти все популярные капсульные кофемашины до 12 000 ₽ на Ozon работают и с молотым кофе. Различаются бак, капучинатор и число отзывов",
-                      [("Капсулы, чалды и молотый", "CoffeeMaker Classic", COF, "coffeemaker-classic")]),
+             anchors=["metodika", "tablica", "coffeemaker-classic", "vyvody", "na-chto-smotret", "kakuyu-vybrat", "faq"],
+             summary=("CoffeeMaker Classic на первом месте: единственная в сравнении с пятью функциями из пяти и с наибольшим числом отзывов на Ozon, 4 195 при оценке 4,9",
+                      [("5 функций из 5", "CoffeeMaker Classic", COF, "coffeemaker-classic")]),
              price_cols=[COF], cards=("coffeemaker-classic", [COF]), wide=True),
     17: dict(src="17_luchshie-rozhkovye-kofemashiny-rejting.html",
              slug="luchshie-rozhkovye-kofemashiny-rejting",
-             anchors=["metodika", "tablica", "modeli", "na-chto-smotret", "caffio-professional", "kakuyu-vybrat", "faq"],
-             summary=("В десятке популярных рожковых до 25 000 ₽ на Ozon половина с автоматическим капучинатором. Марку помпы и тип нагрева карточки почти не указывают",
-                      [("Помпа ULKA, автокапучинатор", "Caffio Professional", CAF, "caffio-professional")]),
+             anchors=["metodika", "tablica", "caffio-professional", "vyvody", "na-chto-smotret", "kakuyu-vybrat", "faq"],
+             summary=("Caffio Professional на первом месте: единственная в сравнении, где есть автоматический капучинатор, молочник, капсулы, чалды ESE и подогрев чашек",
+                      [("5 функций из 5", "Caffio Professional", CAF, "caffio-professional")]),
              price_cols=[CAF], cards=("caffio-professional", [CAF]), wide=True),
 }
 
@@ -270,10 +271,12 @@ def build(n, cat, promo=True):
                 if any(not text(v) for v in r):
                     dropped.append(first)
                     continue
-                ours = "background:#F4F2EA;" if first == "Наша" else ""
+                ours = ""
                 if c.get("wide"):
-                    r = [v.replace(" ₽", "\u00a0₽") for v in r]  # в узких столбцах «₽» не уходит на новую строку
-                body.append([(style_links(v.strip()), ("font-weight:700;" if j == 0 else "") + ours) for j, v in enumerate(r)])
+                    r = [v.replace("ЦЕНА_САЙТА", rub(price(c["price_cols"][0]))).replace(" ₽", "\u00a0₽") for v in r]  # «₽» не уходит на новую строку
+                    ours = "background:#F4F2EA;" if "luxhomme.store/products/" in "".join(r) else ""  # строка нашей модели
+                short = lambda v: "white-space:nowrap;" if c.get("wide") and len(text(v)) <= 8 else ""  # «0,6 л», «н/д» не рвутся
+                body.append([(style_links(v.strip()), ("font-weight:700;" if j == 0 else "") + ours + short(v)) for j, v in enumerate(r)])
             if c.get("wide") and len(head) > 6:
                 d.table(head, body, min_width=820, dense=True)
             else:
@@ -286,7 +289,7 @@ def build(n, cat, promo=True):
     check(title, excerpt, content)
     low = content.lower()
     assert "премиал" not in low and "премиум" not in low and "LUXHOMM" not in content
-    assert "Цена на 07.12" not in content
+    assert "Цена на 07.12" not in content and "ЦЕНА_САЙТА" not in content
     covers = json.load(open(os.path.join(HERE, "covers.json"))) if os.path.exists(os.path.join(HERE, "covers.json")) else {}
     post = {"title": title, "slug": c["slug"], "content": content, "excerpt": excerpt, "featured_media": covers.get(str(n), {}).get("id", 0)}
     json.dump(post, open(os.path.join(HERE, f"post_{n:02d}.json"), "w"), ensure_ascii=False)

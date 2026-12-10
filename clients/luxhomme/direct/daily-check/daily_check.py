@@ -11,14 +11,14 @@ GOALS = {"703386190": "Корзины", "703386212": "Заказ создан", 
 PAID = {"processing", "preparing", "delivery", "collected", "completed"}
 CAMPS = collections.OrderedDict([("716703308", "Бренд ЕПК"), ("717226651", "Бренд: Caffio и CremaX"),
                                  ("716703431", "Товарная (AirChef Dual Pro)"), ("716705252", "Ретаргетинг"),
-                                 ("716887296", "РСЯ Новый год")])
+                                 ("716887296", "РСЯ Новый год"), ("717323071", "Бренд: AirSteam Pro")])
 
 
 def label(utm):
     c = (utm or {}).get("utm_campaign", "") or ""
     if (utm or {}).get("utm_source") != "yandex":
         return "без UTM" if not c else c
-    for key, cid in (("lux_brand_coffee", "717226651"), ("lux_brand", "716703308"), ("lux_feed", "716703431"),
+    for key, cid in (("lux_brand_coffee", "717226651"), ("lux_brand_airsteam", "717323071"), ("lux_brand", "716703308"), ("lux_feed", "716703431"),
                      ("lux_retarget", "716705252"), ("lux_rsya", "716887296"), ("lux_ny", "716887296")):
         if c.startswith(key):
             return cid

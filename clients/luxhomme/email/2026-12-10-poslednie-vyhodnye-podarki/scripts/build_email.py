@@ -11,8 +11,9 @@
 не найден (404 на 10.12): загрузить в WP или в Битрикс24 и поставить адрес в LOGO_URL.
 
 usage: python3 -I scripts/build_email.py
-  -> email-bitrix24.html, Luxhomme_email_preview.html (картинки внутри), kopirovat-html-i-temy.html (кнопки копирования)"""
-import base64, html as H, json, os, re
+  -> email-bitrix24.html, Luxhomme_email_preview.html (картинки внутри)
+HTML письма присылать в чат блоком кода (копируется одной кнопкой), вспомогательных HTML-страниц не делать (10.12 такую отправили вместо письма)."""
+import base64, html as H, os, re
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
@@ -162,25 +163,6 @@ def build():
         prev = prev.replace(f"{UP}2026/11/{fn}", b64(fn, "image/jpeg"))
     open(os.path.join(ROOT, "Luxhomme_email_preview.html"), "w", encoding="utf-8").write(prev)
 
-    # Страница для Ираклия: копировать HTML, темы и прехедеры одной кнопкой, ниже превью письма
-    items = [("HTML письма для Битрикс24", body, True)] + \
-            [(f"Тема {i + 1}" + (" (стоит в HTML)" if i == 0 else ""), s, False) for i, (s, _) in enumerate(SUBJECTS)] + \
-            [(f"Прехедер {i + 1}", p, False) for i, (_, p) in enumerate(SUBJECTS)] + \
-            [("Промокод", CODE, False)]
-    blocks = "".join(
-        f'<div class="row"><div class="lbl">{H.escape(lbl)}</div><div class="val">{"<em>" + str(len(val) // 1024) + " КБ кода</em>" if big else H.escape(val)}</div>'
-        f'<button data-i="{i}">Скопировать</button></div>' for i, (lbl, val, big) in enumerate(items))
-    helper = f"""<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Письмо 10.12: копирование</title>
-<style>body{{margin:0;background:{BG};color:{INK};font:15px/1.45 Arial,Helvetica,sans-serif}}main{{max-width:760px;margin:0 auto;padding:20px 16px 40px}}h1{{font-size:20px;margin:0 0 14px}}
-.row{{display:flex;gap:12px;align-items:center;background:#fff;border-radius:10px;padding:12px 14px;margin:0 0 8px}}.lbl{{flex:0 0 150px;color:{MUTED};font-size:13px}}.val{{flex:1;min-width:0;overflow-wrap:anywhere}}
-button{{flex:0 0 auto;background:{GREEN};color:#fff;border:0;border-radius:8px;padding:9px 14px;font:bold 14px Arial,sans-serif;cursor:pointer}}button.ok{{background:{INK}}}
-iframe{{width:100%;height:1400px;border:0;border-radius:10px;background:#fff;margin-top:14px}}@media(max-width:560px){{.row{{flex-wrap:wrap}}.lbl{{flex-basis:100%}}}}</style></head>
-<body><main><h1>Письмо «Последние выходные на подарки», 10.12</h1>{blocks}<iframe title="Превью письма" srcdoc="{H.escape(prev)}"></iframe></main>
-<script>const V={json.dumps([v for _, v, _ in items], ensure_ascii=False).replace("</", "<\\/")};
-function cp(t){{if(navigator.clipboard&&window.isSecureContext)return navigator.clipboard.writeText(t).catch(()=>fb(t));fb(t);return Promise.resolve()}}
-function fb(t){{const a=document.createElement('textarea');a.value=t;a.style.position='fixed';a.style.opacity='0';document.body.appendChild(a);a.select();try{{document.execCommand('copy')}}catch(e){{}}a.remove()}}
-document.querySelectorAll('button').forEach(b=>b.onclick=()=>cp(V[b.dataset.i]).then(()=>{{b.textContent='Скопировано';b.classList.add('ok');setTimeout(()=>{{b.textContent='Скопировать';b.classList.remove('ok')}},1600)}}));</script></body></html>"""
-    open(os.path.join(ROOT, "kopirovat-html-i-temy.html"), "w", encoding="utf-8").write(helper)
     print("html:", len(body) // 1024, "КБ; превью:", len(prev) // 1024, "КБ")
 
 

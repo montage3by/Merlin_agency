@@ -3,7 +3,7 @@
 Строка про NEWYEAR20 превращается в тёмный блок с промокодом перед «Частыми вопросами»: 01.01 убрать (promo=False) и пересобрать.
 Строки таблиц с пустой ячейкой не выводятся (нет данных на сайте).
 
-usage: python3 -I build_posts.py <1-15|all> [--draft]
+usage: python3 -I build_posts.py <1-17|all> [--draft]
 Без --draft только собирает post_0X.json. С --draft создаёт или обновляет черновик (status draft). Никогда не публикует."""
 import html as H
 import json
@@ -147,6 +147,19 @@ A = {
              summary=("Программа задаёт температуру и время под обычную порцию, их можно поправить. Свой рецепт, большая порция и разогрев на AirChef лучше в ручном режиме",
                       [("12 программ", "AirChef", AIR, "spisok"), ("18 программ, две чаши", "AirChef Dual Pro", DUAL, "spisok")]),
              price_cols=[AIR, DUAL], cards=("spisok", [AIR, DUAL])),
+    # 10.12: рейтинги по данным Ozon (ratings/ozon-data-2026-12-10_kategorii-1-2.md), широкие таблицы в плотном режиме
+    16: dict(src="16_luchshie-kapsulnye-kofemashiny-rejting.html",
+             slug="luchshie-kapsulnye-kofemashiny-rejting",
+             anchors=["metodika", "tablica", "modeli", "na-chto-smotret", "coffeemaker-classic", "kakuyu-vybrat", "faq"],
+             summary=("Почти все популярные капсульные кофемашины до 12 000 ₽ на Ozon работают и с молотым кофе. Различаются бак, капучинатор и число отзывов",
+                      [("Капсулы, чалды и молотый", "CoffeeMaker Classic", COF, "coffeemaker-classic")]),
+             price_cols=[COF], cards=("coffeemaker-classic", [COF]), wide=True),
+    17: dict(src="17_luchshie-rozhkovye-kofemashiny-rejting.html",
+             slug="luchshie-rozhkovye-kofemashiny-rejting",
+             anchors=["metodika", "tablica", "modeli", "na-chto-smotret", "caffio-professional", "kakuyu-vybrat", "faq"],
+             summary=("В десятке популярных рожковых до 25 000 ₽ на Ozon половина с автоматическим капучинатором. Марку помпы и тип нагрева карточки почти не указывают",
+                      [("Помпа ULKA, автокапучинатор", "Caffio Professional", CAF, "caffio-professional")]),
+             price_cols=[CAF], cards=("caffio-professional", [CAF]), wide=True),
 }
 
 LINK = f"color:{INK};"
@@ -257,8 +270,14 @@ def build(n, cat, promo=True):
                 if any(not text(v) for v in r):
                     dropped.append(first)
                     continue
-                body.append([(style_links(v.strip()), "font-weight:700;" if j == 0 else "") for j, v in enumerate(r)])
-            d.table(head, body, min_width=520 if len(head) > 2 else 0)
+                ours = "background:#F4F2EA;" if first == "Наша" else ""
+                if c.get("wide"):
+                    r = [v.replace(" ₽", "\u00a0₽") for v in r]  # в узких столбцах «₽» не уходит на новую строку
+                body.append([(style_links(v.strip()), ("font-weight:700;" if j == 0 else "") + ours) for j, v in enumerate(r)])
+            if c.get("wide") and len(head) > 6:
+                d.table(head, body, min_width=820, dense=True)
+            else:
+                d.table(head, body, min_width=520 if len(head) > 2 else 0)
         i += 1
     close_section()
     assert promo_html is not None, "нет строки с промокодом"

@@ -1,4 +1,4 @@
-"""Загружает обложки статей декабря (01–05 от 07.12, 06–10 от 08.12, 11–15 от 09.12) в медиатеку WP (alt и название) и пишет covers.json {номер статьи: {id, url}}.
+"""Загружает обложки статей декабря (01–05 от 07.12, 06–10 от 08.12, 11–15 от 09.12, рейтинги 16–17 от 10.12) в медиатеку WP (alt и название) и пишет covers.json {номер статьи: {id, url}}.
 Уже загруженные (есть в covers.json) пропускает. usage: python3 -I upload_covers.py"""
 import json
 import os
@@ -38,6 +38,10 @@ C = {
            "Паровая швабра EcoSteam Pro в разобранном виде и насадки, разложенные на полу"),
     "15": ("luxhomme-blog-programmy-aerogrilya-cover.jpg",
            "Аэрогриль AirChef Dual Pro и блюда по программам: картофель, крылышки, рыба, овощи, выпечка"),
+    "16": ("luxhomme-blog-kapsulnye-kofemashiny-rejting-cover.jpg",
+           "Капсульная кофемашина CoffeeMaker Classic на столике у окна, рядом чашка эспрессо"),
+    "17": ("luxhomme-blog-rozhkovye-kofemashiny-rejting-cover.jpg",
+           "Рожковая кофемашина Caffio Professional на буфете в столовой, две чашки капучино"),
 }
 state_f = os.path.join(HERE, "covers.json")
 state = json.load(open(state_f)) if os.path.exists(state_f) else {}

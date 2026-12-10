@@ -158,10 +158,13 @@ class Doc:
                  f'<a href="{S}/products/{slug}" style="display:inline-block;background:{t["btn"]};color:{t["btn_fg"]};text-decoration:none;border-radius:999px;'
                  f'padding:12px 22px;font-size:15px;font-weight:600;line-height:1.2;">Смотреть в магазине →</a></div></div>')
 
-    def table(self, head, rows, note="", min_width=520):
-        """min_width: ширина, с которой на телефоне включается прокрутка вбок; 0 для узких таблиц из двух столбцов."""
-        td = f"padding:14px 18px;border-top:1px solid {LINE};font-size:15px;line-height:1.45;vertical-align:top;"
-        th = f"padding:14px 18px;text-align:left;font-size:13px;letter-spacing:1px;text-transform:uppercase;color:{MUTED};font-weight:600;"
+    def table(self, head, rows, note="", min_width=520, dense=False):
+        """min_width: ширина, с которой на телефоне включается прокрутка вбок; 0 для узких таблиц из двух столбцов.
+        dense: для широких таблиц рейтингов (9–10 столбцов) меньше отступы и шрифт, заголовки без капса."""
+        pad = "10px 8px" if dense else "14px 18px"
+        td = f"padding:{pad};border-top:1px solid {LINE};font-size:{14 if dense else 15}px;line-height:1.45;vertical-align:top;"
+        th = (f"padding:{pad};text-align:left;font-size:12px;line-height:1.3;color:{MUTED};font-weight:600;vertical-align:bottom;" if dense else
+              f"padding:14px 18px;text-align:left;font-size:13px;letter-spacing:1px;text-transform:uppercase;color:{MUTED};font-weight:600;")
         trs = "".join("<tr>" + "".join(f'<td style="{td}{st}">{v}</td>' for v, st in r) + "</tr>" for r in rows)
         mw = f"min-width:{min_width}px;" if min_width else ""
         self.raw(f'<div style="background:{WHITE};border-radius:24px;overflow:hidden;overflow-x:auto;margin:8px 0 12px;">'

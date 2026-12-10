@@ -142,4 +142,11 @@ Google Drive: папка «Luxhommè: статьи блога (декабрь 20
 
 ## 10.12: рейтинги со сравнением моделей Ozon (задача Жанны)
 
-Пять черновиков 16–20 (капсульные, рожковые, с кофемолкой, моющие для мебели, обновление рейтинга паровых швабр 5677728 по тому же адресу). Таблицы и описания моделей ждут данных Ozon от виджета. План, методика и статусы: `ratings/README.md`, промпт виджету `ratings/widget-ozon-sbor.md`, обложки `covers/PROMPTS_2026-12-10.md`. На сайт ничего не отправлено.
+Пять черновиков 16–20 (капсульные, рожковые, с кофемолкой, моющие для мебели, обновление рейтинга паровых швабр 5677728 по тому же адресу). План, методика и статусы: `ratings/README.md`, промпт виджету `ratings/widget-ozon-sbor.md`, обложки `covers/PROMPTS_2026-12-10.md`.
+
+| № | Исходник | Адрес после публикации | Черновик WP | Превью |
+|---|---|---|---|---|
+| 16 | `16_luchshie-kapsulnye-kofemashiny-rejting.html` | https://luxhomme.store/blog/luchshie-kapsulnye-kofemashiny-rejting | 5683914 (обложка 5683912) | `previews/preview_16_kapsulnye-rejting_*` |
+| 17 | `17_luchshie-rozhkovye-kofemashiny-rejting.html` | https://luxhomme.store/blog/luchshie-rozhkovye-kofemashiny-rejting | 5683915 (обложка 5683913) | `previews/preview_17_rozhkovye-rejting_*` |
+
+16 и 17 заполнены по данным Ozon 10.12 (`ratings/ozon-data-2026-12-10_kategorii-1-2.md`) и собраны черновиками, не опубликованы. 18–20 ждут данных Ozon по категориям 3–5.

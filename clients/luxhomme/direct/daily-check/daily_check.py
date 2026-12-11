@@ -8,7 +8,7 @@ import collections, csv, io, json, sys, time, urllib.parse, urllib.request
 
 D = sys.argv[1]
 GOALS = {"703386190": "Корзины", "703386212": "Заказ создан", "703386237": "Заказ оплачен"}
-PAID = {"processing", "preparing", "delivery", "collected", "completed"}
+PAID = {"processing", "paid", "preparing", "collected", "delivery", "waiting", "ozon-pvz", "completed"}  # 11.12: добавлены «Оплачен», «Ожидает получения», «Ожидает в ПВЗ»
 CAMPS = collections.OrderedDict([("716703308", "Бренд ЕПК"), ("717226651", "Бренд: Caffio и CremaX"),
                                  ("716703431", "Товарная (AirChef Dual Pro)"), ("716705252", "Ретаргетинг"),
                                  ("716887296", "РСЯ Новый год"), ("717323071", "Бренд: AirSteam Pro")])

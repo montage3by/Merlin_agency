@@ -32,6 +32,10 @@
   },
   "story": [
     {
+      "photo": "newborn",
+      "label": "Первые дни"
+    },
+    {
       "photo": "sea",
       "label": "Лето"
     },
@@ -42,10 +46,6 @@
     {
       "photo": "godik",
       "label": "1 год"
-    },
-    {
-      "photo": "piano",
-      "label": "Сейчас"
     }
   ],
   "wishlist": {

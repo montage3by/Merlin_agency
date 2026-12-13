@@ -597,7 +597,7 @@ svg { display: block; }
   transform: rotate(-3deg);
   box-shadow: 0 0 0 6px var(--paper), -12px 14px 0 6px var(--coral);
 }
-.outro__photo img { width: 100%; height: auto; aspect-ratio: 4 / 5; object-fit: cover; object-position: 30% 20%; }
+.outro__photo img { width: 100%; height: auto; aspect-ratio: 4 / 5; object-fit: cover; object-position: 50% 40%; }
 .outro__text { text-align: center; }
 .outro h2 { font-size: clamp(52px, 15vw, 120px); }
 .outro p { max-width: 34ch; margin: 16px auto 0; font-size: 18px; color: #4a3a2f; }

@@ -60,8 +60,9 @@ function buildView() {
 
   return {
     age: child.age,
-    title: name ? `${name}, ${child.age} — приглашение на день рождения` : `Мне ${child.age}! Приглашение на день рождения`,
-    description: `${day} ${month}, ${time}–${timeEnd}, ${event.place}. ${name ? `${name} празднует` : 'Празднуем'} ${ageWord}. Ждём вас!`,
+    title: child.nameDative ? `${child.nameDative} ${child.age} ${yearsWord(child.age)}! Приглашение на день рождения` : `Мне ${child.age}! Приглашение на день рождения`,
+    description: `${content.hero.lead.replace(/\s*\n\s*/g, ' ')} · ${weekday[0].toUpperCase() + weekday.slice(1)}, ${day} ${month}, ${time}–${timeEnd} · Казань, ${event.place.replace(/^Пространство/, 'пространство')}`,
+    ogAlt: `${child.nameDative || 'Мне'} ${child.age}! ${day} ${month}, ${time}–${timeEnd}`,
     kicker: content.hero.kicker,
     lead: content.hero.lead,
     signature: name ? `${name}, ${ageWord}` : `Мне ${ageWord}`,
@@ -83,6 +84,13 @@ function buildView() {
     outroTitle: content.outro.title,
     outroText: content.outro.text,
   };
+}
+
+function yearsWord(n) {
+  const m10 = n % 10, m100 = n % 100;
+  if (m10 === 1 && m100 !== 11) return 'год';
+  if (m10 >= 2 && m10 <= 4 && (m100 < 12 || m100 > 14)) return 'года';
+  return 'лет';
 }
 
 function ageInWords(n) {

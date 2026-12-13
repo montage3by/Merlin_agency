@@ -115,8 +115,8 @@ function renderStory() {
   return content.story
     .map(
       (s, i) => `<figure class="polaroid reveal" style="--i:${i}">
-          <picture><source srcset="/img/${esc(s.photo)}.webp" type="image/webp"><img src="/img/${esc(s.photo)}.jpg" alt="${esc(s.caption)}" loading="lazy"></picture>
-          <figcaption><span class="polaroid__label">${esc(s.label)}</span>${esc(s.caption)}</figcaption>
+          <picture><source srcset="/img/${esc(s.photo)}.webp" type="image/webp"><img src="/img/${esc(s.photo)}.jpg" alt="${esc(s.label)}" loading="lazy"></picture>
+          <figcaption><span class="polaroid__label">${esc(s.label)}</span></figcaption>
         </figure>`,
     )
     .join('\n        ');

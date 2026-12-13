@@ -32,23 +32,19 @@
   "story": [
     {
       "photo": "sea",
-      "label": "Лето",
-      "caption": "Первое море и первые камушки"
+      "label": "Лето"
     },
     {
       "photo": "pumpkin",
-      "label": "Осень",
-      "caption": "Обнимаю тыкву, потому что могу"
+      "label": "Осень"
     },
     {
       "photo": "godik",
-      "label": "1 год",
-      "caption": "Сел на коня и поехал расти"
+      "label": "1 год"
     },
     {
       "photo": "piano",
-      "label": "Сейчас",
-      "caption": "Пишу хиты на синтезаторе"
+      "label": "Сейчас"
     }
   ],
   "wishlist": {

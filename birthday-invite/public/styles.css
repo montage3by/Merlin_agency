@@ -372,7 +372,7 @@ svg { display: block; }
 .shoot__icon { display: grid; place-items: center; width: 64px; height: 64px; border-radius: 20px; background: var(--butter); }
 .shoot__icon svg { width: 38px; fill: none; stroke: var(--ink); stroke-width: 2.6; stroke-linecap: round; stroke-linejoin: round; }
 .shoot__title { font: 900 clamp(30px, 8vw, 54px)/1 var(--display); letter-spacing: -0.03em; }
-.shoot__text { max-width: 52ch; margin-top: 14px; font-size: 17px; line-height: 1.55; opacity: 0.85; }
+.shoot__text { max-width: 60ch; margin-top: 14px; font-size: 17px; line-height: 1.55; opacity: 0.85; }
 
 /* история */
 
@@ -653,7 +653,7 @@ svg { display: block; }
   .place__info { padding: 36px; }
   .place__map { min-height: 420px; }
   .place__photos { gap: 16px; margin-top: 16px; }
-  .shoot__card { grid-template-columns: auto 1fr; align-items: center; gap: 30px; padding: 44px 48px; }
+  .shoot__card { grid-template-columns: auto 1fr; align-items: start; gap: 30px; padding: 44px 48px; }
   .shoot__card::after { width: 320px; height: 320px; right: -90px; top: -120px; }
   .shoot__icon { width: 88px; height: 88px; border-radius: 26px; }
   .shoot__icon svg { width: 50px; }

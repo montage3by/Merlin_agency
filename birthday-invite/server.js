@@ -80,7 +80,6 @@ function buildView() {
     wishIntro: content.wishlist.intro,
     wishHowto: content.wishlist.howto,
     shootTitle: content.photoshoot?.title || '',
-    shootText: content.photoshoot?.text || '',
     outroTitle: content.outro.title,
     outroText: content.outro.text,
   };
@@ -165,6 +164,7 @@ function renderPage(req) {
     json: JSON.stringify(clientData).replace(/</g, '\\u003c'),
     storyHtml: renderStory(),
     placePhotosHtml: renderPlacePhotos(),
+    shootHtml: String(content.photoshoot?.text || '').split(/\n{2,}/).map((t) => `<p class="shoot__text">${esc(t)}</p>`).join(''),
     leadHtml: (() => {
       const lead = esc(content.hero.lead);
       const accent = esc(content.hero.leadAccent || '');

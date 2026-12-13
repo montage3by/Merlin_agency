@@ -115,7 +115,7 @@
     if (!card) return;
     if (e.target.closest('.js-reserve')) {
       currentId = card.dataset.id;
-      $('#reserveTitle').textContent = `Подарите «${$('.gift__title', card).textContent}»?`;
+      $('#reserveTitle').textContent = $('.gift__title', card).textContent;
       errorBox.hidden = true;
       dialog.showModal();
     }

@@ -34,7 +34,7 @@
           <span class="hero__me">Мне</span>
           <span class="hero__age">{{age}}<span class="hero__bang">!</span></span>
         </h1>
-        <p class="hero__lead reveal">{{lead}}</p>
+        <p class="hero__lead reveal">{{leadHtml}}</p>
 
         <div class="when reveal">
           <div class="when__day">
@@ -43,7 +43,7 @@
           </div>
           <div class="when__rest">
             <span class="when__weekday">{{weekday}}</span>
-            <span class="when__time">в {{time}}</span>
+            <span class="when__time">{{time}}–{{timeEnd}}</span>
           </div>
         </div>
 
@@ -113,18 +113,53 @@
           </span>
           <h3>Когда</h3>
           <p class="card__big">{{day}} {{month}}</p>
-          <p class="card__sub">{{weekday}}, начало в {{time}}</p>
+          <p class="card__sub">{{weekday}}, с {{time}} до {{timeEnd}}</p>
           <a class="link js-calendar" href="/invite.ics">Добавить в календарь →</a>
         </article>
-        <article class="card reveal">
-          <span class="card__icon card__icon--sky">
-            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-6.5-6-6.5-11a6.5 6.5 0 0113 0c0 5-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.3"/></svg>
-          </span>
-          <h3>Где</h3>
-          <p class="card__big">{{place}}</p>
-          <p class="card__sub">{{address}}</p>
-          <a class="link js-map" href="{{mapUrl}}" target="_blank" rel="noopener">Открыть в картах →</a>
-        </article>
+      </div>
+    </section>
+
+    <!-- PLACE -->
+    <section class="section place" id="place">
+      <div class="section__head reveal">
+        <p class="eyebrow">Где</p>
+        <h2>{{place}}</h2>
+      </div>
+      <div class="place__grid">
+        <div class="place__info reveal">
+          <p class="place__address">{{address}}</p>
+          <ol class="place__steps">
+            <li><span>1</span>Вход через отель «Этника» — стеклянные двери с вывеской</li>
+            <li><span>2</span>Поднимайтесь на 3 этаж</li>
+            <li><span>3</span>Вы в пространстве «Воздух»</li>
+          </ol>
+          <div class="place__btns">
+            <a class="btn btn--primary" href="{{mapUrl}}" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-6.5-6-6.5-11a6.5 6.5 0 0113 0c0 5-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.3"/></svg>
+              Яндекс Карты
+            </a>
+            <a class="btn btn--ghost" href="{{map2gis}}" target="_blank" rel="noopener">2ГИС</a>
+          </div>
+        </div>
+        <div class="place__map reveal">
+          <iframe src="{{mapEmbed}}" title="Карта: {{place}}, {{address}}" loading="lazy" allowfullscreen></iframe>
+        </div>
+      </div>
+      <div class="place__photos">
+          {{placePhotosHtml}}
+      </div>
+    </section>
+
+    <!-- PHOTOSHOOT -->
+    <section class="section shoot">
+      <div class="shoot__card reveal">
+        <span class="shoot__icon" aria-hidden="true">
+          <svg viewBox="0 0 48 48"><rect x="5" y="13" width="38" height="27" rx="6"/><path d="M17 13l3-5h8l3 5"/><circle cx="24" cy="26.5" r="8"/><circle cx="24" cy="26.5" r="3.2"/><circle cx="36" cy="19" r="1.4"/></svg>
+        </span>
+        <div>
+          <h2 class="shoot__title">{{shootTitle}}</h2>
+          <p class="shoot__text">{{shootText}}</p>
+        </div>
       </div>
     </section>
 
@@ -181,16 +216,12 @@
   <dialog class="sheet" id="reserveDialog" aria-labelledby="reserveTitle">
     <form method="dialog" class="sheet__inner" id="reserveForm">
       <span class="sheet__grip" aria-hidden="true"></span>
-      <p class="eyebrow">Бронь подарка</p>
+      <p class="eyebrow">Подтверждение</p>
       <h3 id="reserveTitle" class="sheet__title"></h3>
-      <label class="field">
-        <span>Как вас зовут?</span>
-        <input type="text" name="name" maxlength="80" autocomplete="name" placeholder="Например, тётя Маша">
-        <small>Имя увидят только родители, гостям покажем просто «уже выбрали».</small>
-      </label>
+      <p class="sheet__text">Отметим подарок как занятый, чтобы никто не купил такой же. Передумаете — бронь можно снять здесь же.</p>
       <p class="sheet__error" hidden></p>
       <div class="sheet__actions">
-        <button type="submit" class="btn btn--primary" value="confirm">Я подарю</button>
+        <button type="submit" class="btn btn--primary" value="confirm">Да, подарю</button>
         <button type="button" class="btn btn--ghost" data-close>Отмена</button>
       </div>
     </form>

@@ -108,20 +108,16 @@
   const dialog = $('#reserveDialog');
   const form = $('#reserveForm');
   const errorBox = $('.sheet__error', dialog);
-  const nameInput = form.elements.name;
   let currentId = null;
-
-  nameInput.value = localStorage.getItem('invite-guest-name') || '';
 
   $('#gifts').addEventListener('click', async (e) => {
     const card = e.target.closest('.gift');
     if (!card) return;
     if (e.target.closest('.js-reserve')) {
       currentId = card.dataset.id;
-      $('#reserveTitle').textContent = $('.gift__title', card).textContent;
+      $('#reserveTitle').textContent = `Подарите «${$('.gift__title', card).textContent}»?`;
       errorBox.hidden = true;
       dialog.showModal();
-      if (matchMedia('(min-width: 640px)').matches) nameInput.focus();
     }
     if (e.target.closest('.js-release')) {
       const btn = e.target.closest('.js-release');
@@ -139,10 +135,8 @@
     e.preventDefault();
     const submit = $('[type=submit]', form);
     submit.disabled = true;
-    const name = nameInput.value.trim();
-    localStorage.setItem('invite-guest-name', name);
     try {
-      const r = await api('/api/reserve', { id: currentId, name });
+      const r = await api('/api/reserve', { id: currentId });
       applyState(r.items);
       if (r.ok) {
         dialog.close();

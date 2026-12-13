@@ -86,7 +86,7 @@
         </div>
         <div class="actions"><button class="save" type="button">Сохранить</button><span class="status"></span></div>
         <div class="res ${it.reservedBy === null ? 'free' : ''}">
-          ${it.reservedBy === null ? 'Пока никто не выбрал' : `Дарит: <b>${escHtml(it.reservedBy)}</b><br><small>${escHtml(it.reservedAt)}</small><br><button class="ghost release" type="button">Снять бронь</button>`}
+          ${it.reservedBy === null ? 'Пока никто не выбрал' : `<b>Забронирован</b><br><small>${escHtml(it.reservedAt)}</small><br><button class="ghost release" type="button">Снять бронь</button>`}
         </div>`;
     }
 

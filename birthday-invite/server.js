@@ -52,13 +52,16 @@ function buildView() {
   const month = fmt({ day: 'numeric', month: 'long' }).replace(/^\d+\s*/, '');
   const weekday = fmt({ weekday: 'long' });
   const time = fmt({ hour: '2-digit', minute: '2-digit' });
+  const end = new Date(start.getTime() + (event.durationHours || 3) * 3600_000);
+  const timeEnd = new Intl.DateTimeFormat('ru-RU', { timeZone: tz, hour: '2-digit', minute: '2-digit' }).format(end);
+  const ll = `${event.lon},${event.lat}`;
   const name = child.name?.trim();
   const ageWord = ageInWords(child.age);
 
   return {
     age: child.age,
     title: name ? `${name}, ${child.age} — приглашение на день рождения` : `Мне ${child.age}! Приглашение на день рождения`,
-    description: `${day} ${month}, ${time}. ${name ? `${name} празднует` : 'Празднуем'} ${ageWord}. Ждём вас!`,
+    description: `${day} ${month}, ${time}–${timeEnd}, ${event.place}. ${name ? `${name} празднует` : 'Празднуем'} ${ageWord}. Ждём вас!`,
     kicker: content.hero.kicker,
     lead: content.hero.lead,
     signature: name ? `${name}, ${ageWord}` : `Мне ${ageWord}`,
@@ -66,12 +69,18 @@ function buildView() {
     month,
     weekday,
     time,
-    dateShort: `${day} ${month} · ${time}`,
+    timeEnd,
+    dateShort: `${day} ${month} · ${time}–${timeEnd}`,
     place: event.place,
     address: event.address,
+    entrance: event.entrance || '',
     mapUrl: event.mapUrl,
+    mapEmbed: `https://yandex.ru/map-widget/v1/?ll=${ll}&z=17&pt=${ll},pm2rdl`,
+    map2gis: `https://2gis.ru/kazan/geo/${ll}`,
     wishIntro: content.wishlist.intro,
     wishHowto: content.wishlist.howto,
+    shootTitle: content.photoshoot?.title || '',
+    shootText: content.photoshoot?.text || '',
     outroTitle: content.outro.title,
     outroText: content.outro.text,
   };
@@ -90,6 +99,17 @@ function storeOf(url) {
   if (/wildberries\.|wb\.ru/.test(host)) return 'wb';
   if (/market\.yandex|ya\.cc/.test(host)) return 'ym';
   return 'other';
+}
+
+function renderPlacePhotos() {
+  return (content.event.photos || [])
+    .map(
+      (p, i) => `<figure class="place__photo reveal" style="--i:${i}">
+            <picture><source srcset="/img/${esc(p.src)}.webp" type="image/webp"><img src="/img/${esc(p.src)}.jpg" alt="${esc(p.caption)}" loading="lazy"></picture>
+            <figcaption><span>${i + 1}</span>${esc(p.caption)}</figcaption>
+          </figure>`,
+    )
+    .join('\n          ');
 }
 
 function renderStory() {
@@ -144,6 +164,13 @@ function renderPage(req) {
   const raw = {
     json: JSON.stringify(clientData).replace(/</g, '\\u003c'),
     storyHtml: renderStory(),
+    placePhotosHtml: renderPlacePhotos(),
+    leadHtml: (() => {
+      const lead = esc(content.hero.lead);
+      const accent = esc(content.hero.leadAccent || '');
+      const out = accent && lead.includes(accent) ? lead.replace(accent, `<span class="hl">${accent}</span>`) : lead;
+      return out.replace(/\n/g, '<br>');
+    })(),
     wishlistHtml: renderWishlist(),
   };
   return template.replace(/\{\{(\w+)\}\}/g, (_, key) => {
@@ -311,7 +338,7 @@ function renderAdmin() {
       note: item.note || '',
       url: item.url,
       image: item.image || '',
-      reservedBy: r ? r.name || 'без имени' : null,
+      reservedBy: r ? 'reserved' : null,
       reservedAt: r ? new Date(r.at).toLocaleString('ru-RU', { timeZone: content.event.timeZone }) : null,
     };
   });
@@ -341,7 +368,7 @@ function renderIcs(req) {
   const end = new Date(start.getTime() + (event.durationHours || 3) * 3600_000);
   const stamp = (d) => d.toISOString().replace(/[-:]/g, '').replace(/\.\d{3}/, '');
   const view = buildView();
-  const location = event.address ? [event.place, event.address].filter(Boolean).join(', ') : '';
+  const location = [event.place, event.address, event.entrance].filter(Boolean).join(', ');
   const icsEsc = (s) => String(s).replace(/[\\;,]/g, (c) => `\\${c}`).replace(/\n/g, '\\n');
   const host = req.headers['x-forwarded-host'] || req.headers.host;
   return [

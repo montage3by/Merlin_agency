@@ -164,7 +164,11 @@ function renderPage(req) {
     json: JSON.stringify(clientData).replace(/</g, '\\u003c'),
     storyHtml: renderStory(),
     placePhotosHtml: renderPlacePhotos(),
-    shootRefsHtml: (content.photoshoot?.refs || []).map((r, i) => `<figure class="ref reveal" style="--i:${i}"><picture><source srcset="/img/${esc(r)}.webp" type="image/webp"><img src="/img/${esc(r)}.jpg" alt="Референс фотосессии ${i + 1}" loading="lazy"></picture></figure>`).join(''),
+    shootRefsHtml: (content.photoshoot?.refs || [])
+      .map(
+        (r, i) => `<button class="ref reveal" type="button" style="--i:${i}" aria-label="Открыть референс ${i + 1}"><picture><source srcset="/img/${esc(r.src)}.webp" type="image/webp"><img src="/img/${esc(r.src)}.jpg" width="${r.w}" height="${r.h}" alt="Референс фотосессии ${i + 1}" loading="lazy"></picture></button>`,
+      )
+      .join(''),
     shootHtml: String(content.photoshoot?.text || '').split(/\n{2,}/).map((t) => `<p class="shoot__text">${esc(t)}</p>`).join(''),
     leadHtml: (() => {
       const lead = esc(content.hero.lead);

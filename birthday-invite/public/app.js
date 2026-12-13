@@ -156,6 +156,55 @@
     }
   });
 
+  /* ---------- галерея: полноэкранный просмотр ---------- */
+  const lb = $('#lightbox');
+  const lbTrack = $('#lbTrack');
+  let lbCount = 0;
+  const lbIndex = () => Math.round(lbTrack.scrollLeft / (lbTrack.clientWidth || 1));
+  const lbUpdate = () => { $('#lbCount').textContent = `${lbIndex() + 1} / ${lbCount}`; };
+  const lbGo = (i, smooth = true) => {
+    const n = Math.max(0, Math.min(lbCount - 1, i));
+    lbTrack.scrollTo({ left: n * lbTrack.clientWidth, behavior: smooth ? 'smooth' : 'instant' });
+  };
+
+  $$('[data-gallery]').forEach((gallery) => {
+    gallery.addEventListener('click', (e) => {
+      const item = e.target.closest('figure, .ref');
+      const img = item && item.querySelector('img');
+      if (!img) return;
+      const imgs = $$('img', gallery);
+      lbCount = imgs.length;
+      lbTrack.replaceChildren(
+        ...imgs.map((src) => {
+          const slide = document.createElement('div');
+          slide.className = 'lb__slide';
+          const big = document.createElement('img');
+          big.src = src.currentSrc || src.src;
+          big.alt = src.alt;
+          slide.append(big);
+          return slide;
+        }),
+      );
+      $('#lbTitle').textContent = gallery.dataset.gallery;
+      $('[data-lb-prev]', lb).hidden = lbCount < 2;
+      $('[data-lb-next]', lb).hidden = lbCount < 2;
+      lb.showModal();
+      document.documentElement.style.overflow = 'hidden';
+      requestAnimationFrame(() => { lbGo(imgs.indexOf(img), false); lbUpdate(); });
+    });
+  });
+  lbTrack.addEventListener('scroll', () => requestAnimationFrame(lbUpdate), { passive: true });
+  $('[data-lb-prev]', lb).addEventListener('click', () => lbGo(lbIndex() - 1));
+  $('[data-lb-next]', lb).addEventListener('click', () => lbGo(lbIndex() + 1));
+  $('[data-lb-close]', lb).addEventListener('click', () => lb.close());
+  lb.addEventListener('click', (e) => e.target.classList.contains('lb__slide') && lb.close());
+  lb.addEventListener('close', () => { document.documentElement.style.overflow = ''; });
+  lb.addEventListener('keydown', (e) => {
+    if (e.key === 'ArrowRight') lbGo(lbIndex() + 1);
+    if (e.key === 'ArrowLeft') lbGo(lbIndex() - 1);
+  });
+  addEventListener('resize', () => lb.open && lbGo(lbIndex(), false));
+
   /* ---------- тост ---------- */
   let toastTimer;
   function toast(text) {

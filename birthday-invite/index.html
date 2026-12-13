@@ -145,7 +145,7 @@
           <iframe src="{{mapEmbed}}" title="Карта: {{place}}, {{address}}" loading="lazy" allowfullscreen></iframe>
         </div>
       </div>
-      <div class="place__photos">
+      <div class="place__photos" data-gallery="Как нас найти">
           {{placePhotosHtml}}
       </div>
     </section>
@@ -163,7 +163,7 @@
       </div>
       <div class="refs">
         <p class="eyebrow refs__label reveal">Референсы стилистики</p>
-        <div class="refs__track">
+        <div class="refs__grid" data-gallery="Референсы">
           {{shootRefsHtml}}
         </div>
       </div>
@@ -175,7 +175,7 @@
         <p class="eyebrow">Немного истории</p>
         <h2>Как я рос</h2>
       </div>
-      <div class="story__track">
+      <div class="story__track" data-gallery="Как я рос">
         {{storyHtml}}
       </div>
     </section>
@@ -231,6 +231,24 @@
         <button type="button" class="btn btn--ghost" data-close>Отмена</button>
       </div>
     </form>
+  </dialog>
+
+  <!-- Просмотр фото -->
+  <dialog class="lb" id="lightbox" aria-label="Просмотр фото">
+    <div class="lb__top">
+      <span class="lb__title" id="lbTitle"></span>
+      <span class="lb__count" id="lbCount"></span>
+      <button class="lb__close" type="button" data-lb-close aria-label="Закрыть">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+      </button>
+    </div>
+    <div class="lb__track" id="lbTrack"></div>
+    <button class="lb__nav lb__nav--prev" type="button" data-lb-prev aria-label="Предыдущее фото">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg>
+    </button>
+    <button class="lb__nav lb__nav--next" type="button" data-lb-next aria-label="Следующее фото">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg>
+    </button>
   </dialog>
 
   <div class="toast" id="toast" role="status" aria-live="polite"></div>

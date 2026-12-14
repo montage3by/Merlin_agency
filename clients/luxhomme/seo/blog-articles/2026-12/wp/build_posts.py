@@ -3,7 +3,7 @@
 Строка про NEWYEAR20 превращается в тёмный блок с промокодом перед «Частыми вопросами»: 01.01 убрать (promo=False) и пересобрать.
 Строки таблиц с пустой ячейкой не выводятся (нет данных на сайте).
 
-usage: python3 -I build_posts.py <1-17|all> [--draft]
+usage: python3 -I build_posts.py <1-25|all> [--draft]
 Без --draft только собирает post_0X.json. С --draft создаёт или обновляет черновик (status draft). Никогда не публикует."""
 import html as H
 import json
@@ -22,6 +22,7 @@ S2, PRO, D3 = "ufit-2d", "ufit-2d-ems", "vibroplatforma-dlya-pohudeniya-3d-c-ems
 COF, CAF = "coffee", "caffio-professional"
 AIR, DUAL = "airgrill", "airgrill-dual-pro"
 CLN = "kompaktnyj-moyushhij-pylesos-cleneo-pro"
+WIN, AST = "window", "steamly-pro"
 
 # Тексты карточек сверены с описаниями товаров на сайте 07.12 и с текстами статей.
 P.update({
@@ -161,6 +162,42 @@ A = {
              summary=("Caffio Professional на первом месте: единственная в сравнении, где есть автоматический капучинатор, молочник, капсулы, чалды ESE и подогрев чашек",
                       [("5 функций из 5", "Caffio Professional", CAF, "caffio-professional")]),
              price_cols=[CAF], cards=("caffio-professional", [CAF]), wide=True),
+    # 14.12: подарочные статьи по семантическому ядру «идеи подарков» (гипотезы С1–С5, Лена), см. ../../gift-semantics-2026-12/README.md
+    21: dict(src="21_chto-podarit-muzhu-na-novyj-god.html",
+             slug="chto-podarit-muzhu-na-novyj-god",
+             anchors=["kak-vybrat", "kofe", "mashina", "kuhnya", "sport", "do-10000", "sertifikat", "faq"],
+             summary=("Выбирайте по его привычкам: кофе по утрам, машина, мясо на выходных или тренировки дома. Не уверены, что угадаете, подарите сертификат",
+                      [("Капучино одной кнопкой", "Caffio Professional", CAF, "kofe"), ("Салон машины и диван", "Cleneo Pro", CLN, "mashina"),
+                       ("Две чаши, 7 и 5 л", "AirChef Dual Pro", DUAL, "kuhnya"), ("Тренировки дома", "uFit 2D Standard", S2, "sport")]),
+             price_cols=[CAF, CLN, DUAL, S2], cards={"kofe": [CAF], "mashina": [CLN], "kuhnya": [DUAL], "sport": [S2]}, theme=NY),
+    22: dict(src="22_chto-podarit-roditelyam-na-novyj-god.html",
+             slug="chto-podarit-roditelyam-na-novyj-god",
+             anchors=["kak-vybrat", "mame", "pape", "okna", "babushke", "svekrovi", "obshchij", "faq"],
+             summary=("Родителям дарите технику, которая снимает тяжёлую работу и проста в управлении: аэрогриль, кофемашину, лёгкий пылесос или робот для окон",
+                      [("Ужин без сковороды", "AirChef", AIR, "mame"), ("Кофе нажатием кнопки", "CoffeeMaker Classic", COF, "pape"),
+                       ("Окна без стремянки", "uClean Max", WIN, "okna"), ("Лёгкий, без шнура", "Aerlyn", AER, "babushke")]),
+             price_cols=[AIR, COF, WIN, AER, ECO, DUAL, AQV],
+             cards={"mame": [AIR], "pape": [COF], "okna": [WIN], "babushke": [AER, ECO], "obshchij": [DUAL, AQV]}, theme=NY),
+    23: dict(src="23_aerogril-v-podarok.html",
+             slug="aerogril-v-podarok",
+             anchors=["horoshij-li", "komu", "plyusy-minusy", "kakoj", "k-podarku", "otkrytka", "faq"],
+             summary=("Аэрогриль хороший подарок тому, кто готовит дома: для пары хватит AirChef на 5,5 литра, для семьи удобнее AirChef Dual Pro с двумя чашами",
+                      [("2–4 человека, 12 программ", "AirChef", AIR, "kakoj"), ("Две чаши, 7 и 5 л", "AirChef Dual Pro", DUAL, "kakoj")]),
+             price_cols=[AIR, DUAL], cards={"kakoj": [AIR, DUAL]}, theme=NY),
+    24: dict(src="24_poleznye-podarki-dlya-doma.html",
+             slug="poleznye-podarki-dlya-doma",
+             anchors=["chto-znachit", "kuhnya", "uborka", "okna", "zabota", "byudzhet", "ne-oshibitsya", "faq"],
+             summary=("Полезный подарок забирает ежедневную задачу: кофе, ужин, полы или окна. Выбирайте под привычки человека и проверьте, есть ли для техники место",
+                      [("Капучино одной кнопкой", "Caffio Professional", CAF, "kuhnya"), ("Две чаши, 7 и 5 л", "AirChef Dual Pro", DUAL, "kuhnya"),
+                       ("Моет и пылесосит сразу", "Aqvion Pro", AQV, "uborka"), ("Окна без стремянки", "uClean Max", WIN, "okna")]),
+             price_cols=[CAF, DUAL, AQV, ECO, WIN, S2], cards={"kuhnya": [CAF, DUAL], "uborka": [AQV, ECO], "okna": [WIN], "zabota": [S2]}, theme=NY),
+    25: dict(src="25_podarok-na-novosele.html",
+             slug="podarok-na-novosele",
+             anchors=["kak-vybrat", "kuhnya", "uborka", "dom", "vskladchinu", "faq"],
+             summary=("Спросите хозяев, чего не хватает: после переезда чаще всего нужна техника для кухни и уборки. Вскладчину можно подарить одну хорошую вещь",
+                      [("Капсулы, чалды и молотый", "CoffeeMaker Classic", COF, "kuhnya"), ("Моет и пылесосит сразу", "Aqvion Pro", AQV, "uborka"),
+                       ("Окна без стремянки", "uClean Max", WIN, "dom"), ("Две чаши, 7 и 5 л", "AirChef Dual Pro", DUAL, "vskladchinu")]),
+             price_cols=[COF, AIR, AQV, SC, AST, WIN, DUAL], cards={"kuhnya": [COF, AIR], "uborka": [AQV, SC], "dom": [AST, WIN], "vskladchinu": [DUAL]}),
 }
 
 LINK = f"color:{INK};"

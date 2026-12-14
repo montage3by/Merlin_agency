@@ -150,3 +150,34 @@ Google Drive: папка «Luxhommè: статьи блога (декабрь 20
 | 17 | `17_luchshie-rozhkovye-kofemashiny-rejting.html` | https://luxhomme.store/blog/luchshie-rozhkovye-kofemashiny-rejting | 5683915 (обложка 5683913), опубликована 10.12 | `previews/preview_17_rozhkovye-rejting_*` |
 
 16 и 17 заполнены по данным Ozon 10.12 (`ratings/ozon-data-2026-12-10_kategorii-1-2.md`), переделаны по замечаниям Ираклия (наша модель на 1-м месте по 5 функциям, о конкурентах нейтрально) и опубликованы 10.12 по его команде. Проверено на витрине: 200, canonical на себя, `index, follow`, есть в /blog; в sitemap статей нет. Переобход: `../../reindex-2026-12-10/pereobhod-rejtingi-kofemashin-2026-12-10.md`. 18–20 ждут данных Ozon по категориям 3–5.
+
+## 14.12: пять подарочных статей по семантике Лены (черновики)
+
+Основа:
+- семантическое ядро Лены «Идеи подарков (ГЕО)», выжимка и гипотезы в `../../gift-semantics-2026-12/README.md`;
+- пост «Идеи подарков для него» от 10.12;
+- задача Битрикс24 39625: контент постов развить в SEO-статьи.
+
+| № | Исходник | Адрес после публикации | Черновик WP | Гипотеза |
+|---|---|---|---|---|
+| 21 | `21_chto-podarit-muzhu-na-novyj-god.html` | https://luxhomme.store/blog/chto-podarit-muzhu-na-novyj-god | 5684006 | С5, пост 10.12 |
+| 22 | `22_chto-podarit-roditelyam-na-novyj-god.html` | https://luxhomme.store/blog/chto-podarit-roditelyam-na-novyj-god | 5684007 | С1 |
+| 23 | `23_aerogril-v-podarok.html` | https://luxhomme.store/blog/aerogril-v-podarok | 5684008 | С2 |
+| 24 | `24_poleznye-podarki-dlya-doma.html` | https://luxhomme.store/blog/poleznye-podarki-dlya-doma | 5684009 | С4 |
+| 25 | `25_podarok-na-novosele.html` | https://luxhomme.store/blog/podarok-na-novosele | 5684010 | С3 |
+
+- Проверено 14.12:
+  - title до 59 знаков, excerpt 120–160;
+  - без длинных тире, «премиальный» и капса бренда;
+  - NEWYEAR20 один раз (блок перед FAQ, в 25 тоже);
+  - все ссылки на товары ведут на карточки в наличии;
+  - ссылки на статьи ведут на опубликованные или на эти же новые;
+  - адреса в WP свободны.
+- Ссылки между новыми статьями:
+  - 24 ссылается на 23, 25 ссылается на 24;
+  - публиковать 23 и 24 не позже 25, лучше все 5 вместе.
+- В посте соцсетей 10.12 промокод LUXNG26 (−15%), в статьях NEWYEAR20 (−20%), как во всей рекламе сайта. Расхождение отдать Жанне.
+- Тема 21–24 новогодняя, 25 без привязки к празднику.
+- 01.01 `remove_promo.py --apply` снимет NEWYEAR20 и в 21–25.
+- Обложки: промпты `covers/PROMPTS_2026-12-14.md`. Фото товаров для ChatGPT в архиве `covers/luxhomme-covers-refs-1412.zip` (передан в чат 14.12, в репозиторий не кладём).
+- Публикация только по команде, после обложек.

@@ -1,4 +1,4 @@
-"""Загружает обложки статей декабря (01–05 от 07.12, 06–10 от 08.12, 11–15 от 09.12, рейтинги 16–17 от 10.12) в медиатеку WP (alt и название) и пишет covers.json {номер статьи: {id, url}}.
+"""Загружает обложки статей декабря (01–05 от 07.12, 06–10 от 08.12, 11–15 от 09.12, рейтинги 16–17 от 10.12, подарочные 21–25 от 14.12) в медиатеку WP (alt и название) и пишет covers.json {номер статьи: {id, url}}.
 Уже загруженные (есть в covers.json) пропускает. usage: python3 -I upload_covers.py"""
 import json
 import os
@@ -42,6 +42,16 @@ C = {
            "Капсульная кофемашина CoffeeMaker Classic на столике у окна, рядом чашка эспрессо"),
     "17": ("luxhomme-blog-rozhkovye-kofemashiny-rejting-cover.jpg",
            "Рожковая кофемашина Caffio Professional на буфете в столовой, две чашки капучино"),
+    "21": ("luxhomme-blog-chto-podarit-muzhu-cover.jpg",
+           "Кофемашина Caffio Professional на тёмной деревянной столешнице, рядом подарок, шарф, перчатки и ключ от машины"),
+    "22": ("luxhomme-blog-chto-podarit-roditelyam-cover.jpg",
+           "Аэрогриль AirChef на обеденном столе и робот-мойщик окон uClean Max на зимнем окне"),
+    "23": ("luxhomme-blog-aerogril-v-podarok-cover.jpg",
+           "Аэрогриль AirChef Dual Pro с оливковой лентой и открыткой на кухонной столешнице"),
+    "24": ("luxhomme-blog-poleznye-podarki-dlya-doma-cover.jpg",
+           "Кофемашина CoffeeMaker Classic, аэрогриль AirChef и моющий пылесос Aqvion Pro среди новогодних подарков"),
+    "25": ("luxhomme-blog-podarok-na-novosele-cover.jpg",
+           "Моющий пылесос Aqvion Pro и кофемашина CoffeeMaker Classic в новой квартире среди коробок для переезда"),
 }
 state_f = os.path.join(HERE, "covers.json")
 state = json.load(open(state_f)) if os.path.exists(state_f) else {}

@@ -1,0 +1,102 @@
+{
+ "note": "Состояние до правок 15.12 (для отката). Все объявления и фразы ниже были State ON.",
+ "brand_716703308": {
+  "ads_to_suspend": {
+   "1928016086954545788": "Aerlyn /products/vertikalnyj-suhoj-pylesos-aerlyn",
+   "1928016114870427315": "Виброплатформы /catalog",
+   "1928016122385396097": "Робот-мойщик окон /products/window"
+  },
+  "keywords_to_suspend": {
+   "58625152069": "luxhomme ecosteam pro",
+   "58625152070": "ecosteam pro швабра",
+   "58863451846": "ecosteam pro",
+   "58625164292": "luxhomme airchef",
+   "58625164294": "airchef аэрогриль luxhomme"
+  },
+  "hrefs_before": {
+   "1928016072996139264": "https://luxhomme.store/catalog/parovye-shvabry",
+   "1928016141713380632": "https://luxhomme.store/catalog/aerogrili"
+  },
+  "negative_keywords_count_before": 133
+ },
+ "feed_716703431": {
+  "negative_keywords_count_before": 55,
+  "feed_4127969_items": 1
+ },
+ "manual_717226651": {
+  "cremax_ad_1929216266174508103": "SUSPENDED",
+  "name_before": "Сайт | Поиск | Бренд | Caffio Professional и CremaX | ручные ставки",
+  "negative_keywords_count_before": 42
+ },
+ "added_15_12": {
+  "brand_negative": [
+   "ecosteam",
+   "экостим",
+   "eco",
+   "5.5",
+   "aerlyn",
+   "аэрлин",
+   "uclean",
+   "юклин",
+   "мойщик",
+   "окон",
+   "робот",
+   "ufit",
+   "юфит",
+   "виброплатформа",
+   "вибротренажер",
+   "шоп24леомакс24",
+   "люменс",
+   "pour",
+   "liohome",
+   "safeburg",
+   "luxima",
+   "stahl",
+   "lexmag",
+   "зоне",
+   "гига",
+   "видеообзор",
+   "видеоинструкция",
+   "поддержка",
+   "аналог"
+  ],
+  "feed_negative": [
+   "ecosteam",
+   "экостим",
+   "eco",
+   "5.5",
+   "aerlyn",
+   "аэрлин",
+   "uclean",
+   "юклин",
+   "мойщик",
+   "ufit",
+   "юфит",
+   "виброплатформа",
+   "coffeemaker",
+   "4в1"
+  ],
+  "manual_negative": [
+   "ecosteam",
+   "экостим",
+   "eco",
+   "5.5",
+   "coffeemaker"
+  ],
+  "manual_new_group": 5843231620,
+  "manual_new_ad": "1929862649087384281",
+  "manual_new_keywords": [
+   58944749357,
+   58944749358,
+   58944749359,
+   58944749360,
+   58944749361,
+   58944749362,
+   58944749363,
+   58944749364,
+   58944749365,
+   58944749366,
+   58944749367
+  ]
+ }
+}

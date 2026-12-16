@@ -167,6 +167,8 @@ p{margin:0}
   font-family: var(--font-gogol, "Caveat", cursive);
   font-size: clamp(28px, 4.6vw, 44px);
   color: var(--nf-olive);
+  /* запас по краям: у рукописного шрифта хвосты букв выходят за ширину слова, иначе маска их срезает */
+  padding: 0.15em 0.45em 0.2em 0.3em;
   transform: rotate(-3deg);
   clip-path: inset(0 100% 0 0);
   animation: write 1.1s ease-out 0.9s forwards;

@@ -222,3 +222,18 @@ Google Drive: папка «Luxhommè: статьи блога (декабрь 20
 - Отличие от 22, 5683324 и 5683486: только мама и только Новый год, разделы по ее привычкам (кофе, готовка, полы, окна, для себя, бюджет). Все три статьи стоят ссылками.
 - Факты товаров из статей 21–25, цены в таблице и карточках из каталога при сборке.
 - Перед публикацией: обложка (промпта пока нет), пересборка цен с `--draft`. 01.01 блок NEWYEAR20 снимет `remove_promo.py`.
+
+## 16.12: 5 статей (27–31), 2 из них рейтинги с таблицей Ozon
+
+| № | Файл | URL | Статус |
+|---|---|---|---|
+| 27 | `27_luchshie-aerogrili-rejting.html` | /blog/luchshie-aerogrili-rejting | рейтинг по методике 16–17 (AirChef, Dual Pro), таблица OZON ждет виджета, категория 6 |
+| 28 | `28_luchshie-vertikalnye-moyushhie-pylesosy-rejting.html` | /blog/luchshie-vertikalnye-moyushhie-pylesosy-rejting | рейтинг (Aqvion Pro), таблица OZON ждет виджета, категория 7 |
+| 29 | `29_novogodnee-menyu-v-aerogrile.html` | /blog/novogodnee-menyu-v-aerogrile | черновик 5684085, лучше опубликовать до 20.12 |
+| 30 | `30_samoochistka-i-sushka-moyushhego-pylesosa.html` | /blog/samoochistka-i-sushka-moyushhego-pylesosa | черновик 5684086 (на нее ссылается 28: публиковать раньше) |
+| 31 | `31_moshhnaya-parovaya-shvabra.html` | /blog/moshhnaya-parovaya-shvabra | черновик 5684087, разводит запросы швабр: мощные на SC-100 Max, легкие на EcoSteam Pro |
+
+- Темы из плана 100 статей (№ 22, 26, 45, 38, 44), аэрогриль и швабры совпадают с выводами по отчету ПФ 16.12.
+- Ozon напрямую из этой среды не собрать, поэтому как с 18–20: задание виджету `ratings/widget-ozon-sbor-2026-12-16.md` (категории 6–7 и Wordstat по 5 статьям). Критерии рейтингов предварительные, в служебной таблице.
+- Обложки: `covers/PROMPTS_2026-12-16.md` (26–31, включая свою обложку для 26).
+- В 29 безопасная температура внутри мяса и рыбы по таблице FoodSafety.gov, температуры и время программ не пишем.

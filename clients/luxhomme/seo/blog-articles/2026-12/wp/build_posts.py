@@ -207,6 +207,25 @@ A = {
                        ("Пол паром, 1,83 кг", "EcoSteam Pro", ECO, "poly"), ("Окна без стремянки", "uClean Max", WIN, "okna")]),
              price_cols=[AIR, ECO, WIN, COF, DUAL, AQV],
              cards={"kofe": [COF, CAF], "gotovit": [AIR, DUAL], "poly": [ECO, AQV], "okna": [WIN], "dlya-sebya": [S2]}, theme=NY),
+    # 16.12: план 100 статей № 45, 38, 44 (рейтинги 27 и 28 ждут данных Ozon, в сборку не входят)
+    29: dict(src="29_novogodnee-menyu-v-aerogrile.html",
+             slug="novogodnee-menyu-v-aerogrile",
+             anchors=["plan", "kurica", "rebryshki", "ryba", "krevetki", "kartofel", "ovoshchi", "keks", "faq"],
+             summary=("Начните с горячего, гарнир готовьте, пока мясо отдыхает. В аэрогриле с двумя чашами горячее и гарнир будут готовы одновременно",
+                      [("Две чаши, 7 и 5 л", "AirChef Dual Pro", DUAL, "plan"), ("2–4 человека, 12 программ", "AirChef", AIR, "kurica")]),
+             price_cols=[AIR, DUAL], cards={"plan": [DUAL], "kartofel": [AIR]}, theme=NY),
+    30: dict(src="30_samoochistka-i-sushka-moyushhego-pylesosa.html",
+             slug="samoochistka-i-sushka-moyushhego-pylesosa",
+             anchors=["zachem", "kak-rabotaet", "sushka", "rukami", "komu", "aqvion", "faq"],
+             summary=("База промывает и сушит валик, но бак грязной воды и фильтр всё равно моете вы. Самоочистка нужнее всего, если дома дети или животные",
+                      [("Самоочистка и сушка 65 °C", "Aqvion Pro", AQV, "aqvion")]),
+             price_cols=[AQV], cards={"aqvion": [AQV]}),
+    31: dict(src="31_moshhnaya-parovaya-shvabra.html",
+             slug="moshhnaya-parovaya-shvabra",
+             anchors=["vatty", "davlenie", "gradusy", "podacha", "kakaya", "faq"],
+             summary=("Мощность паровой швабры это не только ватты: для швов и плиты важны давление и температура пара, для пола подача пара",
+                      [("150 °C и 5 бар", "SC-100 Max", SC, "kakaya"), ("Лёгкая, 1,83 кг", "EcoSteam Pro", ECO, "kakaya")]),
+             price_cols=[ECO, SC], cards={"kakaya": [SC, ECO]}),
 }
 
 LINK = f"color:{INK};"

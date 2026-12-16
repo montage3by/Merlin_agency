@@ -10,6 +10,7 @@
 | `not-found.tsx` | компонент для App Router: `app/not-found.tsx` |
 | `not-found.module.css` | стили, класс-в-класс как в превью |
 | `preview.html` | превью в браузере (шапка и подвал в нем условные) |
+| `404.html` | та же страница одним файлом без условных шапки и подвала: можно поставить как статическую 404 (шрифты Onest и Caveat с Google Fonts, ссылки на luxhomme.store) |
 | `preview_desktop.jpg`, `preview_mobile.jpg` | скриншоты 1280 и 390 px |
 | `build_preview.py` | пересобрать превью после правки CSS |
 

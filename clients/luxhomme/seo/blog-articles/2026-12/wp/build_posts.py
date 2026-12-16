@@ -198,6 +198,15 @@ A = {
                       [("Капсулы, чалды и молотый", "CoffeeMaker Classic", COF, "kuhnya"), ("Моет и пылесосит сразу", "Aqvion Pro", AQV, "uborka"),
                        ("Окна без стремянки", "uClean Max", WIN, "dom"), ("Две чаши, 7 и 5 л", "AirChef Dual Pro", DUAL, "vskladchinu")]),
              price_cols=[COF, AIR, AQV, SC, AST, WIN, DUAL], cards={"kuhnya": [COF, AIR], "uborka": [AQV, SC], "dom": [AST, WIN], "vskladchinu": [DUAL]}),
+    # 16.12: «подарок маме на Новый год» 16 865 и «что подарить маме на новый год» 11 811, пробел из семантики 14.12
+    26: dict(src="26_chto-podarit-mame-na-novyj-god.html",
+             slug="chto-podarit-mame-na-novyj-god",
+             anchors=["kak-vybrat", "kofe", "gotovit", "poly", "okna", "dlya-sebya", "byudzhet", "faq"],
+             summary=("Начните с её дня: кофе по утрам, готовка на всю семью, полы или окна. Технику для уборки дарите, только если мама сама о ней говорила",
+                      [("Капсулы, чалды и молотый", "CoffeeMaker Classic", COF, "kofe"), ("Две чаши, 7 и 5 л", "AirChef Dual Pro", DUAL, "gotovit"),
+                       ("Пол паром, 1,83 кг", "EcoSteam Pro", ECO, "poly"), ("Окна без стремянки", "uClean Max", WIN, "okna")]),
+             price_cols=[AIR, ECO, WIN, COF, DUAL, AQV],
+             cards={"kofe": [COF, CAF], "gotovit": [AIR, DUAL], "poly": [ECO, AQV], "okna": [WIN], "dlya-sebya": [S2]}, theme=NY),
 }
 
 LINK = f"color:{INK};"

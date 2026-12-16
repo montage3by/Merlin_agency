@@ -16,7 +16,7 @@ CAMPS = collections.OrderedDict([("716703308", "Бренд ЕПК"), ("717226651
 
 def label(utm):
     c = (utm or {}).get("utm_campaign", "") or ""
-    if (utm or {}).get("utm_source") != "yandex":
+    if (utm or {}).get("utm_source") not in ("yandex", "ya"):  # 16.12: встречается utm_source=ya
         return "без UTM" if not c else c
     for key, cid in (("lux_brand_coffee", "717226651"), ("lux_brand_airsteam", "717323071"), ("lux_brand", "716703308"), ("lux_feed", "716703431"),
                      ("lux_retarget", "716705252"), ("lux_rsya", "716887296"), ("lux_ny", "716887296")):

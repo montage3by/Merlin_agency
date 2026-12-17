@@ -1,12 +1,13 @@
 """Ежедневный отчет по Директу на сайт за день: Директ (расход с НДС и без, показы, клики, конверсии Метрики)
 и заказы WooCommerce по меткам кампаний. Только чтение, персональные данные не выводятся.
 
-usage: python3 -I daily_check.py 2026-12-08
+usage: python3 -I daily_check.py 2026-12-08 [2026-12-14]
 Ключи подставляет прокси среды, в коде заглушки.
 """
 import collections, csv, io, json, sys, time, urllib.parse, urllib.request
 
 D = sys.argv[1]
+D2 = sys.argv[2] if len(sys.argv) > 2 else D  # 17.12: период, второй аргумент — дата конца
 GOALS = {"703386190": "Корзины", "703386212": "Заказ создан", "703386237": "Заказ оплачен"}
 PAID = {"processing", "paid", "preparing", "collected", "delivery", "waiting", "ozon-pvz", "completed"}  # 11.12: добавлены «Оплачен», «Ожидает получения», «Ожидает в ПВЗ»
 CAMPS = collections.OrderedDict([("716703308", "Бренд ЕПК"), ("717226651", "Бренд: Caffio и CremaX"),
@@ -26,7 +27,7 @@ def label(utm):
 
 
 def direct(vat):
-    body = {"params": {"SelectionCriteria": {"DateFrom": D, "DateTo": D},
+    body = {"params": {"SelectionCriteria": {"DateFrom": D, "DateTo": D2},
                        "Goals": list(GOALS), "AttributionModels": ["LSC"],
                        "FieldNames": ["CampaignId", "Impressions", "Clicks", "Cost", "Conversions"],
                        "ReportName": f"daily {D} {vat} {time.time():.0f}", "ReportType": "CUSTOM_REPORT",
@@ -45,7 +46,7 @@ def direct(vat):
 def orders():
     res, page = [], 1
     while True:
-        q = urllib.parse.urlencode({"after": D + "T00:00:00", "before": D + "T23:59:59", "status": "any", "per_page": 100, "page": page})
+        q = urllib.parse.urlencode({"after": D + "T00:00:00", "before": D2 + "T23:59:59", "status": "any", "per_page": 100, "page": page})
         r = urllib.request.urlopen(f"https://luxhomme.store/wp-json/wc/v3/orders?{q}", timeout=120)
         res += json.load(r)
         if page >= int(r.headers.get("X-WP-TotalPages", 1)):
@@ -82,7 +83,7 @@ by = collections.defaultdict(lambda: [0, 0.0])
 for o in paid:
     by[o["lab"]][0] += 1; by[o["lab"]][1] += o["total"]
 
-print(f"## Директ на сайт, {D}\n")
+print(f"## Директ на сайт, {D}" + (f" – {D2}" if D2 != D else "") + "\n")
 print("| Кампания | Расход с НДС, ₽ | Расход без НДС, ₽ | Показы | Клики | CTR | Корзины | Заказ создан | Заказ оплачен (Метрика) | Оплачено по метке заказа | Выручка оплаченных, ₽ | ДРР с НДС |")
 print("|---|---|---|---|---|---|---|---|---|---|---|---|")
 T = [0.0, 0.0, 0, 0, 0, 0, 0, 0, 0.0]
@@ -104,7 +105,7 @@ other = [c for c in set(nv) | set(wv) if c not in CAMPS]
 if other:
     print("\nДругие кампании с расходом:", ", ".join(f"{c}: {rub(float(wv.get(c, {}).get('Cost', 0) or 0))} с НДС" for c in other))
 
-print(f"\n## Заказы WooCommerce, {D}\n")
+print(f"\n## Заказы WooCommerce, {D}" + (f" – {D2}" if D2 != D else "") + "\n")
 st = collections.Counter(o["status"] for o in ords)
 print(f"- Создано: {len(ords)} на {rub(sum(o['total'] for o in ords))} ₽; оплачено: {len(paid)} на {rub(sum(o['total'] for o in paid))} ₽"
       f"; ошибка оплаты: {st.get('failed', 0)}; отменено: {st.get('cancelled', 0)}; ждут оплаты: {st.get('pending', 0) + st.get('on-hold', 0)}.")

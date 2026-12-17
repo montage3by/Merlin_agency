@@ -266,3 +266,16 @@ Google Drive: папка «Luxhommè: статьи блога (декабрь 20
 - 35: тариф 7 ₽ за кВт·ч в примерах условный, это написано в тексте; расход посчитан как верхняя граница.
 - Превью: `previews/preview_32…36_desktop.png` и `_mobile.png` (заглушка вместо обложки).
 - Обложки: `covers/PROMPTS_2026-12-17.md`.
+
+### Публикация 17.12 в 12:21 по команде Ираклия
+
+| № | URL | Запись | Обложка |
+|---|---|---|---|
+| 33 | https://luxhomme.store/blog/robot-dlya-mojki-okon | 5684106 | 5684117 |
+| 36 | https://luxhomme.store/blog/kak-pomyt-okna-zimoj | 5684109 | 5684120 |
+| 32 | https://luxhomme.store/blog/podarok-kofemanu-na-novyj-god | 5684105 | 5684116 |
+| 34 | https://luxhomme.store/blog/moshhnyj-vertikalnyj-pylesos | 5684107 | 5684118 |
+| 35 | https://luxhomme.store/blog/skolko-elektrichestva-tratit-aerogril | 5684108 | 5684119 |
+
+- Обложки: обрезка 1536×640 под технику, 2400×1000, JPG 246–342 КБ. Размыты искаженные надписи: логотип на крышке AirChef (35), на экране CremaX (32), мелкие надписи на панели uClean Max (33, 36) и на корпусе Aerlyn (34). На обложке 34 Aerlyn стоит на настенной зарядке, а не на ковре: по смыслу статьи подходит.
+- Проверено на витрине: код 200, title, canonical на себя, обложка, блок NEWYEAR20, все 5 статей в /blog.

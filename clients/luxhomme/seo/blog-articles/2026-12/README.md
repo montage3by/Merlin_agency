@@ -250,3 +250,19 @@ Google Drive: папка «Luxhommè: статьи блога (декабрь 20
 - Обложки 27 и 28 загружены (5684089, 5684090), статьи ждут данных Ozon.
 - Обложки: обрезка 1536×640 из 1536×1024 под технику, 2400×1000, JPG 219–339 КБ. Техника сверена с фото товаров, на 26 размыт искаженный логотип на кофемашине.
 - Проверено на витрине: код 200, title, canonical на себя, обложка, блок NEWYEAR20, все 4 статьи в /blog.
+
+## 17.12: 5 статей (32–36), черновики
+
+| № | Файл | URL | Черновик WP |
+|---|---|---|---|
+| 32 | `32_podarok-kofemanu-na-novyj-god.html` | /blog/podarok-kofemanu-na-novyj-god | 5684105 |
+| 33 | `33_robot-dlya-mojki-okon.html` | /blog/robot-dlya-mojki-okon | 5684106 |
+| 34 | `34_moshhnyj-vertikalnyj-pylesos.html` | /blog/moshhnyj-vertikalnyj-pylesos | 5684107 |
+| 35 | `35_skolko-elektrichestva-tratit-aerogril.html` | /blog/skolko-elektrichestva-tratit-aerogril | 5684108 |
+| 36 | `36_kak-pomyt-okna-zimoj.html` | /blog/kak-pomyt-okna-zimoj | 5684109 |
+
+- Темы из плана 100 статей (№ 37, 29, 23, 51, 57). Факты с карточек сайта 17.12 (CremaX, Caffio, CoffeeMaker, uClean Max, Aerlyn) и из сверок 07–09.12.
+- 33 и 36 ссылаются друг на друга: публиковать вместе.
+- 35: тариф 7 ₽ за кВт·ч в примерах условный, это написано в тексте; расход посчитан как верхняя граница.
+- Превью: `previews/preview_32…36_desktop.png` и `_mobile.png` (заглушка вместо обложки).
+- Обложки: `covers/PROMPTS_2026-12-17.md`.

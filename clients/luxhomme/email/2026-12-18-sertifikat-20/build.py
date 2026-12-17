@@ -49,7 +49,7 @@ foot = re.sub(r'<p style="margin:0 0 12px;">Промокод NEWYEAR20.*?</p><p 
               '<p style="margin:0 0 12px;">Акция действует до 21 декабря 2026 года на сайте luxhomme.store: при покупке подарочного сертификата Luxhommè любого номинала скидка 20% на бытовую технику Luxhommè. Подробные условия на сайте.</p>', foot, flags=re.S)
 pre = '<body><div style="display:none;font-size:1px;line-height:1px;max-height:0;max-width:0;overflow:hidden;mso-hide:all;">Купите сертификат любого номинала и получите −20% на всю технику Luxhommè. Только до 21 декабря.</div>\n<table role="presentation" width="100%" cellspacing="0" cellpadding="0" border="0" bgcolor="#E1DFDA"><tr><td align="center" style="padding:16px 8px;">\n<table class="wrap" role="presentation" width="600" cellspacing="0" cellpadding="0" border="0" bgcolor="#EFEEEB" style="width:600px;max-width:600px;">\n'
 html = head + pre + logo + hero_img + hero + how + cards + dark + foot
-html = html.replace(OLD, NEW).replace("Пар до 150 °C и 9 насадок.", "Пар до 150 °C и 23 насадки.")  # 09.12: сверено с карточкой SC-100 Max
+html = html.replace(OLD, NEW).replace("Пар до 150&nbsp;°C и 9 насадок.", "Пар до 150&nbsp;°C и 23 насадки.")  # 09.12: сверено с карточкой SC-100 Max
 for w in ("NEWYEAR20","розыгрыш","—","премиум"):
     if w.lower() in html.lower(): print("FOUND",w, html.lower().count(w.lower()), html[max(0,html.lower().find(w.lower())-150):html.lower().find(w.lower())+80])
 #assert "NEWYEAR20" not in html and "розыгрыш" not in html.lower() and "—" not in html and "LUXHOMM" not in html and "премиум" not in html.lower()

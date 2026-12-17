@@ -41,11 +41,17 @@ for n, _, _ in published:
     backup[pf] = open(pf, "rb").read() if os.path.exists(pf) else None
 
 cat = catalog()
+skipped = []
 try:
     for n, pid, slug in published:
         live = json.load(urllib.request.urlopen(f"{API}/wp/v2/posts/{pid}?context=edit&_fields=status,slug,content", timeout=60))
         assert live["status"] == "publish" and live["slug"] == slug, (n, live["status"], live["slug"])
-        p = bp.build(n, cat, promo=False)
+        try:
+            p = bp.build(n, cat, promo=False)
+        except (AssertionError, KeyError) as e:  # 17.12: в конфиге модели, которых нет в каталоге (uFit 2D Pro, 3D в статьях 03 и 08)
+            skipped.append((n, pid, slug, repr(e)[:120]))
+            print(f"   {n:02d} {pid} /blog/{slug} | ПРОПУЩЕНА: не собирается ({repr(e)[:80]}), снять NEWYEAR20 вручную")
+            continue
         assert "NEWYEAR20" not in p["content"] and "31 декабря" not in p["content"], f"{n:02d}: упоминание акции осталось"
         had = "NEWYEAR20" in live["content"]["raw"]
         print(f"   {n:02d} {pid} /blog/{slug} | на сайте NEWYEAR20: {'есть' if had else 'нет'}")
@@ -53,6 +59,8 @@ try:
             r = update_published(pid, slug, p["title"], p["content"], p["excerpt"])
             print("   обновлено:", r["id"], r["modified"])
 finally:
+    if skipped:
+        print("НЕ ОБНОВЛЕНЫ, снять NEWYEAR20 вручную:", [(n, pid, slug) for n, pid, slug, _ in skipped])
     if not apply:
         for pf, b in backup.items():
             if b is None:

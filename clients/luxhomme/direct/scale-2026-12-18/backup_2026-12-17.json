@@ -1,0 +1,18 @@
+{
+  "saved": "2026-12-17, before scaling for 18–20.12",
+  "716703308": {"name": "ЕПК | Сайт | Бренд широкие | Luxhommè", "State": "ON",
+    "Search": {"BiddingStrategyType": "AVERAGE_CPA_MULTIPLE_GOALS", "WeeklySpendLimit": 15000, "BudgetType": "WEEKLY_BUDGET"},
+    "Network": "SERVING_OFF",
+    "PriorityGoals": [{"GoalId": 579826240, "Value": 2000, "name": "Покупка (url)"},
+                      {"GoalId": 577003156, "Value": 300, "name": "Добавление в корзину"},
+                      {"GoalId": 577003030, "Value": 2000, "name": "Заказ оплачен"},
+                      {"GoalId": 570909880, "Value": 1500, "name": "Автосбор: заказ оформлен"}],
+    "WeeklyBudgetRollover": 4116.16},
+  "716703431": {"name": "ЕПК | Сайт | Товарная фид | NEWYEAR20 | AirChef Dual Pro", "State": "ON",
+    "Search": {"BiddingStrategyType": "PAY_FOR_CONVERSION", "Cpa": 1800, "GoalId": 703386237, "WeeklySpendLimit": 7000},
+    "Network": "NETWORK_DEFAULT"},
+  "716705252": {"name": "ЕПК | Сайт | Ретаргетинг РСЯ | NEWYEAR20", "State": "SUSPENDED",
+    "Search": "SERVING_OFF",
+    "Network": {"BiddingStrategyType": "PAY_FOR_CONVERSION", "Cpa": 1750, "GoalId": 703386237, "WeeklySpendLimit": 5000}},
+  "717226651": {"name": "Сайт | Поиск | Бренд | Caffio, CremaX, AirChef Dual Pro | ручные ставки", "State": "ON", "Search": "HIGHEST_POSITION", "note": "не меняем"}
+}

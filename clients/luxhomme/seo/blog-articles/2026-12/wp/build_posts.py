@@ -69,9 +69,8 @@ A = {
             slug="vibroplatforma-dlya-pohudeniya",
             anchors=["kak-rabotaet", "issledovaniya", "kak-zanimatsya", "chego-ne-zhdat", "vrach", "modeli", "faq", "istochniki"],
             summary=("Сама по себе виброплатформа вес не снимает. Она добавляет нагрузку к упражнениям, а результат дают регулярные занятия, питание и активность в течение дня",
-                     [("Чтобы начать", "uFit 2D Standard", S2, "modeli"), ("EMS и подогрев", "uFit 2D Pro", PRO, "modeli"),
-                      ("3D, EMS и нагрев", "Виброплатформа 3D", D3, "modeli")]),
-            price_cols=[S2, PRO, D3], cards=("modeli", [S2, PRO, D3])),
+                     [("Чтобы начать дома", "uFit 2D Standard", S2, "modeli")]),  # 17.12: 2D Pro и 3D сняты с сайта
+            price_cols=[S2], cards=("modeli", [S2])),
     4: dict(src="04_kofemashina-dlya-kapsul-nespresso-dolce-gusto-chald.html",
             slug="kofemashina-dlya-kapsul-nespresso-dolce-gusto-chald",
             anchors=["formaty", "odna-ili-neskolko", "kofemashiny", "privychki", "stoimost-chashki", "proverit", "faq"],
@@ -103,8 +102,8 @@ A = {
             anchors=["kak-vybrat", "kofe", "kuhnya", "uborka", "zdorove", "do-10000", "sertifikat", "faq"],
             summary=("Выбирайте технику под её привычки: кофе по утрам, готовка, уборка или домашние тренировки. Не уверены, что угадаете, подарите сертификат",
                      [("Капучино одной кнопкой", "Caffio Professional", CAF, "kofe"), ("Две чаши, 7 и 5 л", "AirChef Dual Pro", DUAL, "kuhnya"),
-                      ("Полы без ведра и тряпки", "Aqvion Pro", AQV, "uborka"), ("3D, EMS и нагрев", "uFit 3D Max", D3, "zdorove")]),
-            price_cols=[CAF, DUAL, AQV, CLN, D3], cards={"kofe": [CAF], "kuhnya": [DUAL], "uborka": [AQV, CLN], "zdorove": [D3]}, theme=NY),
+                      ("Полы без ведра и тряпки", "Aqvion Pro", AQV, "uborka"), ("Тренировки дома", "uFit 2D Standard", S2, "zdorove")]),  # 17.12: 3D снята с сайта
+            price_cols=[CAF, DUAL, AQV, CLN, S2], cards={"kofe": [CAF], "kuhnya": [DUAL], "uborka": [AQV, CLN], "zdorove": [S2]}, theme=NY),
     9: dict(src="09_besprovodnoj-moyushhij-pylesos-plyusy-i-minusy.html",
             slug="besprovodnoj-moyushhij-pylesos-plyusy-i-minusy",
             anchors=["kak-rabotaet", "plyusy", "minusy", "komu", "sravnenie", "faq"],

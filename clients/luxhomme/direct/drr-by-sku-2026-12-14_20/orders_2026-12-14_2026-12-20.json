@@ -1,0 +1,127 @@
+{
+ "period": [
+  "2026-12-14",
+  "2026-12-20"
+ ],
+ "site_orders": 100,
+ "site_rev": 1406076,
+ "small_skipped": 3,
+ "site": {
+  "COFMASHPOMOL": [
+   29,
+   707910
+  ],
+  "VACCLCOMPACT": [
+   10,
+   137775
+  ],
+  "COFMASHROZH": [
+   8,
+   118532
+  ],
+  "COFMASHCAP4V1": [
+   10,
+   75688
+  ],
+  "VACCLWASH": [
+   5,
+   72216
+  ],
+  "AEROGRIL2CHASHI": [
+   5,
+   67809
+  ],
+  "SHVPAR7V1CH": [
+   7,
+   49143
+  ],
+  "AEROGRIL55L2": [
+   10,
+   43163
+  ],
+  "SHVPAR3D": [
+   5,
+   40941
+  ],
+  "VACCLDRY": [
+   3,
+   36528
+  ],
+  "VIPLATB": [
+   5,
+   22446
+  ],
+  "ROBOTOKONKVADR": [
+   2,
+   14769
+  ],
+  "SHVPAREKCHB2": [
+   2,
+   9514
+  ],
+  "gift-certificate-7000": [
+   1,
+   7000
+  ],
+  "Салфетки для робота мойщика окон из микрофибры, набор 5 шт uClean Max": [
+   1,
+   1592
+  ],
+  "Паровая швабра AirSteam Pro - Резервуар бак для паровой швабры - 1 шт": [
+   1,
+   1050
+  ]
+ },
+ "by_campaign": {
+  "Бренд ЕПК": {
+   "COFMASHPOMOL": [
+    4,
+    92878
+   ],
+   "COFMASHCAP4V1": [
+    6,
+    47117
+   ],
+   "COFMASHROZH": [
+    3,
+    43145
+   ],
+   "VACCLCOMPACT": [
+    2,
+    28094
+   ],
+   "SHVPAR7V1CH": [
+    3,
+    25129
+   ],
+   "SHVPAR3D": [
+    3,
+    23877
+   ],
+   "ROBOTOKONKVADR": [
+    1,
+    7889
+   ],
+   "AEROGRIL55L2": [
+    1,
+    4209
+   ],
+   "VIPLATB": [
+    1,
+    3870
+   ]
+  },
+  "Товарная (AirChef Dual Pro)": {
+   "AEROGRIL2CHASHI": [
+    1,
+    14988
+   ]
+  },
+  "Ретаргетинг": {
+   "COFMASHPOMOL": [
+    3,
+    70075
+   ]
+  }
+ }
+}

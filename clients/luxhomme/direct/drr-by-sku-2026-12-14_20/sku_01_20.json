@@ -1,0 +1,154 @@
+{
+ "direct": {
+  "COFMASHROZH": [
+   37658.34,
+   11,
+   159425
+  ],
+  "COFMASHPOMOL": [
+   7746.56,
+   9,
+   209277
+  ],
+  "AEROGRIL2CHASHI": [
+   9067.08,
+   7,
+   87752
+  ],
+  "COFMASHCAP4V1": [
+   7235.19,
+   10,
+   74661
+  ],
+  "VACCLCOMPACT": [
+   4367.3,
+   3,
+   42220
+  ],
+  "SHVPAR7V1CH": [
+   9090.41,
+   7,
+   48890
+  ],
+  "SHVPAREKCHB2": [
+   316.18,
+   2,
+   8544
+  ],
+  "AEROGRIL55L2": [
+   899.21,
+   3,
+   12284
+  ],
+  "SHVPAR3D": [
+   885.56,
+   3,
+   23877
+  ],
+  "ROBOTOKONKVADR": [
+   259.02,
+   1,
+   7889
+  ],
+  "VIPLATB": [
+   190.16,
+   1,
+   3870
+  ]
+ },
+ "direct_noorders": 20417.21,
+ "ozon": {
+  "AEROGRIL55L2": [
+   17113.8,
+   13,
+   144104,
+   77790,
+   341
+  ],
+  "SHVPAR7V1CH": [
+   7331.5,
+   10,
+   114782,
+   33325,
+   138
+  ],
+  "SHVPAREKCHB2": [
+   21003.84,
+   26,
+   234320,
+   95472,
+   308
+  ],
+  "COFMASHCAP4V1": [
+   2855.6,
+   5,
+   77551,
+   12980,
+   146
+  ],
+  "VIPLATB": [
+   2211.44,
+   5,
+   48013,
+   10052,
+   88
+  ],
+  "VACCLWASH": [
+   4676.32,
+   2,
+   32674,
+   21256,
+   57
+  ],
+  "AEROGRIL2CHASHI": [
+   8013.28,
+   2,
+   39502,
+   36424,
+   218
+  ],
+  "COFMASHROZH": [
+   7985.15,
+   0,
+   0,
+   30562,
+   193
+  ],
+  "VACCLDRY": [
+   7634.88,
+   5,
+   78753,
+   34704,
+   90
+  ],
+  "VACCLCOMPACT": [
+   10144.97,
+   4,
+   97814,
+   39162,
+   174
+  ]
+ },
+ "ozon_0106": [
+  68793.93,
+  40,
+  538042,
+  312689,
+  1562
+ ],
+ "keys": [
+  "COFMASHROZH",
+  "SHVPAREKCHB2",
+  "AEROGRIL55L2",
+  "AEROGRIL2CHASHI",
+  "SHVPAR7V1CH",
+  "VACCLCOMPACT",
+  "COFMASHCAP4V1",
+  "COFMASHPOMOL",
+  "VACCLDRY",
+  "VACCLWASH",
+  "VIPLATB",
+  "SHVPAR3D",
+  "ROBOTOKONKVADR"
+ ]
+}

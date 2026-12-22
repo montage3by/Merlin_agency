@@ -52,6 +52,16 @@ C = {
            "Кофемашина CoffeeMaker Classic, аэрогриль AirChef и моющий пылесос Aqvion Pro среди новогодних подарков"),
     "25": ("luxhomme-blog-podarok-na-novosele-cover.jpg",
            "Моющий пылесос Aqvion Pro и кофемашина CoffeeMaker Classic в новой квартире среди коробок для переезда"),
+    "37": ("luxhomme-blog-moyushhij-pylesos-s-parom-cover.jpg",
+           "Компактный моющий пылесос Cleneo Pro чистит диван паром в светлой гостиной"),
+    "38": ("luxhomme-blog-pylesos-s-vlazhnoj-uborkoj-cover.jpg",
+           "Вертикальный пылесос Aerlyn с салфеткой и моющий пылесос Aqvion Pro на плиточном полу кухни"),
+    "39": ("luxhomme-blog-antiprigarnoe-pokrytie-aerogrilya-cover.jpg",
+           "Аэрогриль AirChef Dual Pro с выдвинутой чистой чашей, рядом силиконовые щипцы, кисть и губка"),
+    "40": ("luxhomme-blog-davlenie-v-kofemashine-cover.jpg",
+           "Кофемашина CremaX с кофемолкой наливает эспрессо в две чашки, рядом темпер и рожок с молотым кофе"),
+    "41": ("luxhomme-blog-kak-ubrat-pyatna-posle-prazdnika-cover.jpg",
+           "Моющий пылесос Cleneo Pro у пятна от вина на ковре в гостиной после Нового года"),
 }
 state_f = os.path.join(HERE, "covers.json")
 state = json.load(open(state_f)) if os.path.exists(state_f) else {}

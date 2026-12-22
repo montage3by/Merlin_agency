@@ -313,3 +313,17 @@ Google Drive: папка «Luxhommè: статьи блога (декабрь 20
 - Все 16 внутренних ссылок отдают 200 (22.12). Длинных тире нет.
 - Превью: `previews/preview_37…41_desktop.png` и `_mobile.png` (заглушка вместо обложки). Обложки: `covers/PROMPTS_2026-12-22.md`.
 - 41 по плану на 29.12; если публикуем после 31.12, до публикации убрать блок NEWYEAR20.
+
+### Публикация 22.12 в 15:49 по команде Ираклия
+
+| № | URL | Запись | Обложка |
+|---|---|---|---|
+| 37 | https://luxhomme.store/blog/moyushhij-pylesos-s-parom | 5684258 | 5684263 |
+| 38 | https://luxhomme.store/blog/vertikalnyj-pylesos-s-vlazhnoj-uborkoj | 5684259 | 5684264 |
+| 39 | https://luxhomme.store/blog/antiprigarnoe-pokrytie-aerogrilya | 5684260 | 5684265 |
+| 40 | https://luxhomme.store/blog/davlenie-v-kofemashine | 5684261 | 5684266 |
+| 41 | https://luxhomme.store/blog/kak-ubrat-pyatna-posle-prazdnika | 5684262 | 5684267 |
+
+- Обложки: обрезка 1536×640 под технику, 2400×1000, JPG 204–311 КБ. Размыты искаженные надписи логотипа на Cleneo Pro (37, 41), передней панели Dual Pro (39) и панели CremaX (40).
+- Проверено на витрине: код 200, title, H1, обложка, блок NEWYEAR20. Переобход: `../../reindex-2026-12-22/widget-pereobhod-2026-12-22.md`.
+- 01.01 снять NEWYEAR20 вместе с остальными (`remove_promo.py --apply`, статьи 37–41 в конфиге).

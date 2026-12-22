@@ -296,3 +296,20 @@ Google Drive: папка «Luxhommè: статьи блога (декабрь 20
   - инструкция uFit 5683614: инструкции ко всем моделям оставлены для владельцев, убраны цены и карточки магазина 2D Pro и 3D Max, добавлена пометка, что на сайте продаётся uFit 2D Standard.
   - Бэкапы: `../logs/vibro-rewrite-*.json`, `../logs/ufit-instr-*.json`.
   - Меню витрины тоже ведет на снятые модели: задача разработчику в `../checklist-2026-12-16/tz-razrabotchik-v2.md`.
+
+## 22.12: 5 статей (37–41), черновики
+
+| № | Файл | URL | Черновик WP |
+|---|---|---|---|
+| 37 | `37_moyushhij-pylesos-s-parom.html` | /blog/moyushhij-pylesos-s-parom | 5684258 |
+| 38 | `38_vertikalnyj-pylesos-s-vlazhnoj-uborkoj.html` | /blog/vertikalnyj-pylesos-s-vlazhnoj-uborkoj | 5684259 |
+| 39 | `39_antiprigarnoe-pokrytie-aerogrilya.html` | /blog/antiprigarnoe-pokrytie-aerogrilya | 5684260 |
+| 40 | `40_davlenie-v-kofemashine.html` | /blog/davlenie-v-kofemashine | 5684261 |
+| 41 | `41_kak-ubrat-pyatna-posle-prazdnika.html` | /blog/kak-ubrat-pyatna-posle-prazdnika | 5684262 |
+
+- Темы из плана 100 статей: № 63 (Cleneo Pro, задача Жанны 21.12 усилить КМП), 30 (9 952 / !683), 58 (2 467 / !541), 60, 91. № 65 «Уборка перед Новым годом» не взяли: есть статья «Генеральная уборка квартиры за один день».
+- Факты с карточек сайта 22.12: Cleneo Pro (1 400 Вт, пар 20–26 г/мин, 4 режима, 1,8/1,2 л, 11 насадок), Aerlyn (бак 330 мл, 2 салфетки), Aqvion Pro, AirChef (тефлоновое покрытие) и Dual Pro (ПММ по FAQ карточки), Caffio (ULKA 19–20 бар), CremaX (ULKA 20 бар, 9–12 бар при заваривании, Pre-infusion), SC-100 Max (150 °C, 4,5 бар, 23 насадки).
+- CoffeeMaker Classic в карточки и тексты не брали: по словам Жанны 21.12 его нет в наличии (на сайте 22.12 «в наличии», уточнить). Аэрогрили в статье 39 только SEO, в рекламе их по решению 21.12 нет.
+- Все 16 внутренних ссылок отдают 200 (22.12). Длинных тире нет.
+- Превью: `previews/preview_37…41_desktop.png` и `_mobile.png` (заглушка вместо обложки). Обложки: `covers/PROMPTS_2026-12-22.md`.
+- 41 по плану на 29.12; если публикуем после 31.12, до публикации убрать блок NEWYEAR20.

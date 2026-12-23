@@ -1,0 +1,146 @@
+{
+ "226": {
+  "sku": "COFMASHROZH",
+  "clicks": 210,
+  "carts": 14.4,
+  "orders": 7
+ },
+ "227": {
+  "sku": "COFMASHPOMOL",
+  "clicks": 180,
+  "carts": 12.4,
+  "orders": 6
+ },
+ "228": {
+  "sku": "AEROGRIL2CHASHI",
+  "clicks": 112,
+  "carts": 8.0,
+  "orders": 3
+ },
+ "229": {
+  "sku": "COFMASHCAP4V1",
+  "clicks": 269,
+  "carts": 18.5,
+  "orders": 9
+ },
+ "230": {
+  "sku": "VACCLCOMPACT",
+  "clicks": 132,
+  "carts": 6.6,
+  "orders": 3
+ },
+ "231": {
+  "sku": "SHVPAR7V1CH",
+  "clicks": 145,
+  "carts": 9.9,
+  "orders": 5
+ },
+ "232": {
+  "sku": "SHVPAREKCHB2",
+  "clicks": 29,
+  "carts": 2.0,
+  "orders": 1
+ },
+ "233": {
+  "sku": "AEROGRIL55L2",
+  "clicks": 75,
+  "carts": 5.4,
+  "orders": 2
+ },
+ "234": {
+  "sku": "SHVPAR3D",
+  "clicks": 87,
+  "carts": 6.0,
+  "orders": 3
+ },
+ "235": {
+  "sku": "ROBOTOKONKVADR",
+  "clicks": 40,
+  "carts": 1.9,
+  "orders": 1
+ },
+ "236": {
+  "sku": "VIPLATB",
+  "clicks": 45,
+  "carts": 2.9,
+  "orders": 1
+ },
+ "237": {
+  "sku": "NONE",
+  "clicks": 10,
+  "carts": 0.0,
+  "orders": 0
+ },
+ "239": {
+  "sku": "AEROGRIL2CHASHI",
+  "clicks": 156,
+  "carts": 12.3,
+  "orders": 4
+ },
+ "240": {
+  "sku": "COFMASHROZH",
+  "clicks": 206,
+  "carts": 22.5,
+  "orders": 2
+ },
+ "241": {
+  "sku": "COFMASHCAP4V1",
+  "clicks": 80,
+  "carts": 6.1,
+  "orders": 1
+ },
+ "242": {
+  "sku": "AEROGRIL55L2",
+  "clicks": 1,
+  "carts": 0.0,
+  "orders": 1
+ },
+ "243": {
+  "sku": "SHVPAREKCHB2",
+  "clicks": 1,
+  "carts": 0.0,
+  "orders": 1
+ },
+ "244": {
+  "sku": "NONE",
+  "clicks": 151,
+  "carts": 4.1,
+  "orders": 0
+ },
+ "246": {
+  "sku": "COFMASHROZH",
+  "clicks": 118,
+  "carts": 4.8,
+  "orders": 1
+ },
+ "247": {
+  "sku": "COFMASHPOMOL",
+  "clicks": 355,
+  "carts": 14.2,
+  "orders": 3
+ },
+ "248": {
+  "sku": "SHVPAR7V1CH",
+  "clicks": 294,
+  "carts": 2.0,
+  "orders": 2
+ },
+ "249": {
+  "sku": "NONE",
+  "clicks": 87,
+  "carts": 8.0,
+  "orders": 0
+ },
+ "252": {
+  "sku": "COFMASHROZH",
+  "clicks": 38,
+  "carts": 2.0,
+  "orders": 1
+ },
+ "253": {
+  "sku": "NONE",
+  "clicks": 26,
+  "carts": 2.0,
+  "orders": 0
+ }
+}

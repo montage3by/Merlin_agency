@@ -1,0 +1,9 @@
+{"date":"2026-12-27","note":"Состояние кампаний перед паузой 28.12–03.01. Деньги в микроединицах без НДС.",
+"campaigns":[
+{"Id":716703308,"Name":"ЕПК | Сайт | Бренд широкие | Luxhommè","State":"ON","Search":{"BiddingStrategyType":"AVERAGE_CPA_MULTIPLE_GOALS","WeeklySpendLimit":15000000000},"Network":"SERVING_OFF"},
+{"Id":716703431,"Name":"ЕПК | Сайт | Товарная фид | AirChef Dual Pro, Cleneo Pro","State":"ON","Search":{"BiddingStrategyType":"PAY_FOR_CONVERSION","Cpa":3000000000,"GoalId":703386237,"WeeklySpendLimit":15000000000},"Network":"NETWORK_DEFAULT"},
+{"Id":716705252,"Name":"ЕПК | Сайт | Ретаргетинг РСЯ | NEWYEAR20","State":"ON","Search":"SERVING_OFF","Network":{"BiddingStrategyType":"PAY_FOR_CONVERSION","Cpa":1750000000,"GoalId":703386237,"WeeklySpendLimit":5000000000}},
+{"Id":716887296,"Name":"Сайт | РСЯ | Новый год NEWYEAR20","State":"SUSPENDED"},
+{"Id":717226651,"Name":"Сайт | Поиск | Бренд | Caffio, CremaX, AirChef Dual Pro | ручные ставки","State":"SUSPENDED"},
+{"Id":717323071,"Name":"Сайт | Поиск | Бренд | AirSteam Pro | ручные ставки","State":"ON","StatusClarification":"Нет активных объявлений (объявление на паузе)"}
+]}

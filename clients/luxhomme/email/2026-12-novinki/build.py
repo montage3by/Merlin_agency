@@ -24,19 +24,19 @@ hero = f'''<tr><td class="pad" bgcolor="#6B743F" style="padding:30px 36px 36px;c
 {btn(U("/catalog", "hero"), "Смотреть новинки", "#EFEEEB", "#2A2A2A")}
 </td></tr>'''
 P = [  # key, image, alt, tag, title, text, new price, old price
- ("lunaris", "2026/12/Lunaris-13.png", "Моющий пылесос Lunaris Luxhommè", "Для уборки", "Моющий пылесос Lunaris",
+ ("lunaris", "2026/12/luxhomme-email-novinki-lunaris.jpg", "Моющий пылесос Lunaris Luxhommè", "Для уборки", "Моющий пылесос Lunaris",
   "Пылесосит и моет пол за один проход. Отдельные баки для чистой и грязной воды, самоочистка валика на станции. Белый и серый.", "19 500", "22 500"),
- ("vacflow", "2026/12/VACFLOW-1.6-1.png", "Пылесос VacFlow Luxhommè", "Для уборки", "Пылесос VacFlow",
+ ("vacflow", "2026/12/luxhomme-email-novinki-vacflow.jpg", "Пылесос VacFlow Luxhommè", "Для уборки", "Пылесос VacFlow",
   "Беспроводной, 2,4 кг, легко превращается в ручной. До 60 минут работы, турбо до 32 000 Па. Чёрный и белый.", "15 600", "19 900"),
- ("mixchef-pro", "2026/12/Blender-MixChef-Pro_1.5.png", "Блендер MixChef Pro 8 в 1 Luxhommè", "Для кухни", "Блендер MixChef Pro&nbsp;8&nbsp;в&nbsp;1",
+ ("mixchef-pro", "2026/12/luxhomme-email-novinki-mixchef-pro.jpg", "Блендер MixChef Pro 8 в 1 Luxhommè", "Для кухни", "Блендер MixChef Pro&nbsp;8&nbsp;в&nbsp;1",
   "Блендер и кухонный комбайн: чаша 2 л режет кубиками, шинкует и трёт. 1800 Вт, 15 скоростей и «Турбо».", "9 700", "12 900"),
- ("mixchef", "2026/12/MixChef-13-1.png", "Блендер MixChef 4 в 1 Luxhommè", "Для кухни", "Блендер MixChef 4&nbsp;в&nbsp;1",
+ ("mixchef", "2026/12/luxhomme-email-novinki-mixchef.jpg", "Блендер MixChef 4 в 1 Luxhommè", "Для кухни", "Блендер MixChef 4&nbsp;в&nbsp;1",
   "Суп-пюре прямо в кастрюле, венчик для сливок, насадка для пюре и измельчитель 500 мл. 1800 Вт.", "5 700", "9 900"),
 ]
 def card(k, img, alt, tag, title, text, price, old):
     h = U(LINKS[k], k)
     return (f'<td class="half" width="50%" valign="top" style="padding:7px;"><table role="presentation" width="100%" cellspacing="0" cellpadding="0" border="0" bgcolor="#FFFFFF" style="table-layout:fixed;border-radius:14px;">'
-      f'<tr><td height="286" style="height:286px;line-height:0;"><a href="{h}"><img src="https://luxhomme.store/wp-content/uploads/{img}" width="258" height="286" alt="{alt}" style="display:block;width:100%;height:286px;object-fit:cover;border-radius:14px 14px 0 0;"></a></td></tr>'
+      f'<tr><td style="line-height:0;font-size:0;"><a href="{h}"><img src="https://luxhomme.store/wp-content/uploads/{img}" width="258" alt="{alt}" style="display:block;width:100%;height:auto;border-radius:14px 14px 0 0;"></a></td></tr>'
       f'<tr><td style="padding:18px;"><table role="presentation" width="100%" cellspacing="0" cellpadding="0" border="0" style="table-layout:fixed;">'
       f'<tr><td height="22" valign="top" style="height:22px;font-size:13px;line-height:18px;color:#6B743F;font-weight:bold;">{tag}</td></tr>'
       f'<tr><td height="54" valign="top" style="height:54px;font-size:19px;line-height:25px;font-weight:bold;">{title}</td></tr>'

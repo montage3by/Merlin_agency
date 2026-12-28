@@ -1,0 +1,1008 @@
+{
+ "camp": [
+  {
+   "CampaignId": "716703308",
+   "Impressions": "11470",
+   "Clicks": "1740",
+   "Cost": "41697.79",
+   "Conversions_703386190_LSCCD": "127",
+   "Conversions_703386237_LSCCD": "23"
+  },
+  {
+   "CampaignId": "716703431",
+   "Impressions": "40825",
+   "Clicks": "746",
+   "Cost": "48200.00",
+   "Conversions_703386190_LSCCD": "53",
+   "Conversions_703386237_LSCCD": "5"
+  },
+  {
+   "CampaignId": "716705252",
+   "Impressions": "52095",
+   "Clicks": "945",
+   "Cost": "52142.48",
+   "Conversions_703386190_LSCCD": "33",
+   "Conversions_703386237_LSCCD": "6"
+  },
+  {
+   "CampaignId": "716887296",
+   "Impressions": "13879",
+   "Clicks": "94",
+   "Cost": "1570.74",
+   "Conversions_703386190_LSCCD": "--",
+   "Conversions_703386237_LSCCD": "--"
+  },
+  {
+   "CampaignId": "717226651",
+   "Impressions": "794",
+   "Clicks": "67",
+   "Cost": "2986.01",
+   "Conversions_703386190_LSCCD": "4",
+   "Conversions_703386237_LSCCD": "--"
+  }
+ ],
+ "grp": [
+  {
+   "CampaignId": "716703308",
+   "AdGroupId": "5831919498",
+   "AdGroupName": "Бренд",
+   "Impressions": "8340",
+   "Clicks": "1397",
+   "Cost": "29996.97",
+   "Conversions_703386190_LSCCD": "115",
+   "Conversions_703386237_LSCCD": "19"
+  },
+  {
+   "CampaignId": "716703308",
+   "AdGroupId": "5831919562",
+   "AdGroupName": "Паровые швабры",
+   "Impressions": "389",
+   "Clicks": "39",
+   "Cost": "836.93",
+   "Conversions_703386190_LSCCD": "1",
+   "Conversions_703386237_LSCCD": "1"
+  },
+  {
+   "CampaignId": "716703308",
+   "AdGroupId": "5831919569",
+   "AdGroupName": "Моющие пылесосы",
+   "Impressions": "982",
+   "Clicks": "71",
+   "Cost": "4130.68",
+   "Conversions_703386190_LSCCD": "2",
+   "Conversions_703386237_LSCCD": "--"
+  },
+  {
+   "CampaignId": "716703308",
+   "AdGroupId": "5831919590",
+   "AdGroupName": "Aerlyn",
+   "Impressions": "202",
+   "Clicks": "10",
+   "Cost": "117.67",
+   "Conversions_703386190_LSCCD": "--",
+   "Conversions_703386237_LSCCD": "--"
+  },
+  {
+   "CampaignId": "716703308",
+   "AdGroupId": "5831920582",
+   "AdGroupName": "Кофемашины",
+   "Impressions": "979",
+   "Clicks": "127",
+   "Cost": "3562.99",
+   "Conversions_703386190_LSCCD": "4",
+   "Conversions_703386237_LSCCD": "2"
+  },
+  {
+   "CampaignId": "716703308",
+   "AdGroupId": "5831922563",
+   "AdGroupName": "Аэрогрили",
+   "Impressions": "382",
+   "Clicks": "61",
+   "Cost": "1575.40",
+   "Conversions_703386190_LSCCD": "4",
+   "Conversions_703386237_LSCCD": "1"
+  },
+  {
+   "CampaignId": "716703308",
+   "AdGroupId": "5831923548",
+   "AdGroupName": "Виброплатформы",
+   "Impressions": "145",
+   "Clicks": "20",
+   "Cost": "668.14",
+   "Conversions_703386190_LSCCD": "1",
+   "Conversions_703386237_LSCCD": "--"
+  },
+  {
+   "CampaignId": "716703308",
+   "AdGroupId": "5831923559",
+   "AdGroupName": "Робот-мойщик окон",
+   "Impressions": "51",
+   "Clicks": "15",
+   "Cost": "809.01",
+   "Conversions_703386190_LSCCD": "--",
+   "Conversions_703386237_LSCCD": "--"
+  },
+  {
+   "CampaignId": "717226651",
+   "AdGroupId": "5838334050",
+   "AdGroupName": "Caffio Professional (COFMASHROZH)",
+   "Impressions": "539",
+   "Clicks": "39",
+   "Cost": "1694.82",
+   "Conversions_703386190_LSCCD": "2",
+   "Conversions_703386237_LSCCD": "--"
+  },
+  {
+   "CampaignId": "717226651",
+   "AdGroupId": "5838334051",
+   "AdGroupName": "CremaX (COFMASHPOMOL)",
+   "Impressions": "103",
+   "Clicks": "8",
+   "Cost": "420.91",
+   "Conversions_703386190_LSCCD": "1",
+   "Conversions_703386237_LSCCD": "--"
+  },
+  {
+   "CampaignId": "717226651",
+   "AdGroupId": "5843231620",
+   "AdGroupName": "AirChef Dual Pro (AEROGRIL2CHASHI)",
+   "Impressions": "152",
+   "Clicks": "20",
+   "Cost": "870.29",
+   "Conversions_703386190_LSCCD": "1",
+   "Conversions_703386237_LSCCD": "--"
+  }
+ ],
+ "ads": [
+  {
+   "CampaignId": "716705252",
+   "AdId": "1928018705810119467",
+   "Impressions": "3216",
+   "Clicks": "18",
+   "Cost": "0.00",
+   "Conversions_703386190_LSCCD": "--",
+   "Conversions_703386237_LSCCD": "--"
+  },
+  {
+   "CampaignId": "716705252",
+   "AdId": "1928018705810119468",
+   "Impressions": "1760",
+   "Clicks": "18",
+   "Cost": "1750.00",
+   "Conversions_703386190_LSCCD": "2",
+   "Conversions_703386237_LSCCD": "1"
+  },
+  {
+   "CampaignId": "716705252",
+   "AdId": "1928018705810119469",
+   "Impressions": "3399",
+   "Clicks": "56",
+   "Cost": "7923.88",
+   "Conversions_703386190_LSCCD": "5",
+   "Conversions_703386237_LSCCD": "--"
+  },
+  {
+   "CampaignId": "716705252",
+   "AdId": "1928018745539221672",
+   "Impressions": "3476",
+   "Clicks": "27",
+   "Cost": "12143.04",
+   "Conversions_703386190_LSCCD": "1",
+   "Conversions_703386237_LSCCD": "2"
+  },
+  {
+   "CampaignId": "716705252",
+   "AdId": "1928018745539221673",
+   "Impressions": "2215",
+   "Clicks": "27",
+   "Cost": "993.60",
+   "Conversions_703386190_LSCCD": "2",
+   "Conversions_703386237_LSCCD": "1"
+  },
+  {
+   "CampaignId": "716705252",
+   "AdId": "1928018745539221674",
+   "Impressions": "2403",
+   "Clicks": "37",
+   "Cost": "3381.92",
+   "Conversions_703386190_LSCCD": "3",
+   "Conversions_703386237_LSCCD": "1"
+  },
+  {
+   "CampaignId": "716705252",
+   "AdId": "1928018754128355801",
+   "Impressions": "5531",
+   "Clicks": "130",
+   "Cost": "0.00",
+   "Conversions_703386190_LSCCD": "--",
+   "Conversions_703386237_LSCCD": "--"
+  },
+  {
+   "CampaignId": "716705252",
+   "AdId": "1928018754128355802",
+   "Impressions": "11065",
+   "Clicks": "269",
+   "Cost": "6296.56",
+   "Conversions_703386190_LSCCD": "8",
+   "Conversions_703386237_LSCCD": "--"
+  },
+  {
+   "CampaignId": "716705252",
+   "AdId": "1928018754128355803",
+   "Impressions": "12477",
+   "Clicks": "234",
+   "Cost": "0.00",
+   "Conversions_703386190_LSCCD": "1",
+   "Conversions_703386237_LSCCD": "--"
+  },
+  {
+   "CampaignId": "716705252",
+   "AdId": "1928556229557611990",
+   "Impressions": "2260",
+   "Clicks": "34",
+   "Cost": "3510.56",
+   "Conversions_703386190_LSCCD": "2",
+   "Conversions_703386237_LSCCD": "--"
+  },
+  {
+   "CampaignId": "716705252",
+   "AdId": "1928556229557611991",
+   "Impressions": "1471",
+   "Clicks": "26",
+   "Cost": "0.00",
+   "Conversions_703386190_LSCCD": "2",
+   "Conversions_703386237_LSCCD": "--"
+  },
+  {
+   "CampaignId": "716705252",
+   "AdId": "1928556229557611992",
+   "Impressions": "2822",
+   "Clicks": "69",
+   "Cost": "16142.92",
+   "Conversions_703386190_LSCCD": "7",
+   "Conversions_703386237_LSCCD": "1"
+  }
+ ],
+ "feed": [
+  [
+   "/products/airgrill-dual-pro",
+   82.0,
+   18.0
+  ],
+  [
+   "/products/caffio-professional",
+   77.0,
+   22.0
+  ],
+  [
+   "/products/cremax",
+   44.0,
+   4.0
+  ],
+  [
+   "/products/coffee",
+   28.0,
+   6.0
+  ],
+  [
+   "/products/kompaktnyj-moyushhij-pylesos-cleneo-pro",
+   15.0,
+   3.0
+  ],
+  [
+   "/products/vertikalnyj-suhoj-pylesos-aerlyn",
+   4.0,
+   0.0
+  ],
+  [
+   "/products/ufit-2d",
+   3.0,
+   0.0
+  ],
+  [
+   "/catalog",
+   2.0,
+   0.0
+  ]
+ ],
+ "orders": [
+  {
+   "camp": "716703308",
+   "total": 11200.0,
+   "items": [
+    [
+     "VACCLWASH",
+     18200.0
+    ]
+   ]
+  },
+  {
+   "camp": "716703431",
+   "total": 13711.0,
+   "items": [
+    [
+     "AEROGRIL2CHASHI",
+     13711.0
+    ]
+   ]
+  },
+  {
+   "camp": "716703431",
+   "total": 12132.0,
+   "items": [
+    [
+     "AEROGRIL2CHASHI",
+     12132.0
+    ]
+   ]
+  },
+  {
+   "camp": "716703431",
+   "total": 12922.0,
+   "items": [
+    [
+     "AEROGRIL2CHASHI",
+     12922.0
+    ]
+   ]
+  },
+  {
+   "camp": "716703308",
+   "total": 21421.0,
+   "items": [
+    [
+     "COFMASHPOMOL",
+     21421.0
+    ]
+   ]
+  },
+  {
+   "camp": "716703308",
+   "total": 23210.0,
+   "items": [
+    [
+     "COFMASHPOMOL",
+     23210.0
+    ]
+   ]
+  },
+  {
+   "camp": "716703308",
+   "total": 9624.0,
+   "items": [
+    [
+     "COFMASHCAP4V1",
+     9624.0
+    ]
+   ]
+  },
+  {
+   "camp": "716703308",
+   "total": 20977.0,
+   "items": [
+    [
+     "ROBOTOKONKVADR",
+     7184.0
+    ],
+    [
+     "VACCLWASH",
+     13793.0
+    ]
+   ]
+  },
+  {
+   "camp": "716703308",
+   "total": 13459.0,
+   "items": [
+    [
+     "VACCLCOMPACT",
+     13459.0
+    ]
+   ]
+  },
+  {
+   "camp": "716703308",
+   "total": 13459.0,
+   "items": [
+    [
+     "VACCLCOMPACT",
+     13459.0
+    ]
+   ]
+  },
+  {
+   "camp": "716703308",
+   "total": 14256.0,
+   "items": [
+    [
+     "VACCLDRY",
+     14256.0
+    ]
+   ]
+  },
+  {
+   "camp": "716703308",
+   "total": 8119.0,
+   "items": [
+    [
+     "COFMASHCAP4V1",
+     8119.0
+    ]
+   ]
+  },
+  {
+   "camp": "716703308",
+   "total": 4418.0,
+   "items": [
+    [
+     "SHVPAREKCHB2",
+     4418.0
+    ]
+   ]
+  },
+  {
+   "camp": "716703308",
+   "total": 13019.0,
+   "items": [
+    [
+     "VACCLCOMPACT",
+     13019.0
+    ]
+   ]
+  },
+  {
+   "camp": "716703308",
+   "total": 7369.0,
+   "items": [
+    [
+     "SHVPAR3D",
+     7369.0
+    ]
+   ]
+  },
+  {
+   "camp": "716703308",
+   "total": 8306.0,
+   "items": [
+    [
+     "COFMASHCAP4V1",
+     8306.0
+    ]
+   ]
+  },
+  {
+   "camp": "716703308",
+   "total": 7008.0,
+   "items": [
+    [
+     "SHVPAR7V1CH",
+     7008.0
+    ]
+   ]
+  },
+  {
+   "camp": "716703308",
+   "total": 14297.0,
+   "items": [
+    [
+     "VACCLCOMPACT",
+     14297.0
+    ]
+   ]
+  },
+  {
+   "camp": "716703308",
+   "total": 14676.0,
+   "items": [
+    [
+     "COFMASHROZH",
+     14676.0
+    ]
+   ]
+  },
+  {
+   "camp": "716703308",
+   "total": 7425.0,
+   "items": [
+    [
+     "COFMASHCAP4V1",
+     7425.0
+    ]
+   ]
+  },
+  {
+   "camp": "716703308",
+   "total": 4209.0,
+   "items": [
+    [
+     "AEROGRIL55L2",
+     4209.0
+    ]
+   ]
+  },
+  {
+   "camp": "716703308",
+   "total": 23100.0,
+   "items": [
+    [
+     "COFMASHPOMOL",
+     23100.0
+    ]
+   ]
+  },
+  {
+   "camp": "716703308",
+   "total": 13797.0,
+   "items": [
+    [
+     "VACCLCOMPACT",
+     13797.0
+    ]
+   ]
+  },
+  {
+   "camp": "716703308",
+   "total": 12614.0,
+   "items": [
+    [
+     "SHVPAR7V1CH",
+     12614.0
+    ]
+   ]
+  },
+  {
+   "camp": "716703308",
+   "total": 8756.0,
+   "items": [
+    [
+     "SHVPAR3D",
+     8756.0
+    ]
+   ]
+  },
+  {
+   "camp": "716703308",
+   "total": 27398.0,
+   "items": [
+    [
+     "COFMASHPOMOL",
+     21892.0
+    ],
+    [
+     "SHVPAR7V1CH",
+     5507.0
+    ]
+   ]
+  },
+  {
+   "camp": "716703308",
+   "total": 7889.0,
+   "items": [
+    [
+     "ROBOTOKONKVADR",
+     7889.0
+    ]
+   ]
+  },
+  {
+   "camp": "716703431",
+   "total": 14988.0,
+   "items": [
+    [
+     "AEROGRIL2CHASHI",
+     14988.0
+    ]
+   ]
+  },
+  {
+   "camp": "716703308",
+   "total": 7752.0,
+   "items": [
+    [
+     "SHVPAR3D",
+     7752.0
+    ]
+   ]
+  },
+  {
+   "camp": "716703308",
+   "total": 13858.0,
+   "items": [
+    [
+     "COFMASHROZH",
+     13858.0
+    ]
+   ]
+  },
+  {
+   "camp": "716703308",
+   "total": 3870.0,
+   "items": [
+    [
+     "VIPLATB",
+     3870.0
+    ]
+   ]
+  },
+  {
+   "camp": "716703308",
+   "total": 24575.0,
+   "items": [
+    [
+     "COFMASHPOMOL",
+     24575.0
+    ]
+   ]
+  },
+  {
+   "camp": "716703308",
+   "total": 8410.0,
+   "items": [
+    [
+     "COFMASHCAP4V1",
+     8410.0
+    ]
+   ]
+  },
+  {
+   "camp": "716703308",
+   "total": 8710.0,
+   "items": [
+    [
+     "COFMASHCAP4V1",
+     8710.0
+    ]
+   ]
+  },
+  {
+   "camp": "716705252",
+   "total": 23100.0,
+   "items": [
+    [
+     "COFMASHPOMOL",
+     23100.0
+    ]
+   ]
+  },
+  {
+   "camp": "716703308",
+   "total": 14611.0,
+   "items": [
+    [
+     "COFMASHROZH",
+     14611.0
+    ]
+   ]
+  },
+  {
+   "camp": "716703308",
+   "total": 6533.0,
+   "items": [
+    [
+     "COFMASHCAP4V1",
+     6533.0
+    ]
+   ]
+  },
+  {
+   "camp": "716705252",
+   "total": 25075.0,
+   "items": [
+    [
+     "COFMASHPOMOL",
+     25075.0
+    ]
+   ]
+  },
+  {
+   "camp": "716705252",
+   "total": 21900.0,
+   "items": [
+    [
+     "COFMASHPOMOL",
+     21900.0
+    ]
+   ]
+  },
+  {
+   "camp": "716703308",
+   "total": 23312.0,
+   "items": [
+    [
+     "COFMASHPOMOL",
+     23312.0
+    ]
+   ]
+  },
+  {
+   "camp": "716703308",
+   "total": 7733.0,
+   "items": [
+    [
+     "COFMASHCAP4V1",
+     7733.0
+    ]
+   ]
+  },
+  {
+   "camp": "716703308",
+   "total": 12398.0,
+   "items": [
+    [
+     "COFMASHROZH",
+     12398.0
+    ]
+   ]
+  },
+  {
+   "camp": "716703308",
+   "total": 6444.0,
+   "items": [
+    [
+     "COFMASHCAP4V1",
+     6444.0
+    ]
+   ]
+  },
+  {
+   "camp": "716703431",
+   "total": 3910.0,
+   "items": [
+    [
+     "AEROGRIL55L2",
+     3910.0
+    ]
+   ]
+  },
+  {
+   "camp": "716703308",
+   "total": 21812.0,
+   "items": [
+    [
+     "COFMASHPOMOL",
+     21812.0
+    ]
+   ]
+  },
+  {
+   "camp": "716703308",
+   "total": 6300.0,
+   "items": [
+    [
+     "SHVPAR7V1CH",
+     6300.0
+    ]
+   ]
+  },
+  {
+   "camp": "716703431",
+   "total": 12936.0,
+   "items": [
+    [
+     "AEROGRIL2CHASHI",
+     12936.0
+    ]
+   ]
+  },
+  {
+   "camp": "717226651",
+   "total": 14877.0,
+   "items": [
+    [
+     "COFMASHROZH",
+     14877.0
+    ]
+   ]
+  },
+  {
+   "camp": "716703431",
+   "total": 14877.0,
+   "items": [
+    [
+     "COFMASHROZH",
+     14877.0
+    ]
+   ]
+  },
+  {
+   "camp": "716703308",
+   "total": 4712.0,
+   "items": [
+    [
+     "SHVPAREKCHB2",
+     4712.0
+    ]
+   ]
+  },
+  {
+   "camp": "716703308",
+   "total": 4165.0,
+   "items": [
+    [
+     "AEROGRIL55L2",
+     4165.0
+    ]
+   ]
+  },
+  {
+   "camp": "716703308",
+   "total": 14126.0,
+   "items": [
+    [
+     "VACCLCOMPACT",
+     14126.0
+    ]
+   ]
+  },
+  {
+   "camp": "716703431",
+   "total": 12042.0,
+   "items": [
+    [
+     "AEROGRIL2CHASHI",
+     12042.0
+    ]
+   ]
+  },
+  {
+   "camp": "716703308",
+   "total": 18041.0,
+   "items": [
+    [
+     "COFMASHROZH",
+     18041.0
+    ]
+   ]
+  },
+  {
+   "camp": "716703308",
+   "total": 6874.0,
+   "items": [
+    [
+     "COFMASHCAP4V1",
+     6874.0
+    ]
+   ]
+  },
+  {
+   "camp": "716703308",
+   "total": 5469.0,
+   "items": [
+    [
+     "SHVPAR7V1CH",
+     5469.0
+    ]
+   ]
+  },
+  {
+   "camp": "716703308",
+   "total": 10514.0,
+   "items": [
+    [
+     "AEROGRIL2CHASHI",
+     10514.0
+    ]
+   ]
+  },
+  {
+   "camp": "716703308",
+   "total": 10514.0,
+   "items": [
+    [
+     "AEROGRIL2CHASHI",
+     10514.0
+    ]
+   ]
+  },
+  {
+   "camp": "716703431",
+   "total": 7233.0,
+   "items": [
+    [
+     "COFMASHCAP4V1",
+     7233.0
+    ]
+   ]
+  },
+  {
+   "camp": "716703431",
+   "total": 3832.0,
+   "items": [
+    [
+     "SHVPAREKCHB2",
+     3832.0
+    ]
+   ]
+  },
+  {
+   "camp": "716703431",
+   "total": 14611.0,
+   "items": [
+    [
+     "COFMASHROZH",
+     14611.0
+    ]
+   ]
+  },
+  {
+   "camp": "716703308",
+   "total": 24512.0,
+   "items": [
+    [
+     "COFMASHPOMOL",
+     24512.0
+    ]
+   ]
+  },
+  {
+   "camp": "716703308",
+   "total": 14611.0,
+   "items": [
+    [
+     "COFMASHROZH",
+     14611.0
+    ]
+   ]
+  },
+  {
+   "camp": "716705252",
+   "total": 5917.0,
+   "items": [
+    [
+     "SHVPAR7V1CH",
+     5917.0
+    ]
+   ]
+  },
+  {
+   "camp": "716703431",
+   "total": 13199.0,
+   "items": [
+    [
+     "AEROGRIL2CHASHI",
+     13199.0
+    ]
+   ]
+  },
+  {
+   "camp": "716705252",
+   "total": 13433.0,
+   "items": [
+    [
+     "COFMASHROZH",
+     13433.0
+    ]
+   ]
+  },
+  {
+   "camp": "716705252",
+   "total": 6075.0,
+   "items": [
+    [
+     "SHVPAR7V1CH",
+     6075.0
+    ]
+   ]
+  },
+  {
+   "camp": "716703308",
+   "total": 6993.0,
+   "items": [
+    [
+     "COFMASHCAP4V1",
+     6993.0
+    ]
+   ]
+  },
+  {
+   "camp": "716703308",
+   "total": 13559.0,
+   "items": [
+    [
+     "AEROGRIL2CHASHI",
+     13559.0
+    ]
+   ]
+  }
+ ]
+}

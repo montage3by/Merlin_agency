@@ -1,0 +1,252 @@
+{
+ "716703308": {
+  "imp": 11470,
+  "rows": [
+   {
+    "sku": "COFMASHPOMOL",
+    "cost": 11164.51,
+    "clicks": 264,
+    "carts": 20,
+    "orders": 8,
+    "rev": 189340.0,
+    "label": "COFMASHPOMOL"
+   },
+   {
+    "sku": "COFMASHROZH",
+    "cost": 5200.45,
+    "clicks": 198,
+    "carts": 15,
+    "orders": 6,
+    "rev": 88195.0,
+    "label": "COFMASHROZH"
+   },
+   {
+    "sku": "COFMASHCAP4V1",
+    "cost": 5022.14,
+    "clicks": 363,
+    "carts": 27,
+    "orders": 11,
+    "rev": 85171.0,
+    "label": "COFMASHCAP4V1"
+   },
+   {
+    "sku": "VACCLCOMPACT",
+    "cost": 7005.54,
+    "clicks": 221,
+    "carts": 16,
+    "orders": 6,
+    "rev": 82157.0,
+    "label": "VACCLCOMPACT"
+   },
+   {
+    "sku": "AEROGRIL2CHASHI",
+    "cost": 2968.0,
+    "clicks": 120,
+    "carts": 9,
+    "orders": 3,
+    "rev": 34587.0,
+    "label": "AEROGRIL2CHASHI"
+   },
+   {
+    "sku": "VACCLWASH",
+    "cost": 2743.74,
+    "clicks": 74,
+    "carts": 5,
+    "orders": 2,
+    "rev": 32177.0,
+    "label": "VACCLWASH"
+   },
+   {
+    "sku": "SHVPAR7V1CH",
+    "cost": 1950.58,
+    "clicks": 129,
+    "carts": 10,
+    "orders": 4,
+    "rev": 31391.0,
+    "label": "SHVPAR7V1CH"
+   },
+   {
+    "sku": "SHVPAR3D",
+    "cost": 1483.67,
+    "clicks": 97,
+    "carts": 7,
+    "orders": 3,
+    "rev": 23877.0,
+    "label": "SHVPAR3D"
+   },
+   {
+    "sku": "VACCLDRY",
+    "cost": 818.24,
+    "clicks": 38,
+    "carts": 2,
+    "orders": 1,
+    "rev": 14256.0,
+    "label": "VACCLDRY"
+   },
+   {
+    "sku": "SHVPAREKCHB2",
+    "cost": 567.32,
+    "clicks": 65,
+    "carts": 5,
+    "orders": 2,
+    "rev": 9130.0,
+    "label": "SHVPAREKCHB2"
+   },
+   {
+    "sku": "AEROGRIL55L2",
+    "cost": 718.59,
+    "clicks": 80,
+    "carts": 6,
+    "orders": 2,
+    "rev": 8374.0,
+    "label": "AEROGRIL55L2"
+   },
+   {
+    "sku": "ROBOTOKONKVADR",
+    "cost": 1196.69,
+    "clicks": 43,
+    "carts": 2,
+    "orders": 1,
+    "rev": 7889.0,
+    "label": "ROBOTOKONKVADR"
+   },
+   {
+    "sku": "VIPLATB",
+    "cost": 858.32,
+    "clicks": 48,
+    "carts": 3,
+    "orders": 1,
+    "rev": 3870.0,
+    "label": "VIPLATB"
+   }
+  ]
+ },
+ "716703431": {
+  "imp": 40825,
+  "rows": [
+   {
+    "sku": "AEROGRIL2CHASHI",
+    "cost": 15754.41,
+    "clicks": 243,
+    "carts": 18,
+    "orders": 7,
+    "rev": 91930.0,
+    "label": "AEROGRIL2CHASHI"
+   },
+   {
+    "sku": "COFMASHROZH",
+    "cost": 14636.24,
+    "clicks": 226,
+    "carts": 22,
+    "orders": 2,
+    "rev": 29488.0,
+    "label": "COFMASHROZH"
+   },
+   {
+    "sku": "COFMASHCAP4V1",
+    "cost": 5312.6,
+    "clicks": 82,
+    "carts": 6,
+    "orders": 1,
+    "rev": 7233.0,
+    "label": "COFMASHCAP4V1"
+   },
+   {
+    "sku": "AEROGRIL55L2",
+    "cost": 10.84,
+    "clicks": 1,
+    "carts": 0,
+    "orders": 1,
+    "rev": 3910.0,
+    "label": "AEROGRIL55L2"
+   },
+   {
+    "sku": "SHVPAREKCHB2",
+    "cost": 10.62,
+    "clicks": 1,
+    "carts": 0,
+    "orders": 1,
+    "rev": 3832.0,
+    "label": "SHVPAREKCHB2"
+   },
+   {
+    "sku": "NONE",
+    "cost": 12475.29,
+    "clicks": 193,
+    "carts": 7,
+    "orders": 0,
+    "rev": 0,
+    "label": "Без заказов: CremaX, Cleneo Pro, Aerlyn, виброплатформы"
+   }
+  ]
+ },
+ "716705252": {
+  "imp": 52095,
+  "rows": [
+   {
+    "sku": "COFMASHPOMOL",
+    "cost": 36965.28,
+    "clicks": 400,
+    "carts": 17,
+    "orders": 3,
+    "rev": 70075.0,
+    "label": "COFMASHPOMOL"
+   },
+   {
+    "sku": "COFMASHROZH",
+    "cost": 7086.05,
+    "clicks": 133,
+    "carts": 5,
+    "orders": 1,
+    "rev": 13433.0,
+    "label": "COFMASHROZH"
+   },
+   {
+    "sku": "SHVPAR7V1CH",
+    "cost": 1965.63,
+    "clicks": 304,
+    "carts": 2,
+    "orders": 2,
+    "rev": 11992.0,
+    "label": "SHVPAR7V1CH"
+   },
+   {
+    "sku": "NONE",
+    "cost": 6125.52,
+    "clicks": 108,
+    "carts": 9,
+    "orders": 0,
+    "rev": 0,
+    "label": "Без заказов: AirChef Dual Pro, Aerlyn"
+   }
+  ]
+ },
+ "717226651": {
+  "imp": 794,
+  "rows": [
+   {
+    "sku": "COFMASHROZH",
+    "cost": 1694.81,
+    "clicks": 39,
+    "carts": 2,
+    "orders": 1,
+    "rev": 14877.0,
+    "label": "COFMASHROZH"
+   },
+   {
+    "sku": "NONE",
+    "cost": 1291.2,
+    "clicks": 28,
+    "carts": 2,
+    "orders": 0,
+    "rev": 0,
+    "label": "Без заказов: CremaX, AirChef Dual Pro"
+   }
+  ]
+ },
+ "716887296": {
+  "cost": 1570.74,
+  "imp": 13879,
+  "clicks": 94
+ }
+}

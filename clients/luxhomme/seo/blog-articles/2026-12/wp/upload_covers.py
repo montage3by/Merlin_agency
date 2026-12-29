@@ -8,6 +8,16 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 COV = os.path.join(os.path.dirname(HERE), "covers")
 API = "https://luxhomme.store/wp-json/wp/v2/media"
 C = {
+    "42": ("luxhomme-blog-kak-vybrat-pogruzhnoj-blender-cover.jpg",
+           "Погружной блендер Luxhommè MixChef 4 в 1 со смузи, измельчителем и венчиком на кухне"),
+    "43": ("luxhomme-blog-blender-ili-kuhonnyj-kombajn-cover.jpg",
+           "Блендер Luxhommè MixChef Pro 8 в 1 с чашей-комбайном и нашинкованными капустой и морковью"),
+    "44": ("luxhomme-blog-legkij-besprovodnoj-pylesos-cover.jpg",
+           "Беспроводной пылесос Luxhommè VacFlow с подсветкой щётки в прихожей"),
+    "45": ("luxhomme-blog-moyushhij-pylesos-dlya-doma-s-detmi-cover.jpg",
+           "Моющий пылесос Luxhommè Lunaris в гостиной, где спит собака"),
+    "46": ("luxhomme-blog-uborka-posle-prazdnikov-cover.jpg",
+           "Беспроводной пылесос Luxhommè VacFlow собирает хвою и конфетти после праздника"),
     "01": ("luxhomme-blog-besprovodnoj-pylesos-batareya-cover.jpg",
            "Беспроводной пылесос Aerlyn на настенной зарядной станции и моющий пылесос Aqvion Pro на базе"),
     "02": ("luxhomme-blog-parovaya-shvabra-polza-i-vred-cover.jpg",

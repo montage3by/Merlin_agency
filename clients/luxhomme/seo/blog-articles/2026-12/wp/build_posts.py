@@ -335,10 +335,10 @@ A = {
              price_cols=[VAC, LUN, SC], cards={"kuhnya": [SC], "poly": [VAC, LUN]}),
     # 29.12: поздравление с Новым годом (бренд), без NEWYEAR20, новогодняя тема
     47: dict(src="47_s-novym-godom-2027.html", slug="s-novym-godom-2027", promo=False, theme=NY,
-             anchors=["spasibo", "novinki", "chitat", "prazdniki", "pozhelaniya"],
-             summary=("Спасибо, что выбирали Luxhommè в 2026 году. За год в каталоге появились 11 новых моделей, а до 5 января действует скидка 20% на заказ от 2 товаров",
-                      [("Новинка декабря", "Lunaris", LUN, "novinki"), ("Новинка декабря", "MixChef Pro 8 в 1", MIXP, "novinki"), ("Новинка октября", "CremaX", "cremax", "novinki")]),
-             price_cols=[LUN, MIXP, "cremax"], cards={"novinki": [LUN, MIXP]}),
+           anchors=["kazan", "god", "kak-delaem", "spasibo", "pozhelaniya"],
+           summary=("Это письмо от нашей команды из Казани: каким был 2026 год, как мы делаем технику, за что благодарим вас и чего желаем в новом году",
+                    [("Новинка декабря", "Lunaris", LUN, "god"), ("Осень 2026", "CremaX", "cremax", "god"), ("Лето 2026", "AirChef Dual Pro", "airgrill-dual-pro", "god")]),
+           price_cols=[LUN, "cremax", "airgrill-dual-pro"], cards={}),
 }
 
 LINK = f"color:{INK};"

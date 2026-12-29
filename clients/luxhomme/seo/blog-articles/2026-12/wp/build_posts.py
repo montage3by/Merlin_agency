@@ -23,6 +23,8 @@ COF, CAF = "coffee", "caffio-professional"
 AIR, DUAL = "airgrill", "airgrill-dual-pro"
 CLN = "kompaktnyj-moyushhij-pylesos-cleneo-pro"
 WIN, AST = "window", "steamly-pro"
+LUN, VAC = "pylesos-vertikalnyj-besprovodnoj-moyushhij-s-samoochistkoj-wh-lunaris", "vertikalnyj-besprovodnoj-suhoj-pylesos-vacflow-black"
+MIXP, MIX = "blender-pogruzhnoj-s-chashej-i-nasadkami-8v1-mixchef-pro", "blender-pogruzhnoj-s-chashej-i-nasadkami-4v1-mixchef"
 
 # Тексты карточек сверены с описаниями товаров на сайте 07.12 и с текстами статей.
 P.update({
@@ -50,6 +52,23 @@ P.update({
            "Две независимые чаши на 7 и 5 литров: горячее и гарнир одновременно. 18 программ, "
            "синхронизация чаш, напоминание перевернуть, мощность 3 200 Вт.",  # 09.12: 30–220 °C на карточке, 60–200 °C в руководстве, диапазон не пишем
            "готовит на всю семью", P[DUAL][3]),
+    # 29.12: новинки, тексты по карточкам 28.12
+    LUN: ("Моющий пылесос Lunaris",
+          "Пылесосит и моет пол за один проход, до 16 000 Па. Раздельные баки на 400 и 500 мл, 23–60 минут работы, "
+          "дисплей с подсказками, самоочистка валика на станции. Белый и серый.",
+          "дома дети или питомцы", "2026/12/Lunaris-13.png"),
+    VAC: ("Пылесос VacFlow",
+          "Беспроводной, 2,4 кг, легко становится ручным. До 60 минут в экономичном режиме, турбо до 32 000 Па, "
+          "LED-подсветка щётки, моющийся HEPA-фильтр и запасной в комплекте. Чёрный и белый.",
+          "убирает каждый день по чуть-чуть", "2026/12/VACFLOW-1.6-1.png"),
+    MIXP: ("Блендер MixChef Pro 8 в 1",
+           "Блендер и кухонный комбайн: чаша 2 л режет кубиками, шинкует и трёт. 1800 Вт, 15 скоростей и «Турбо», "
+           "измельчитель 500 мл, стакан 800 мл.",
+           "готовит на всю семью", "2026/12/Blender-MixChef-Pro_1.5.png"),
+    MIX: ("Блендер MixChef 4 в 1",
+          "Погружная ножка из нержавеющей стали, венчик, насадка для пюре, измельчитель 500 мл и стакан 800 мл. "
+          "1800 Вт, 15 скоростей и «Турбо».",
+          "варит супы-пюре и смузи", "2026/12/MixChef-13-1.png"),
 })
 
 A = {
@@ -288,6 +307,32 @@ A = {
              summary=("Не трите пятно и начинайте с холодной воды: так уходит вино. Воск сначала замораживают, жир размягчают тёплой водой или паром",
                       [("Холодная вода и пар", "Cleneo Pro", CLN, "vino"), ("Пар 150 °C для плиты", "SC-100 Max", SC, "zhir"), ("Моет и собирает пролитое", "Aqvion Pro", AQV, "pol")]),
              price_cols=[CLN, SC, AQV], cards={"vino": [CLN], "zhir": [SC], "pol": [AQV]}, theme=NY),
+    # 29.12: январские статьи без NEWYEAR20 (promo=False), новинки и сезон
+    42: dict(src="42_kak-vybrat-pogruzhnoj-blender.html", slug="kak-vybrat-pogruzhnoj-blender", promo=False,
+             anchors=["moshchnost", "skorosti", "nasadki", "4v1-ili-8v1", "uhod", "sravnenie", "faq"],
+             summary=("Смотрите на плавную регулировку скорости, металлическую ножку и набор насадок. Если часто режете салаты, берите модель с чашей-комбайном",
+                      [("Ножка, венчик, пюре, измельчитель", "MixChef 4 в 1", MIX, "nasadki"), ("Плюс чаша-комбайн 2 л", "MixChef Pro 8 в 1", MIXP, "4v1-ili-8v1")]),
+             price_cols=[MIX, MIXP], cards={"sravnenie": [MIX, MIXP]}),
+    43: dict(src="43_blender-ili-kuhonnyj-kombajn.html", slug="blender-ili-kuhonnyj-kombajn", promo=False,
+             anchors=["raznica", "blender", "kombajn", "2-v-1", "kak-vybrat", "mixchef-pro", "faq"],
+             summary=("Блендер для супов-пюре, смузи и соусов, комбайн для нарезки и тёрки. Погружной блендер с чашей-комбайном закрывает обе задачи и не занимает стол",
+                      [("Блендер для супов и смузи", "MixChef 4 в 1", MIX, "blender"), ("Блендер и комбайн в одном", "MixChef Pro 8 в 1", MIXP, "2-v-1")]),
+             price_cols=[MIX, MIXP], cards={"blender": [MIX], "mixchef-pro": [MIXP]}),
+    44: dict(src="44_legkij-besprovodnoj-pylesos.html", slug="legkij-besprovodnoj-pylesos", promo=False,
+             anchors=["ves", "vremya", "moshchnost", "nasadki", "filtr", "sravnenie", "faq"],
+             summary=("Для ежедневной уборки берите пылесос около 2,5 кг, который становится ручным. Смотрите на площадь на одном заряде, турбо для ковров и моющийся фильтр",
+                      [("2,4 кг, подсветка, HEPA", "VacFlow", VAC, "ves"), ("35 000 Па, авторежим", "Aerlyn", AER, "sravnenie")]),
+             price_cols=[VAC, AER], cards={"sravnenie": [VAC, AER]}),
+    45: dict(src="45_moyushhij-pylesos-dlya-doma-s-detmi-i-pitomcami.html", slug="moyushhij-pylesos-dlya-doma-s-detmi-i-pitomcami", promo=False,
+             anchors=["zachem", "sherst", "kroshki", "kovry", "gigiena", "kakoj", "faq"],
+             summary=("Нужен пылесос, который собирает мусор и моет за один проход, с раздельными баками и самоочисткой валика: так шерсть и грязная вода не копятся",
+                      [("Самоочистка на станции", "Lunaris", LUN, "zachem"), ("Самоочистка и сушка", "Aqvion Pro", AQV, "kakoj")]),
+             price_cols=[LUN, AQV], cards={"kakoj": [LUN, AQV]}),
+    46: dict(src="46_uborka-posle-novogodnih-prazdnikov.html", slug="uborka-posle-novogodnih-prazdnikov", promo=False,
+             anchors=["plan", "s-chego", "kuhnya", "poly", "tekstil", "posle", "faq"],
+             summary=("Идите сверху вниз и от сухой уборки к влажной: сначала мусор и украшения, потом кухня, сухой пылесос для хвои и блёсток и в конце мытьё полов",
+                      [("Хвоя и блёстки", "VacFlow", VAC, "poly"), ("Мыть без ведра", "Lunaris", LUN, "poly"), ("Пар для плиты", "SC-100 Max", SC, "kuhnya")]),
+             price_cols=[VAC, LUN, SC], cards={"kuhnya": [SC], "poly": [VAC, LUN]}),
 }
 
 LINK = f"color:{INK};"
@@ -323,6 +368,7 @@ def parse(src):
 
 def build(n, cat, promo=True):
     c = A[n]
+    promo = promo and c.get("promo", True)
     title, serv, els = parse(c["src"])
     excerpt = serv["Отрывок (description)"]
     assert serv["URL"] == f"/blog/{c['slug']}", serv["URL"]
@@ -410,7 +456,7 @@ def build(n, cat, promo=True):
                 d.table(head, body, min_width=520 if len(head) > 2 else 0)
         i += 1
     close_section()
-    assert promo_html is not None, "нет строки с промокодом"
+    assert promo_html is not None or not promo, "нет строки с промокодом"
 
     content = nbsp(d.html())
     check(title, excerpt, content)

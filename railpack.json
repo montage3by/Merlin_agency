@@ -1,6 +1,13 @@
 {
   "$schema": "https://schema.railpack.com",
   "deploy": {
-    "aptPackages": ["libnss3", "libnspr4", "libexpat1", "fonts-liberation", "fonts-dejavu-core"]
+    "aptPackages": [
+      "libnss3",
+      "libnspr4",
+      "libexpat1",
+      "fonts-liberation",
+      "fonts-dejavu-core",
+      "libatomic1"
+    ]
   }
 }

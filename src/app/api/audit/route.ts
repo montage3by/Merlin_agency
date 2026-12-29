@@ -2,6 +2,7 @@ import { NextResponse } from "next/server";
 import { z } from "zod";
 import { runAudit } from "@/lib/audit/engine";
 import { renderAuditReportPdf } from "@/lib/pdf/render";
+import { notifyLead } from "@/lib/notify";
 
 export const maxDuration = 60;
 
@@ -37,6 +38,10 @@ export async function POST(request: Request) {
       { status: 400 },
     );
   }
+
+  // Контакт сохраняем до запуска аудита: даже если отчёт не соберётся, заявка не потеряется.
+  const { domain, businessName, niche, city, contactName, contactEmail } = parsed.data;
+  await notifyLead("audit", { domain, businessName, niche, city, contactName, contactEmail });
 
   try {
     const report = await runAudit(parsed.data);

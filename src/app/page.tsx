@@ -1,14 +1,13 @@
 import type { Metadata } from "next";
-import { AiLanding } from "@/components/ai/AiLanding";
-import { AI_COPY } from "@/components/ai/copy";
-
-const t = AI_COPY.ru;
+import { Landing } from "@/components/mrln/Landing";
 
 export const metadata: Metadata = {
-  title: { absolute: t.metaTitle },
-  description: t.metaDescription,
+  title: { absolute: "Merlin Studio: performance-маркетинг, контекст, SEO и таргет" },
+  description:
+    "Строим воронки под ваши KPI: контекстная реклама, SEO, таргет, маркетплейсы и аналитика в одних руках. Проекты в 14 странах, бесплатный аудит сайта и конкурентов.",
+  alternates: { canonical: "/" },
 };
 
 export default function Page() {
-  return <AiLanding locale="ru" />;
+  return <Landing />;
 }

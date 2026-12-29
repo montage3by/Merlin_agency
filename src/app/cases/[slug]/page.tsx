@@ -1,38 +1,28 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
-import { CaseDetail } from "@/components/ai/CaseDetail";
-import { CASES, CONTACTS, SHOW_CLIENT_NAMES } from "@/lib/agency-content";
+import { CaseView } from "@/components/mrln/CaseView";
+import { CASES } from "@/lib/mrln-content";
 
 export function generateStaticParams() {
   return CASES.map((c) => ({ slug: c.slug }));
 }
 
-export async function generateMetadata({
-  params,
-}: PageProps<"/cases/[slug]">): Promise<Metadata> {
+export const dynamicParams = false;
+
+export async function generateMetadata({ params }: PageProps<"/cases/[slug]">): Promise<Metadata> {
   const { slug } = await params;
   const c = CASES.find((x) => x.slug === slug);
   if (!c) return {};
   return {
-    title: c.hook,
-    description: c.headlineLabel,
+    title: `${c.client}: ${c.big} ${c.lbl}`,
+    description: `${c.tag}. ${c.task}`,
+    alternates: { canonical: `/cases/${c.slug}` },
   };
 }
 
-export default async function CasePage({
-  params,
-}: PageProps<"/cases/[slug]">) {
+export default async function CasePage({ params }: PageProps<"/cases/[slug]">) {
   const { slug } = await params;
-  const index = CASES.findIndex((x) => x.slug === slug);
-  if (index === -1) notFound();
-
-  return (
-    <CaseDetail
-      c={CASES[index]}
-      index={index}
-      showNames={SHOW_CLIENT_NAMES}
-      contactHref={CONTACTS.telegram.href}
-      locale="ru"
-    />
-  );
+  const c = CASES.find((x) => x.slug === slug);
+  if (!c) notFound();
+  return <CaseView c={c} />;
 }

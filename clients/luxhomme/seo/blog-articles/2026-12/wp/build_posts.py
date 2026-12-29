@@ -333,6 +333,12 @@ A = {
              summary=("Идите сверху вниз и от сухой уборки к влажной: сначала мусор и украшения, потом кухня, сухой пылесос для хвои и блёсток и в конце мытьё полов",
                       [("Хвоя и блёстки", "VacFlow", VAC, "poly"), ("Мыть без ведра", "Lunaris", LUN, "poly"), ("Пар для плиты", "SC-100 Max", SC, "kuhnya")]),
              price_cols=[VAC, LUN, SC], cards={"kuhnya": [SC], "poly": [VAC, LUN]}),
+    # 29.12: поздравление с Новым годом (бренд), без NEWYEAR20, новогодняя тема
+    47: dict(src="47_s-novym-godom-2027.html", slug="s-novym-godom-2027", promo=False, theme=NY,
+             anchors=["spasibo", "novinki", "chitat", "prazdniki", "pozhelaniya"],
+             summary=("Спасибо, что выбирали Luxhommè в 2026 году. За год в каталоге появились 11 новых моделей, а до 5 января действует скидка 20% на заказ от 2 товаров",
+                      [("Новинка декабря", "Lunaris", LUN, "novinki"), ("Новинка декабря", "MixChef Pro 8 в 1", MIXP, "novinki"), ("Новинка октября", "CremaX", "cremax", "novinki")]),
+             price_cols=[LUN, MIXP, "cremax"], cards={"novinki": [LUN, MIXP]}),
 }
 
 LINK = f"color:{INK};"
